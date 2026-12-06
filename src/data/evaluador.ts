@@ -204,7 +204,7 @@ export const LINEA_PROFESIONAL = { numero: '5491125826179', visible: '11 2582-61
 export const LINEA_AUTOMATIZADA = { numero: '5491141743745', visible: '11 4174-3745' }
 
 // Horario de atención de la línea profesional, hora de Argentina.
-export const HORARIO = { dias: [1, 2, 3, 4, 5], desde: 9, hasta: 18, texto: 'lunes a viernes de 9 a 18 hs, excepto feriados' }
+export const HORARIO = { dias: [1, 2, 3, 4, 5], desde: 9, hasta: 18, texto: 'lunes a viernes de 9 a 18 hs, excepto feriados y feria judicial de enero' }
 
 // Días sin atención aunque caigan de lunes a viernes: feriados nacionales
 // (Ley 27.399, con los trasladables ya movidos al lunes) y días no
@@ -216,8 +216,10 @@ export const DIAS_SIN_ATENCION: Record<string, string> = {
   '2026-12-07': 'Día no laborable con fines turísticos (Res. JGM 164/2025)',
   '2026-12-08': 'Inmaculada Concepción de María',
   '2026-12-25': 'Navidad',
+  '2026-12-30': 'Cierre de año del estudio',
+  '2026-12-31': 'Cierre de año del estudio',
   // 2027
-  '2027-01-01': 'Año Nuevo',
+  // Enero completo queda cubierto por MESES_SIN_ATENCION (feria judicial).
   '2027-02-08': 'Carnaval',
   '2027-02-09': 'Carnaval',
   '2027-03-24': 'Día Nacional de la Memoria por la Verdad y la Justicia',
@@ -233,6 +235,9 @@ export const DIAS_SIN_ATENCION: Record<string, string> = {
   // Caen en fin de semana, no hace falta cargarlos: 1/5, 20/6, 20/11 y 25/12 (sábado o domingo).
   // [PENDIENTE] Días no laborables con fines turísticos 2027: sin decreto al 06/12/2026.
 }
+
+// Meses completos sin atención, todos los años (1 = enero: feria judicial).
+export const MESES_SIN_ATENCION = [1]
 
 const DIAS: Record<string, number> = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }
 
@@ -250,6 +255,7 @@ export function enHorarioAtencion(fecha: Date = new Date()): boolean {
   const valor = (tipo: string) => partes.find((p) => p.type === tipo)?.value ?? ''
   const iso = `${valor('year')}-${valor('month')}-${valor('day')}`
   if (iso in DIAS_SIN_ATENCION) return false
+  if (MESES_SIN_ATENCION.includes(Number(valor('month')))) return false
   const dia = DIAS[valor('weekday')]
   const hora = Number(valor('hour'))
   return HORARIO.dias.includes(dia) && hora >= HORARIO.desde && hora < HORARIO.hasta
