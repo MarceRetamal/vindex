@@ -10,13 +10,12 @@ import { SectionTitle } from '@/components/ui/SectionTitle'
 export const metadata: Metadata = buildMetadata({
   title: 'Marcelo F. Retamal, abogado en La Plata',
   description:
-    'Marcelo F. Retamal, abogado (UNLP) matriculado en el Colegio de Abogados de La Plata. Trayectoria y áreas de actuación de VINDEX LEGAL.',
+    'Marcelo F. Retamal, abogado (UNLP) en La Plata. Trayectoria y áreas de actuación de VINDEX LEGAL.',
   path: '/direccion',
 })
 
 const credentials = {
   fullName: 'Dr. Marcelo Fabián Retamal',
-  barNumber: 'Tomo LXVI, Folio 263 — Colegio de Abogados de La Plata (CALP)',
   university: 'Universidad Nacional de La Plata (UNLP)',
   photoSrc: '/marcelo-retamal.webp',
 }
@@ -36,7 +35,7 @@ export default function DireccionPage() {
       <PageIntro
         eyebrow="Dirección del Estudio"
         title="Quién responde por cada caso."
-        description="VINDEX LEGAL no es una firma anónima: cada caso es evaluado y dirigido por el Dr. Marcelo F. Retamal, abogado matriculado en el Colegio de Abogados de La Plata."
+        description="VINDEX LEGAL no es una firma anónima: cada caso es evaluado y dirigido por el Dr. Marcelo F. Retamal, abogado egresado de la Universidad Nacional de La Plata."
       />
 
       <div className="mt-16 md:mt-24">
@@ -56,7 +55,6 @@ export default function DireccionPage() {
               <p className="text-[13px] font-bold uppercase tracking-[0.14em] text-[var(--vindex-silver)]">
                 Abogado
               </p>
-              <p className="text-[14px] text-[var(--text-secondary)]">{credentials.barNumber}</p>
               <p className="text-[14px] text-[var(--text-secondary)]">{credentials.university}</p>
             </div>
           </div>

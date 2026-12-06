@@ -60,7 +60,7 @@ const faqs = [
   },
   {
     q: '¿Atienden causas fuera de La Plata?',
-    a: 'Sí. La matrícula de abogado en el Colegio de Abogados de La Plata habilita actuación en toda la Provincia de Buenos Aires, no solo en el Departamento Judicial de La Plata.',
+    a: 'Sí. Actuamos en toda la Provincia de Buenos Aires, no solo en el Departamento Judicial de La Plata.',
   },
 ]
 

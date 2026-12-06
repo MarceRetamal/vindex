@@ -2,6 +2,7 @@ import { AreasPreview } from '@/components/sections/home/AreasPreview'
 import { FinalCta } from '@/components/sections/home/FinalCta'
 import { FrequentSituations } from '@/components/sections/home/FrequentSituations'
 import { Hero } from '@/components/sections/home/Hero'
+import { ServiceEvaluator } from '@/components/sections/home/ServiceEvaluator'
 import { TipsPreview } from '@/components/sections/home/TipsPreview'
 import { buildMetadata } from '@/lib/metadata'
 import type { Metadata } from 'next'
@@ -26,6 +27,7 @@ export default function HomePage() {
       <Hero />
       <FrequentSituations />
       <AreasPreview />
+      <ServiceEvaluator />
       <TipsPreview />
       <FinalCta />
     </>

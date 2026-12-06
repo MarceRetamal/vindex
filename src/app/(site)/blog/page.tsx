@@ -16,7 +16,7 @@ export const dynamic = 'force-static'
 export const metadata: Metadata = buildMetadata({
   title: 'Blog Jurídico — Guías legales claras',
   description:
-    'Guías sobre familia, laboral, accidentes, discapacidad, penal y sucesiones en La Plata y la Provincia de Buenos Aires, escritas por un abogado matriculado.',
+    'Guías sobre familia, laboral, accidentes, discapacidad, penal y sucesiones en La Plata y la Provincia de Buenos Aires, escritas por un abogado.',
   path: '/blog',
 })
 
@@ -30,7 +30,7 @@ export default function BlogPage() {
       <PageIntro
         eyebrow="Blog jurídico"
         title="Respuestas claras a problemas legales reales."
-        description="Guías escritas por un abogado matriculado sobre las situaciones que más consultas generan. Información general para orientarte antes de decidir."
+        description="Guías escritas por un abogado sobre las situaciones que más consultas generan. Información general para orientarte antes de decidir."
       />
 
       <div className="mt-16 md:mt-24">
