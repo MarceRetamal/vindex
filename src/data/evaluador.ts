@@ -197,8 +197,30 @@ export const AREAS_EVALUADOR: AreaEvaluador[] = [
   },
 ]
 
-/** Número de destino del evaluador, formato wa.me (sin "+" ni espacios). */
-export const WHATSAPP_EVALUADOR = '5491125826179'
+// Líneas de destino (formato wa.me, sin "+" ni espacios).
+// - profesional: atención directa del estudio, dentro del horario.
+// - automatizada: la misma de src/data/site.ts (botón flotante), fuera de horario.
+export const LINEA_PROFESIONAL = { numero: '5491125826179', visible: '11 2582-6179' }
+export const LINEA_AUTOMATIZADA = { numero: '5491141743745', visible: '11 4174-3745' }
+
+// Horario de atención de la línea profesional, hora de Argentina.
+// No contempla feriados: un feriado hábil cae como "en horario".
+export const HORARIO = { dias: [1, 2, 3, 4, 5], desde: 9, hasta: 18, texto: 'lunes a viernes de 9 a 18 hs' }
+
+const DIAS: Record<string, number> = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }
+
+/** true si `fecha` cae dentro del horario de atención (zona horaria de Buenos Aires). */
+export function enHorarioAtencion(fecha: Date = new Date()): boolean {
+  const partes = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/Argentina/Buenos_Aires',
+    weekday: 'short',
+    hour: 'numeric',
+    hourCycle: 'h23',
+  }).formatToParts(fecha)
+  const dia = DIAS[partes.find((p) => p.type === 'weekday')?.value ?? '']
+  const hora = Number(partes.find((p) => p.type === 'hour')?.value)
+  return HORARIO.dias.includes(dia) && hora >= HORARIO.desde && hora < HORARIO.hasta
+}
 
 export const DETALLE_MAX = 140
 
@@ -214,6 +236,6 @@ export function armarMensaje(area: AreaEvaluador, respuestas: string[], detalle:
   return lineas.join('\n')
 }
 
-export function urlWhatsAppEvaluador(mensaje: string): string {
-  return `https://wa.me/${WHATSAPP_EVALUADOR}?text=${encodeURIComponent(mensaje)}`
+export function urlWhatsAppEvaluador(numero: string, mensaje: string): string {
+  return `https://wa.me/${numero}?text=${encodeURIComponent(mensaje)}`
 }

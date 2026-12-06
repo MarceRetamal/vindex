@@ -7,7 +7,11 @@ import { Section } from '@/components/ui/Section'
 import {
   AREAS_EVALUADOR,
   DETALLE_MAX,
+  HORARIO,
+  LINEA_AUTOMATIZADA,
+  LINEA_PROFESIONAL,
   armarMensaje,
+  enHorarioAtencion,
   urlWhatsAppEvaluador,
   type AreaEvaluador,
 } from '@/data/evaluador'
@@ -137,6 +141,12 @@ export function ServiceEvaluator() {
     setCopiado(true)
     track('evaluador_copiar', { event_category: 'Evaluador', event_label: area?.titulo ?? '' })
   }
+
+  // Solo se usa en el resumen, que nunca se renderiza en el servidor: no hay
+  // desajuste de hidratación por la hora.
+  const enHorario = paso === PASO_RESUMEN ? enHorarioAtencion() : true
+  const principal = enHorario ? LINEA_PROFESIONAL : LINEA_AUTOMATIZADA
+  const alternativa = enHorario ? LINEA_AUTOMATIZADA : LINEA_PROFESIONAL
 
   const progreso = area ? Math.round((paso / PASO_RESUMEN) * 100) : 0
   const etiquetaPaso = paso === PASO_RESUMEN ? 'Resumen' : `Pregunta ${paso} de 3`
@@ -289,12 +299,15 @@ export function ServiceEvaluator() {
 
                   <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
                     <a
-                      href={urlWhatsAppEvaluador(mensaje)}
+                      href={urlWhatsAppEvaluador(principal.numero, mensaje)}
                       target="_blank"
                       rel="noopener noreferrer"
                       data-glass
                       onClick={() =>
-                        track('contact_whatsapp', { event_category: 'WhatsApp', event_label: `Evaluador: ${area.titulo}` })
+                        track('contact_whatsapp', {
+                          event_category: 'WhatsApp',
+                          event_label: `Evaluador: ${area.titulo} (${enHorario ? 'profesional' : 'automatizada'})`,
+                        })
                       }
                       className="glass-btn glass-btn-primary w-full sm:w-auto"
                     >
@@ -309,6 +322,37 @@ export function ServiceEvaluator() {
                       <span aria-live="polite">{copiado ? 'Resumen copiado' : 'Copiar resumen'}</span>
                     </button>
                   </div>
+
+                  <p className="text-[13px] leading-6 text-[var(--text-secondary)]">
+                    {enHorario ? (
+                      <>
+                        Se envía a la línea de atención del estudio ({LINEA_PROFESIONAL.visible}), {HORARIO.texto}. Fuera
+                        de ese horario, todos los mensajes deben dirigirse a la{' '}
+                      </>
+                    ) : (
+                      <>
+                        Estás fuera del horario de atención ({HORARIO.texto}): el mensaje se envía a la línea
+                        automatizada ({LINEA_AUTOMATIZADA.visible}). Si preferís, podés enviarlo igual a la{' '}
+                      </>
+                    )}
+                    <a
+                      href={urlWhatsAppEvaluador(alternativa.numero, mensaje)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={() =>
+                        track('contact_whatsapp', {
+                          event_category: 'WhatsApp',
+                          event_label: `Evaluador: ${area.titulo} (${enHorario ? 'automatizada' : 'profesional'})`,
+                        })
+                      }
+                      className="font-semibold text-[var(--accent-bright)] underline-offset-4 hover:underline"
+                    >
+                      {enHorario
+                        ? `línea automatizada (${LINEA_AUTOMATIZADA.visible})`
+                        : `línea de atención del estudio (${LINEA_PROFESIONAL.visible})`}
+                    </a>
+                    {enHorario ? '.' : ', que responde en horario hábil.'}
+                  </p>
 
                   <p className="text-xs leading-5 text-[var(--text-muted)]">
                     Evaluación preliminar confidencial. El envío de este mensaje no implica relación abogado-cliente ni
