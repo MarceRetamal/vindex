@@ -204,8 +204,35 @@ export const LINEA_PROFESIONAL = { numero: '5491125826179', visible: '11 2582-61
 export const LINEA_AUTOMATIZADA = { numero: '5491141743745', visible: '11 4174-3745' }
 
 // Horario de atención de la línea profesional, hora de Argentina.
-// No contempla feriados: un feriado hábil cae como "en horario".
-export const HORARIO = { dias: [1, 2, 3, 4, 5], desde: 9, hasta: 18, texto: 'lunes a viernes de 9 a 18 hs' }
+export const HORARIO = { dias: [1, 2, 3, 4, 5], desde: 9, hasta: 18, texto: 'lunes a viernes de 9 a 18 hs, excepto feriados' }
+
+// Días sin atención aunque caigan de lunes a viernes: feriados nacionales
+// (Ley 27.399, con los trasladables ya movidos al lunes) y días no
+// laborables. Solo hace falta cargar los que caen de lunes a viernes.
+// Actualizar cada año; el Gobierno decreta aparte hasta tres días no
+// laborables con fines turísticos.
+export const DIAS_SIN_ATENCION: Record<string, string> = {
+  // 2026 (resto del año)
+  '2026-12-07': 'Día no laborable con fines turísticos (Res. JGM 164/2025)',
+  '2026-12-08': 'Inmaculada Concepción de María',
+  '2026-12-25': 'Navidad',
+  // 2027
+  '2027-01-01': 'Año Nuevo',
+  '2027-02-08': 'Carnaval',
+  '2027-02-09': 'Carnaval',
+  '2027-03-24': 'Día Nacional de la Memoria por la Verdad y la Justicia',
+  '2027-03-25': 'Jueves Santo (día no laborable)',
+  '2027-03-26': 'Viernes Santo',
+  '2027-04-02': 'Día del Veterano y de los Caídos en la Guerra de Malvinas',
+  '2027-05-25': 'Día de la Revolución de Mayo',
+  '2027-06-21': 'Paso a la Inmortalidad del Gral. Güemes (trasladado del jueves 17/6)',
+  '2027-07-09': 'Día de la Independencia',
+  '2027-08-16': 'Paso a la Inmortalidad del Gral. San Martín (trasladado del martes 17/8)',
+  '2027-10-11': 'Día del Respeto a la Diversidad Cultural (trasladado del martes 12/10)',
+  '2027-12-08': 'Inmaculada Concepción de María',
+  // Caen en fin de semana, no hace falta cargarlos: 1/5, 20/6, 20/11 y 25/12 (sábado o domingo).
+  // [PENDIENTE] Días no laborables con fines turísticos 2027: sin decreto al 06/12/2026.
+}
 
 const DIAS: Record<string, number> = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }
 
@@ -213,12 +240,18 @@ const DIAS: Record<string, number> = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, F
 export function enHorarioAtencion(fecha: Date = new Date()): boolean {
   const partes = new Intl.DateTimeFormat('en-US', {
     timeZone: 'America/Argentina/Buenos_Aires',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
     weekday: 'short',
     hour: 'numeric',
     hourCycle: 'h23',
   }).formatToParts(fecha)
-  const dia = DIAS[partes.find((p) => p.type === 'weekday')?.value ?? '']
-  const hora = Number(partes.find((p) => p.type === 'hour')?.value)
+  const valor = (tipo: string) => partes.find((p) => p.type === tipo)?.value ?? ''
+  const iso = `${valor('year')}-${valor('month')}-${valor('day')}`
+  if (iso in DIAS_SIN_ATENCION) return false
+  const dia = DIAS[valor('weekday')]
+  const hora = Number(valor('hour'))
   return HORARIO.dias.includes(dia) && hora >= HORARIO.desde && hora < HORARIO.hasta
 }
 
