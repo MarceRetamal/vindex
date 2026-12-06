@@ -71,7 +71,7 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
           </h1>
 
           <p className="mt-5 text-[13px] font-medium text-[var(--text-muted)]">
-            Por <span className="text-[var(--text-secondary)]">Marcelo Fabián Retamal</span> · Abogado, matrícula CALP
+            Por <span className="text-[var(--text-secondary)]">Marcelo Fabián Retamal</span> · Abogado (UNLP)
             · {formatearFecha(nota.fecha)} · Lectura: {nota.minutos} min
           </p>
         </div>
@@ -141,8 +141,8 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
         <div className="mt-10 max-w-3xl glass rounded-[28px] p-6 md:p-8">
           <Overline>Sobre el autor</Overline>
           <p className="mt-3 text-[15px] leading-relaxed text-[var(--text-secondary)]">
-            <strong className="font-semibold text-white">Marcelo Fabián Retamal</strong> es abogado (UNLP), matriculado
-            en el Colegio de Abogados de La Plata (T° LXVI, F° 263) y director de VINDEX LEGAL. Ejerce en La Plata y en
+            <strong className="font-semibold text-white">Marcelo Fabián Retamal</strong> es abogado (UNLP) y director de
+            VINDEX LEGAL. Ejerce en La Plata y en
             toda la Provincia de Buenos Aires.{' '}
             <Link href="/direccion" className="font-medium text-[var(--accent)] underline-offset-4 hover:underline">
               Conocer la dirección del estudio

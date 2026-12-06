@@ -38,8 +38,7 @@ export function Hero() {
             </div>
 
             <p className="anim-rise text-[13px] leading-6 text-[var(--text-muted)]" style={{ ['--d' as string]: '1s' }}>
-              Dr. Marcelo F. Retamal · Abogado (UNLP) ·{' '}
-              <span className="whitespace-nowrap">Matrícula CALP T° LXVI F° 263</span>
+              Dr. Marcelo F. Retamal · Abogado (UNLP)
             </p>
           </div>
 
