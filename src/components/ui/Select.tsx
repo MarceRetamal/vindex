@@ -11,6 +11,9 @@ const Select = React.forwardRef<HTMLSelectElement, SelectProps>(
         <select
           ref={ref}
           className={cn(
+            // La lista desplegable la dibuja el sistema: sin color-scheme oscuro y fondo propio, Android y
+            // Chrome la mostraban blanca con las opciones en blanco (invisibles).
+            '[color-scheme:dark] [&_option]:bg-[var(--bg-surface)] [&_option]:text-white',
             'flex h-12 w-full appearance-none rounded-[16px] glass-field px-4 py-2 pr-10 text-[15px] text-white transition-colors duration-300 ease-out placeholder:text-[var(--text-muted)] hover:border-white/20 focus-visible:outline-none focus-visible:border-[var(--accent-bright)] focus-visible:ring-2 focus-visible:ring-[var(--accent)]/40 disabled:cursor-not-allowed disabled:opacity-50',
             className
           )}
