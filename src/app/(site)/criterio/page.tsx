@@ -48,9 +48,9 @@ export default function CriterioPage() {
         description="Nuestro criterio operativo parte de un principio simple: cuando el patrimonio real está en riesgo, la improvisación cuesta tan caro como la desidia. Construimos la estrategia de presión procesal legítima con timing de precisión."
       />
 
-      <div className="mt-16 md:mt-24">
+      <div className="mt-10 md:mt-14">
         <StaggerFadeIn delay={0.1} stagger={0.15}>
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-12 gap-y-16">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-12 gap-y-10">
             {principles.map((item) => (
               <div key={item.num} className="border-t border-[var(--border-strong)] pt-8">
                 <span className="block font-mono text-lg font-bold text-[var(--accent)] mb-4">{item.num}</span>
@@ -64,7 +64,7 @@ export default function CriterioPage() {
         </StaggerFadeIn>
       </div>
 
-      <div className="mt-20 md:mt-32 glass glass-strong p-8 md:p-12 rounded-[32px] relative overflow-hidden">
+      <div className="mt-12 md:mt-16 glass glass-strong p-8 md:p-12 rounded-[32px] relative overflow-hidden">
          <div className="absolute inset-0 bg-gradient-to-br from-white/[0.03] to-transparent pointer-events-none" />
          <div className="relative z-10 grid md:grid-cols-[1fr_auto] gap-8 items-center">
             <div>

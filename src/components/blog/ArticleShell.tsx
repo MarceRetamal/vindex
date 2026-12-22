@@ -201,7 +201,7 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
         </p>
       </FadeIn>
 
-      <div className="mt-16 md:mt-24">
+      <div className="mt-10 md:mt-14">
         <PageCta
           eyebrow="Evaluación confidencial"
           title="¿Tu situación se parece a lo que acabás de leer?"

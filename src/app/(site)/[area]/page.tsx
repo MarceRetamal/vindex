@@ -81,7 +81,7 @@ export default async function AreaPage({ params }: Props) {
         </div>
       </FadeIn>
 
-      <div className="mt-16 md:mt-24">
+      <div className="mt-10 md:mt-14">
         <SectionTitle className="mb-6">
           ¿Te pasó algo de esto?
         </SectionTitle>
@@ -104,7 +104,7 @@ export default async function AreaPage({ params }: Props) {
         </div>
       </FadeIn>
 
-      <div className="mt-20 md:mt-28">
+      <div className="mt-12 md:mt-16">
         <SectionTitle className="mb-6">
           Qué hacer primero
         </SectionTitle>
@@ -118,7 +118,7 @@ export default async function AreaPage({ params }: Props) {
       </div>
 
       {detalle ? (
-        <div className="mt-20 grid gap-12 md:mt-28 md:grid-cols-2">
+        <div className="mt-12 grid gap-10 md:mt-16 md:grid-cols-2">
           <FadeIn>
             <SectionTitle className="mb-6">Dónde se tramita</SectionTitle>
             <p className="text-[15px] leading-relaxed text-[var(--text-secondary)] md:text-[16px]">{detalle.donde}</p>
@@ -134,7 +134,7 @@ export default async function AreaPage({ params }: Props) {
         </div>
       ) : null}
 
-      <div className="mt-20 md:mt-28">
+      <div className="mt-12 md:mt-16">
         <SectionTitle className="mb-6">
           Preguntas frecuentes
         </SectionTitle>
@@ -144,7 +144,7 @@ export default async function AreaPage({ params }: Props) {
       </div>
 
       {tips.length > 0 || notas.length > 0 ? (
-        <div className="mt-20 grid gap-10 md:mt-28 md:grid-cols-2">
+        <div className="mt-12 grid gap-10 md:mt-16 md:grid-cols-2">
           {tips.length > 0 ? (
             <FadeIn>
               <Overline>
@@ -198,7 +198,7 @@ export default async function AreaPage({ params }: Props) {
         </p>
       </FadeIn>
 
-      <div className="mt-16 md:mt-24">
+      <div className="mt-10 md:mt-14">
         <PageCta
           eyebrow="Evaluación confidencial"
           title="Contanos qué pasó y te decimos qué podés hacer."
