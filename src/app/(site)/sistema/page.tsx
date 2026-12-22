@@ -3,6 +3,7 @@ import { buildMetadata } from '@/lib/metadata'
 import { StaggerFadeIn } from '@/components/motion/StaggerFadeIn'
 import { PageCta } from '@/components/ui/PageCta'
 import { PageIntro } from '@/components/ui/PageIntro'
+import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { PageShell } from '@/components/ui/PageShell'
 
 export const metadata: Metadata = buildMetadata({
@@ -46,6 +47,8 @@ const phases = [
 export default function SistemaPage() {
   return (
     <PageShell>
+      <Breadcrumbs items={[{ name: 'Sistema VINDEX' }]} />
+
       <PageIntro
         eyebrow="Arquitectura del Sistema VINDEX"
         title="Intervención Estratégica. Fases de ejecución crítica."

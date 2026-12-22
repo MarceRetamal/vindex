@@ -8,9 +8,9 @@ fecha: "2026-07-31"
 actualizado: "2026-11-14"
 faq:
   - pregunta: "¿Qué porcentaje del sueldo es la cuota alimentaria?"
-    respuesta: "Ninguno fijado por ley. El Código Civil y Comercial no establece un porcentaje: el juez fija la cuota según las necesidades del hijo y la capacidad económica de quien debe pagar. Cuando hay sueldo registrado, suele expresarla como un porcentaje de esos ingresos, que varía según la cantidad de hijos y las circunstancias del caso."
+    respuesta: "Ninguno fijado por ley. Es la pregunta más repetida, y la respuesta honesta es que el Código Civil y Comercial no establece un porcentaje: ni el 20, ni el 30, ni ningún otro número de los que circulan. El juez fija la cuota mirando dos cosas, cuánto necesita el hijo y cuánto puede pagar el obligado, y recién después la expresa de alguna forma."
   - pregunta: "¿Hasta qué edad se paga la cuota alimentaria?"
-    respuesta: "Hasta los 21 años como regla, y hasta los 25 si el hijo estudia o se capacita y eso le impide sostenerse por sí mismo (artículos 658 y 663 del Código Civil y Comercial)."
+    respuesta: "El error más extendido es creer que la obligación termina con la mayoría de edad. La ley dice otra cosa: Hasta los 21 años como regla (art. 658). Entre los 18 y los 21 el hijo no tiene que probar que necesita: es el progenitor obligado quien debe acreditar, si pretende dejar de pagar, que el hijo cuenta con recursos propios suficientes. Hasta los 25 años si el hijo estudia o se prepara en un arte u oficio, y esa formación le impide sostenerse por sí mismo (art. 663). Un hijo cursando una carrera universitaria con dedicación real entra, típicamente, en este supuesto."
 resumen:
   - La obligación alimentaria no termina a los 18 años: rige hasta los 21, y hasta los 25 si el hijo estudia.
   - Las tareas cotidianas de cuidado tienen valor económico y cuentan como aporte, según el propio Código Civil y Comercial.
@@ -27,7 +27,7 @@ La obligación alimentaria es de **ambos** progenitores, conforme a su condició
 
 Y "alimentos" no significa comida: la ley incluye manutención, educación, esparcimiento, vestimenta, habitación, asistencia, gastos por enfermedad y los necesarios para adquirir una profesión u oficio (art. 659). El club, el transporte, los anteojos y la cuota del colegio son alimentos.
 
-## Hasta cuándo: el mito de los 18 años
+## ¿Hasta qué edad se paga la cuota alimentaria?
 
 El error más extendido es creer que la obligación termina con la mayoría de edad. La ley dice otra cosa:
 
@@ -35,7 +35,7 @@ El error más extendido es creer que la obligación termina con la mayoría de e
 
 - **Hasta los 25 años** si el hijo estudia o se prepara en un arte u oficio, y esa formación le impide sostenerse por sí mismo (art. 663). Un hijo cursando una carrera universitaria con dedicación real entra, típicamente, en este supuesto.
 
-## Qué porcentaje del sueldo es la cuota alimentaria
+## ¿Qué porcentaje del sueldo es la cuota alimentaria?
 
 Ninguno fijado por ley. Es la pregunta más repetida, y la respuesta honesta es que el Código Civil y Comercial **no establece un porcentaje**: ni el 20, ni el 30, ni ningún otro número de los que circulan. El juez fija la cuota mirando dos cosas, cuánto necesita el hijo y cuánto puede pagar el obligado, y recién después la expresa de alguna forma.
 

@@ -1,6 +1,6 @@
 # VINDEX LEGAL
 
-> Estudio jurídico con sede en La Plata, Provincia de Buenos Aires (Argentina), dirigido por el abogado Marcelo Fabián Retamal. Atiende a personas y familias en derecho de familia, accidentes de tránsito, derecho laboral, accidentes de trabajo y ART, y amparos de salud, discapacidad e IOMA. Actúa en La Plata y en toda la Provincia de Buenos Aires.
+> Estudio jurídico con sede en La Plata, Provincia de Buenos Aires (Argentina), dirigido por el abogado Marcelo Fabián Retamal. Atiende a personas y familias en derecho de familia, accidentes de tránsito, derecho laboral, accidentes de trabajo y ART, amparos de salud, discapacidad e IOMA, defensa penal y sucesiones. Actúa en La Plata y en toda la Provincia de Buenos Aires.
 
 ## Datos del estudio
 
@@ -20,6 +20,8 @@
 - [Derecho laboral](https://vindexlegal.com.ar/derecho-laboral): despido sin causa, despido indirecto, trabajo no registrado, sueldos y horas extras adeudados.
 - [Accidentes laborales y ART](https://vindexlegal.com.ar/accidentes-laborales-art): accidentes de trabajo, accidentes in itinere, enfermedades profesionales, comisión médica y reclamos a la ART.
 - [Amparos de salud, discapacidad e IOMA](https://vindexlegal.com.ar/amparos-salud-discapacidad): amparos contra obras sociales, prepagas e IOMA; reclamos por pensiones y prestaciones por discapacidad; ejecución de sentencias de amparo que no se cumplen.
+- [Defensa penal urgente](https://vindexlegal.com.ar/penal-urgente): denuncias, citaciones y medidas cautelares en la Provincia de Buenos Aires.
+- [Sucesiones](https://vindexlegal.com.ar/sucesiones): sucesiones simples y particiones, incluso con herederos en desacuerdo.
 
 ## Páginas principales
 
@@ -27,6 +29,9 @@
 - [Áreas de práctica](https://vindexlegal.com.ar/areas): listado de todas las áreas.
 - [Dirección del estudio](https://vindexlegal.com.ar/direccion): perfil profesional del Dr. Marcelo F. Retamal, ubicación de la oficina.
 - [Evaluación del caso](https://vindexlegal.com.ar/evaluacion): formulario de consulta confidencial.
+- [Criterio VINDEX](https://vindexlegal.com.ar/criterio): principios con los que el estudio analiza cada caso.
+- [Sistema VINDEX](https://vindexlegal.com.ar/sistema): fases del método de trabajo.
+- [Política de privacidad](https://vindexlegal.com.ar/politica-de-privacidad): tratamiento de datos personales.
 
 ## Contenido informativo
 
