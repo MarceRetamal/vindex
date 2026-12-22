@@ -176,13 +176,14 @@ export default function PoliticaPrivacidadPage() {
       <FadeIn delay={0.2}>
         <div className="mt-12 glass rounded-[24px] p-6 md:mt-16 md:p-8">
           <p className="text-[13px] font-bold uppercase tracking-[0.18em] text-[var(--vindex-silver)]">
-            Ley N° 25.326 — DNPDP
+            Ley N° 25.326 — AAIP
           </p>
           <p className="mt-3 text-[14px] leading-6 text-[var(--text-muted)]">
-            La DIRECCIÓN NACIONAL DE PROTECCIÓN DE DATOS PERSONALES, Órgano de
+            La AGENCIA DE ACCESO A LA INFORMACIÓN PÚBLICA, en su carácter de Órgano de
             Control de la Ley N° 25.326, tiene la atribución de atender las
-            denuncias y reclamos que se interpongan con relación al incumplimiento
-            de las normas sobre protección de datos personales.
+            denuncias y reclamos que interpongan quienes resulten afectados en sus
+            derechos por incumplimiento de las normas vigentes en materia de
+            protección de datos personales.
           </p>
         </div>
       </FadeIn>
