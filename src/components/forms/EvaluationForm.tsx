@@ -206,7 +206,9 @@ export function EvaluationForm() {
       <Script
         src="https://challenges.cloudflare.com/turnstile/v0/api.js"
         strategy="afterInteractive"
-        onLoad={() => setTurnstileReady(true)}
+        // onReady y no onLoad: onLoad corre una sola vez por visita, así que al volver al formulario
+        // sin recargar la página el widget no se dibujaba, no había token y el envío quedaba bloqueado.
+        onReady={() => setTurnstileReady(true)}
       />
       <form
         data-glass
