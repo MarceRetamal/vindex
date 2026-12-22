@@ -31,6 +31,21 @@ Este lote no hace cambios de diseño ni reescribe copy existente. La única copy
 - Si se entra por otra página, la pantalla no se renderiza, ni en el HTML del servidor ni después.
 - La home entra igual que antes: la pantalla de vidrio se ve en la primera visita de la sesión.
 
+## Política de privacidad (22/12/2026, texto aprobado por el Dr. Retamal)
+
+Archivo: `src/app/(site)/politica-de-privacidad/page.tsx`. Hallazgo 3.1 de la auditoría.
+
+- **Errores de texto:** el dominio decía "VINDEX LEGAL.website" y el nombre aparecía duplicado ("VINDEX LEGAL LEGAL").
+- **Datos sensibles:** el texto ahora se apoya en la voluntariedad (art. 7, inc. 1, Ley 25.326) y en el secreto profesional.
+- **Conservación:** se informa el resguardo temporal en Cloudflare KV, que se borra a los 30 días.
+- **Proveedores:** ahora figuran los reales (Google Analytics, Turnstile y el proveedor de correo). Se quitó "Google LLC (servicios de inteligencia artificial)": el bot de WhatsApp no usa IA de Google.
+- **Derechos:**
+  - se quitó la portabilidad, que no está en la Ley 25.326;
+  - se agregaron los plazos de los arts. 14 (10 días corridos) y 16 (5 días hábiles);
+  - la autoridad de control ahora es la AAIP (Decretos 746/2017 y 899/2017).
+- **Contacto:** se agregó info@vindexlegal.com.ar.
+- **Encabezado:** versión 2.1, diciembre de 2026. El sitemap toma la misma fecha.
+
 ### Paso manual pendiente: DNS de `www`
 
 1. En el panel de Cloudflare, entrá a **Workers & Pages → vindex → Settings → Domains & Routes → Add → Custom Domain**.

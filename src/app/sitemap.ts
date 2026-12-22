@@ -18,7 +18,7 @@ const lastModified = {
   blog: new Date('2026-10-07T12:00:00-03:00'),
   tips: new Date('2026-10-07T12:00:00-03:00'),
   areaNueva: new Date('2026-10-07T12:00:00-03:00'),
-  politicaDePrivacidad: new Date('2026-07-18T12:42:13-03:00'),
+  politicaDePrivacidad: new Date('2026-12-22T12:00:00-03:00'),
 }
 
 // El listado del blog y el de tips cambian cada vez que se publica o se
