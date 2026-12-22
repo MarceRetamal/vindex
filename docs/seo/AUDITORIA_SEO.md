@@ -107,7 +107,7 @@ Causas, medidas con pruebas A/B en el mismo build local (Lighthouse en móvil):
 1. **Las animaciones de entrada (`data-reveal`, en `FadeIn`).**
    - El contenido arranca con `opacity: 0`, desplazado y desenfocado. Recién se muestra cuando JavaScript hidrata la página y corre la transición de 0,9 s.
    - Con las animaciones desactivadas, el LCP de `/derecho-de-familia` baja de 4,0 a 3,0 s (puntaje de 85 a 94) y el de `/evaluacion`, de 3,8 a 3,1 s.
-   - Son parte del diseño congelado: **requieren autorización.**
+   - **Decidido el 22/12: se mantienen** por diseño. El costo de 1 s queda asumido.
 2. **El preloader** (`src/components/motion/Preloader.tsx`).
    - Tapaba la página unos 2 s en la primera visita de cada sesión.
    - Lighthouse no lo cuenta en el LCP (la pantalla no oculta el elemento para la métrica), pero el visitante sí lo veía.
@@ -172,7 +172,7 @@ Es una decisión de negocio que se cambia en el panel de Cloudflare (AI Crawl Co
    - Societario, y civil y comercial como área propia, solo si de verdad tomás esos casos.
    - Hoy ninguna página los ofrece. Crearlas sin casos reales detrás generaría consultas que no vas a atender.
 3. **Identidad.** La frase propuesta ("conflictos civiles, comerciales, patrimoniales y personales") cambia el copy de la home y de las áreas. La regla vigente es no reescribir el copy existente. Mi recomendación es **no** cambiar la identidad: lo que hoy rinde en Google son las búsquedas de personas (salud, familia). Solo ajustaría el `manifest` y el `alternateName` para que digan lo mismo que el resto.
-4. **Animaciones de entrada** (3.4). Son la causa medida del LCP lento: quitarlas ahorra 1 s en las áreas. Hay dos opciones que mantienen el efecto: mostrar sin animación el bloque de arriba (lo que se ve al cargar) y animar solo lo que aparece al hacer scroll, o acortar la transición. Necesitan tu autorización. El preloader ya quedó solo en la home.
+4. **Animaciones de entrada** (3.4). **Decidido el 22/12: se mantienen.** Es una decisión de diseño, y su costo medido es de 1 s de LCP en las áreas. El preloader quedó solo en la home.
 5. **Texto de la política de privacidad** (3.1). Te paso el texto exacto de cada corrección para aprobar antes de publicarlo.
 6. **DNS de `www`** (3.2). Se hace desde el panel de Cloudflare: te dejo los pasos, o lo hago con la API si me autorizás.
 
