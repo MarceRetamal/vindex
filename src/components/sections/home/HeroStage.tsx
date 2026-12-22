@@ -138,7 +138,7 @@ export function HeroStage() {
             ))}
           </g>
           <g className="emb-spin emb-spin-rev" style={{ ['--spin' as string]: '120s' }}>
-            <text fill="#C7CCD3" fillOpacity=".75" fontSize="11.5" fontWeight="700" letterSpacing="5.4">
+            <text fill="#C7CCD3" fillOpacity=".75" fontSize="12" fontWeight="700" letterSpacing="5.14">
               <textPath href="#ring-text">
                 VINDEX LEGAL · ESTRATEGIA JURÍDICA · LA PLATA · PROVINCIA DE BUENOS AIRES ·
               </textPath>
