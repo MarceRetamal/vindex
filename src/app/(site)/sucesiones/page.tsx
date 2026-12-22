@@ -6,6 +6,7 @@ import { StaggerFadeIn } from '@/components/motion/StaggerFadeIn'
 import { Card } from '@/components/ui/Card'
 import { PageCta } from '@/components/ui/PageCta'
 import { PageIntro } from '@/components/ui/PageIntro'
+import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { PageShell } from '@/components/ui/PageShell'
 import { SectionTitle } from '@/components/ui/SectionTitle'
 
@@ -80,6 +81,8 @@ export default function SucesionesPage() {
         }}
       />
 
+      <Breadcrumbs items={[{ name: 'Áreas', href: '/areas' }, { name: 'Sucesiones' }]} />
+
       <PageIntro
         eyebrow="Sucesiones — La Plata y Provincia de Buenos Aires"
         title="Abogado de sucesiones en La Plata"
@@ -87,7 +90,7 @@ export default function SucesionesPage() {
       />
 
       <div className="mt-10 md:mt-14">
-        <SectionTitle as="h3" className="mb-6">
+        <SectionTitle className="mb-6">
           Situaciones que atendemos
         </SectionTitle>
         <StaggerFadeIn stagger={0.1}>
@@ -100,7 +103,7 @@ export default function SucesionesPage() {
       </div>
 
       <div className="mt-12 md:mt-16">
-        <SectionTitle as="h3" className="mb-6">
+        <SectionTitle className="mb-6">
           Preguntas frecuentes
         </SectionTitle>
         <StaggerFadeIn stagger={0.08}>

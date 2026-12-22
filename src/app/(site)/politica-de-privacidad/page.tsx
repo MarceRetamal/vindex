@@ -3,6 +3,7 @@ import { buildMetadata } from '@/lib/metadata'
 import { FadeIn } from '@/components/motion/FadeIn'
 import { StaggerFadeIn } from '@/components/motion/StaggerFadeIn'
 import { Eyebrow } from '@/components/ui/Eyebrow'
+import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { PageShell } from '@/components/ui/PageShell'
 
 export const metadata: Metadata = buildMetadata({
@@ -113,6 +114,8 @@ const sections = [
 export default function PoliticaPrivacidadPage() {
   return (
     <PageShell>
+      <Breadcrumbs items={[{ name: 'Política de Privacidad' }]} />
+
       {/* Hero */}
       <FadeIn>
         <div className="border-b border-[var(--border-strong)] pb-10 md:pb-14">

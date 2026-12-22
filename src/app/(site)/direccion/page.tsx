@@ -5,6 +5,7 @@ import { buildMetadata } from '@/lib/metadata'
 import { FadeIn } from '@/components/motion/FadeIn'
 import { PageCta } from '@/components/ui/PageCta'
 import { PageIntro } from '@/components/ui/PageIntro'
+import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { PageShell } from '@/components/ui/PageShell'
 import { SectionTitle } from '@/components/ui/SectionTitle'
 import { LinkList } from '@/components/ui/LinkList'
@@ -46,6 +47,8 @@ const parrafo = 'max-w-3xl text-[15px] leading-relaxed text-[var(--text-secondar
 export default function DireccionPage() {
   return (
     <PageShell>
+      <Breadcrumbs items={[{ name: 'Dirección del estudio' }]} />
+
       <PageIntro
         eyebrow="Dirección del Estudio"
         title="Quién responde por cada caso."

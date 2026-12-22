@@ -3,6 +3,7 @@ import { buildMetadata } from '@/lib/metadata'
 import { StaggerFadeIn } from '@/components/motion/StaggerFadeIn'
 import Link from 'next/link'
 import { PageIntro } from '@/components/ui/PageIntro'
+import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { PageShell } from '@/components/ui/PageShell'
 
 export const metadata: Metadata = buildMetadata({
@@ -42,6 +43,8 @@ const principles = [
 export default function CriterioPage() {
   return (
     <PageShell>
+      <Breadcrumbs items={[{ name: 'Criterio VINDEX' }]} />
+
       <PageIntro
         eyebrow="Manifiesto Estratégico VINDEX"
         title="La diferencia no está en reaccionar. Está en leer el conflicto."

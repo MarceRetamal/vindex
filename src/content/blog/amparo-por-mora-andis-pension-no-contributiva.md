@@ -9,11 +9,11 @@ actualizado: "2026-10-15"
 borrador: "no"
 faq:
   - pregunta: "¿Qué es el amparo por mora?"
-    respuesta: "Es una acción judicial prevista en el artículo 28 de la Ley 19.549 para que un juez ordene a la administración pronunciarse cuando dejó vencer los plazos o demoró más de lo razonable. No obliga a otorgar la pensión: obliga a resolver."
-  - pregunta: "¿Contra quién se presenta ahora que ANDIS cerró?"
-    respuesta: "El Decreto 942/2025 dispuso que el Ministerio de Salud actúa como continuador de ANDIS a todos sus efectos, y le asignó la conducción del otorgamiento de las pensiones por invalidez. Los trámites iniciados ante ANDIS siguen a cargo del Ministerio."
-  - pregunta: "¿Qué plazo fijan los jueces para que se resuelva la pensión?"
-    respuesta: "Depende del caso. En fallos recientes de la justicia federal se fijaron plazos de diez días en Paraná y de treinta días en Santa Rosa, en trámites que llevaban más de dos años sin respuesta."
+    respuesta: "Es una acción judicial prevista en el artículo 28 de la Ley 19.549 de Procedimientos Administrativos, cuyo texto actual le dio la Ley 27.742 en julio de 2024. Su lógica es simple: cuando el Estado no contesta, el interesado puede pedirle a un juez que lo obligue a contestar."
+  - pregunta: "ANDIS ya no existe: ¿quién responde hoy por su trámite?"
+    respuesta: "El Decreto de Necesidad y Urgencia 942/2025, publicado en el Boletín Oficial el 2 de enero de 2026, derogó la norma que había creado la Agencia Nacional de Discapacidad, incorporó una Secretaría Nacional de Discapacidad al Ministerio de Salud y le asignó a ese ministerio la conducción del otorgamiento, control, revisión y auditoría de las pensiones por invalidez. El propio decreto establece que el Ministerio de Salud actúa, a todos sus efectos, como continuador de ANDIS, y que los compromisos y obligaciones de la Agencia quedan a su cargo. En la práctica, eso significa que su solicitud no se perdió con el cambio de estructura: sigue pendiente, ahora en cabeza del Ministerio. En las sentencias de 2026 que se citan más abajo la demandada sigue figurando como ANDIS, pero quien debe responder es su continuador."
+  - pregunta: "¿Qué vienen resolviendo los jueces federales?"
+    respuesta: "Las sentencias recientes muestran un patrón bastante claro, y conviene conocerlo antes de decidir. En los tres casos, los trámites llevaban alrededor de dos años o más sin resolución. Los plazos fijados por los jueces fueron de diez y de treinta días."
 resumen:
   - Si la pensión lleva meses o años sin resolverse, el amparo por mora permite que un juez le fije a la administración un plazo para expedirse.
   - ANDIS fue absorbida por el Ministerio de Salud, que responde hoy por los trámites iniciados ante la Agencia.
@@ -24,7 +24,7 @@ Presentó la solicitud de pensión no contributiva por invalidez, juntó cada ce
 
 !! El juez puede fijarle a la administración un plazo para resolver y advertirle que, si no lo cumple, la solicitud se considerará aprobada.
 
-## Qué es el amparo por mora
+## ¿Qué es el amparo por mora?
 
 Es una acción judicial prevista en el artículo 28 de la [Ley 19.549 de Procedimientos Administrativos](https://www.argentina.gob.ar/normativa/nacional/ley-19549-22363/actualizacion), cuyo texto actual le dio la Ley 27.742 en julio de 2024. Su lógica es simple: cuando el Estado no contesta, el interesado puede pedirle a un juez que lo obligue a contestar.
 
@@ -32,13 +32,13 @@ Es una acción judicial prevista en el artículo 28 de la [Ley 19.549 de Procedi
 
 El trámite es breve. Presentado el pedido, el juez le exige al organismo que en cinco días hábiles judiciales explique las causas de la demora y diga en qué plazo va a resolver. De esa respuesta se le da traslado al solicitante por otros cinco días. Después, el juez acepta el plazo que propuso la administración si le parece razonable o, si no lo es o el organismo no informó ninguno, fija uno él mismo. Y en todos los casos puede agregar el apercibimiento de tener por aprobada la solicitud si la administración no respeta el nuevo plazo.
 
-## ANDIS ya no existe: quién responde hoy por su trámite
+## ANDIS ya no existe: ¿quién responde hoy por su trámite?
 
 El [Decreto de Necesidad y Urgencia 942/2025](https://www.argentina.gob.ar/normativa/nacional/norma-422010/texto), publicado en el Boletín Oficial el 2 de enero de 2026, derogó la norma que había creado la Agencia Nacional de Discapacidad, incorporó una Secretaría Nacional de Discapacidad al Ministerio de Salud y le asignó a ese ministerio la conducción del otorgamiento, control, revisión y auditoría de las pensiones por invalidez. El propio decreto establece que el Ministerio de Salud actúa, a todos sus efectos, como continuador de ANDIS, y que los compromisos y obligaciones de la Agencia quedan a su cargo.
 
 En la práctica, eso significa que su solicitud no se perdió con el cambio de estructura: sigue pendiente, ahora en cabeza del Ministerio. En las sentencias de 2026 que se citan más abajo la demandada sigue figurando como ANDIS, pero quien debe responder es su continuador.
 
-## Qué vienen resolviendo los jueces federales
+## ¿Qué vienen resolviendo los jueces federales?
 
 Las sentencias recientes muestran un patrón bastante claro, y conviene conocerlo antes de decidir.
 
