@@ -46,6 +46,18 @@ Archivo: `src/app/(site)/politica-de-privacidad/page.tsx`. Hallazgo 3.1 de la au
 - **Contacto:** se agregó info@vindexlegal.com.ar.
 - **Encabezado:** versión 2.1, diciembre de 2026. El sitemap toma la misma fecha.
 
+## Página del autor `/direccion` (22/12/2026, texto aprobado por el Dr. Retamal)
+
+Archivo: `src/app/(site)/direccion/page.tsx`. Hallazgo 3.6 de la auditoría.
+
+- **Áreas de actuación:** pasan a ser las siete del sitio, cada una con enlace a su página. Se quitaron Derecho Administrativo, Derecho Ambiental y Daños y Perjuicios, que contradecían la home, `/areas` y el schema.
+- **Secciones nuevas:** "Cómo trabaja", "Dónde actúa" y "Guías del blog", esta última con las tres notas más leídas. Todo el texto sale de datos que ya estaban en el sitio, sin antecedentes nuevos.
+- **Extensión:** de 104 a 289 palabras.
+- **Meta description:** de 97 a 147 caracteres.
+- **Sitemap:** fecha actualizada al 22/12/2026.
+
+**Las dos notas sin área ("Estafa virtual / banco" y "Secuestro de autos") quedan como están.** No hay un área que les corresponda: consumidor no es un servicio del sitio, y el secuestro de autos roza el contencioso administrativo excluido. Darles una es una decisión comercial.
+
 ### Paso manual pendiente: DNS de `www`
 
 1. En el panel de Cloudflare, entrá a **Workers & Pages → vindex → Settings → Domains & Routes → Add → Custom Domain**.

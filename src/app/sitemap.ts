@@ -12,7 +12,7 @@ const lastModified = {
   evaluacion: new Date('2026-10-07T12:00:00-03:00'),
   criterio: new Date('2026-10-06T12:00:00-03:00'),
   sistema: new Date('2026-10-06T12:00:00-03:00'),
-  direccion: new Date('2026-12-06T12:00:00-03:00'),
+  direccion: new Date('2026-12-22T12:00:00-03:00'),
   penalUrgente: new Date('2026-12-06T12:00:00-03:00'),
   sucesiones: new Date('2026-07-31T12:00:00-03:00'),
   blog: new Date('2026-10-07T12:00:00-03:00'),
