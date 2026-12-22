@@ -76,7 +76,7 @@ export function MobileMenu({ isOpen, pathname, onClose }: MobileMenuProps) {
 
         <SocialLinks className="mt-auto justify-center pb-5" />
 
-        <p className="text-center text-[10px] font-bold uppercase tracking-[0.35em] text-[var(--text-muted)]">
+        <p className="text-center text-[12px] font-bold uppercase tracking-[0.35em] text-[var(--text-muted)]">
           VINDEX LEGAL · La Plata
         </p>
       </div>

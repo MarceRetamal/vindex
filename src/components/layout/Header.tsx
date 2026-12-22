@@ -59,8 +59,9 @@ export function Header() {
           <Link href="/" className="group relative z-50 shrink-0 py-2" aria-label="VINDEX LEGAL, inicio">
             <span className="font-heading text-sm font-extrabold uppercase tracking-[0.35em] text-white transition-colors group-hover:text-[var(--accent-bright)] sm:text-base md:text-lg">
               VINDEX
-              <span className="ml-1.5 align-middle text-[0.55em] font-semibold tracking-[0.25em] text-[var(--vindex-silver)]">
-                LEGAL
+              {/* El espacio (en lugar de más margen) hace que el texto visible sea "VINDEX LEGAL", igual que el aria-label. */}
+              <span className="ml-0.5 align-middle text-[0.55em] font-semibold tracking-[0.25em] text-[var(--vindex-silver)]">
+                {' '}LEGAL
               </span>
             </span>
           </Link>

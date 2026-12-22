@@ -50,7 +50,7 @@ function TarjetaArea({
         destacada ? 'p-6 md:p-8' : 'p-5 md:p-6'
       )}
     >
-      <span className="text-[11px] font-bold tracking-[0.22em] text-[var(--accent)]">
+      <span className="text-[12px] font-bold tracking-[0.22em] text-[var(--accent)]">
         {String(numero).padStart(2, '0')}
       </span>
       <h3
