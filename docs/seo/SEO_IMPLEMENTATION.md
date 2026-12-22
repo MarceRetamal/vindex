@@ -23,7 +23,13 @@ Este lote no hace cambios de diseño ni reescribe copy existente. La única copy
 - **El H1 y el título visible de los tips no cambian.** `titulo_seo` solo afecta al `<title>` y a Open Graph, como en las notas. El `headline` del schema sigue siendo el título editorial.
 - **El `manifest` y el `alternateName` quedan como están.** "Estrategia jurídica para conflictos complejos" es la propuesta institucional que fija el propio encargo, así que no hay incoherencia que corregir.
 - **Seis títulos de notas siguen por encima de los 60 caracteres** con el sufijo: van de 61 a 72. Sus `titulo_seo` se aprobaron en el PR #38 y no se tocan sin pedido tuyo.
-- **El preloader no se toca:** es parte del diseño. Ver la sección 3.4 de la auditoría.
+
+## Preloader solo en la home (22/12/2026, aprobado por el Dr. Retamal)
+
+`src/components/motion/Preloader.tsx` decide una sola vez, al montarse, si la visita entró por `/` (`usePathname`). Como vive en el layout, no se vuelve a montar al navegar.
+
+- Si se entra por otra página, la pantalla no se renderiza, ni en el HTML del servidor ni después.
+- La home entra igual que antes: la pantalla de vidrio se ve en la primera visita de la sesión.
 
 ### Paso manual pendiente: DNS de `www`
 

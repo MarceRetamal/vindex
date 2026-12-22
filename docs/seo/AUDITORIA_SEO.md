@@ -102,15 +102,20 @@ Estas correcciones tocan texto jurídico, así que **requieren aprobación del t
 
 Son mediciones de laboratorio. GA4, Turnstile y Cloudflare Insights no cargaron en la prueba porque esta red los bloquea, así que **en la realidad el resultado es algo peor**. No hay datos de campo (CrUX): PageSpeed Insights agotó su cupo sin clave. **[●] Medir con PSI desde el navegador.**
 
-Causas, en orden de peso:
-1. **El preloader** (`src/components/motion/Preloader.tsx`).
-   - Es una pantalla completa con la "V" en la primera visita de cada sesión. Quien entra desde Google siempre está en su primera visita.
-   - Tapa la página 1,3 s *después* de que carga JavaScript y tarda 0,8 s más en desaparecer.
-   - Coincide con los 2,2 a 3,5 s de demora de renderizado que mide Lighthouse.
-   - **No lo toco sin autorización:** es parte del diseño congelado.
-2. Las animaciones de entrada (`data-reveal`), que mantienen el contenido invisible hasta que corre JavaScript. Pesan menos que el preloader.
-3. La portada de cada nota es el elemento LCP y se carga con `loading="lazy"`. Debería ir con prioridad, sin lazy (`ArticleShell`).
-4. JavaScript sin usar y polyfills de legado.
+Causas, medidas con pruebas A/B en el mismo build local (Lighthouse en móvil):
+
+1. **Las animaciones de entrada (`data-reveal`, en `FadeIn`).**
+   - El contenido arranca con `opacity: 0`, desplazado y desenfocado. Recién se muestra cuando JavaScript hidrata la página y corre la transición de 0,9 s.
+   - Con las animaciones desactivadas, el LCP de `/derecho-de-familia` baja de 4,0 a 3,0 s (puntaje de 85 a 94) y el de `/evaluacion`, de 3,8 a 3,1 s.
+   - Son parte del diseño congelado: **requieren autorización.**
+2. **El preloader** (`src/components/motion/Preloader.tsx`).
+   - Tapaba la página unos 2 s en la primera visita de cada sesión.
+   - Lighthouse no lo cuenta en el LCP (la pantalla no oculta el elemento para la métrica), pero el visitante sí lo veía.
+   - **Corregido el 22/12, con tu aprobación:** ahora solo aparece si se entra por la home. Medido sin el preloader, el LCP de las áreas no cambió (4,0 s).
+3. **Lo que queda, unos 2,5 s de demora de renderizado sin animaciones:** las fuentes, las animaciones del hero en la home, JavaScript sin usar y polyfills de legado. Falta medirlo por separado.
+4. **Portada de las notas:** se cargaba con `loading="lazy"` siendo el elemento LCP. Corregido en el lote 1.
+
+> **Corrección del 22/12.** Este diagnóstico atribuyó la demora primero a `loading.tsx` y después al preloader. Las pruebas A/B descartaron las dos hipótesis. La medición que sí mueve el LCP es la de las animaciones de entrada.
 
 **3.5. Títulos largos.** **[Build]**
 - 19 de 41 títulos superan los 60 caracteres con el sufijo " | VINDEX LEGAL", y Google los va a cortar.
@@ -167,7 +172,7 @@ Es una decisión de negocio que se cambia en el panel de Cloudflare (AI Crawl Co
    - Societario, y civil y comercial como área propia, solo si de verdad tomás esos casos.
    - Hoy ninguna página los ofrece. Crearlas sin casos reales detrás generaría consultas que no vas a atender.
 3. **Identidad.** La frase propuesta ("conflictos civiles, comerciales, patrimoniales y personales") cambia el copy de la home y de las áreas. La regla vigente es no reescribir el copy existente. Mi recomendación es **no** cambiar la identidad: lo que hoy rinde en Google son las búsquedas de personas (salud, familia). Solo ajustaría el `manifest` y el `alternateName` para que digan lo mismo que el resto.
-4. **Preloader y animaciones** (3.4). El preloader es la causa principal del LCP lento. Hay dos opciones: mostrarlo solo cuando se entra por la home, o acortarlo a unos 0,4 s. Las dos cambian lo que ve el visitante, así que necesitan tu autorización.
+4. **Animaciones de entrada** (3.4). Son la causa medida del LCP lento: quitarlas ahorra 1 s en las áreas. Hay dos opciones que mantienen el efecto: mostrar sin animación el bloque de arriba (lo que se ve al cargar) y animar solo lo que aparece al hacer scroll, o acortar la transición. Necesitan tu autorización. El preloader ya quedó solo en la home.
 5. **Texto de la política de privacidad** (3.1). Te paso el texto exacto de cada corrección para aprobar antes de publicarlo.
 6. **DNS de `www`** (3.2). Se hace desde el panel de Cloudflare: te dejo los pasos, o lo hago con la API si me autorizás.
 
