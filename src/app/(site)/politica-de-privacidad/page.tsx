@@ -144,7 +144,7 @@ export default function PoliticaPrivacidadPage() {
           {sections.map((section) => (
             <div
               key={section.num}
-              className="group grid border-b border-[var(--border-strong)] py-10 transition-colors duration-300 hover:bg-white/[0.01] md:grid-cols-[160px_1fr] md:gap-12 md:py-12"
+              className="group grid border-b border-[var(--border-strong)] py-7 transition-colors duration-300 hover:bg-white/[0.01] md:grid-cols-[160px_1fr] md:gap-12 md:py-8"
             >
               {/* Number + title */}
               <div className="mb-4 md:mb-0">

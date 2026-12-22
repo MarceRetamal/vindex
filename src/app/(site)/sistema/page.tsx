@@ -52,7 +52,7 @@ export default function SistemaPage() {
         description="El método no busca impresionar. Busca comprender, evaluar y actuar con precisión quirúrgica donde el margen de error es mínimo. Los movimientos aislados pierden juicios; la planificación sistemática ordena escenarios."
       />
 
-      <div className="mt-16 md:mt-24 relative">
+      <div className="mt-10 md:mt-14 relative">
         <div className="absolute left-[23px] top-0 bottom-0 w-px bg-gradient-to-b from-[var(--border-strong)] via-[var(--border-strong)] to-transparent md:left-[35px]" />
         
         <StaggerFadeIn delay={0.1} stagger={0.2}>
@@ -84,7 +84,7 @@ export default function SistemaPage() {
         </StaggerFadeIn>
       </div>
 
-      <div className="mt-24 md:mt-32">
+      <div className="mt-14 md:mt-16">
         <PageCta
           title="El sistema se adapta al conflicto, la contundencia permanece."
           description="Una evaluación técnica preliminar permite determinar qué fase de estructuración requiere su caso específico antes de avanzar."

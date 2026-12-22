@@ -88,7 +88,7 @@ export default function PenalUrgentePage() {
         description="Lo urgente no es explicar lo que pasó: es ordenar lo que sigue. VINDEX LEGAL interviene en causas penales en toda la Provincia de Buenos Aires, con base en La Plata. Evaluación confidencial del expediente, sin costo, en menos de 24 hs hábiles."
       />
 
-      <div className="mt-16 md:mt-24">
+      <div className="mt-10 md:mt-14">
         <SectionTitle as="h3" className="mb-6">
           Situaciones que atendemos
         </SectionTitle>
@@ -114,7 +114,7 @@ export default function PenalUrgentePage() {
         </div>
       </FadeIn>
 
-      <div className="mt-20 md:mt-28">
+      <div className="mt-12 md:mt-16">
         <SectionTitle as="h3" className="mb-6">
           Preguntas frecuentes
         </SectionTitle>
@@ -145,7 +145,7 @@ export default function PenalUrgentePage() {
         </p>
       </FadeIn>
 
-      <div className="mt-20 md:mt-32">
+      <div className="mt-12 md:mt-16">
         <PageCta
           eyebrow="Evaluación confidencial"
           title="Cada hora que pasa sin encuadre técnico es una hora que juega para la otra parte."

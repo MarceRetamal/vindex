@@ -27,7 +27,7 @@ export function Section({
   return (
     <section
       id={id}
-      className={`py-16 md:py-24 xl:py-32 ${variants[variant]} ${className}`}
+      className={`py-10 md:py-14 xl:py-16 ${variants[variant]} ${className}`}
     >
       <Container className={innerClassName}>{children}</Container>
     </section>

@@ -45,7 +45,7 @@ export default function EvaluacionPage() {
         description="Tu consulta es confidencial. Respondemos en un plazo máximo de 24 horas hábiles."
       />
 
-      <div className="mt-16 md:mt-24 grid gap-10 lg:grid-cols-[0.8fr_1.2fr] items-start">
+      <div className="mt-10 md:mt-14 grid gap-10 lg:grid-cols-[0.8fr_1.2fr] items-start">
         <StaggerFadeIn>
           <div className="grid gap-6">
             <SectionTitle className="mb-2">

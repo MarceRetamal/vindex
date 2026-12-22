@@ -52,7 +52,7 @@ export default function DireccionPage() {
         description="VINDEX LEGAL no es una firma anónima: cada caso es evaluado y dirigido por el Dr. Marcelo F. Retamal, abogado egresado de la Universidad Nacional de La Plata."
       />
 
-      <div className="mt-16 md:mt-24">
+      <div className="mt-10 md:mt-14">
         <FadeIn>
           <div data-glass className="glass flex flex-col items-center gap-6 rounded-[28px] p-6 text-center sm:flex-row sm:items-center sm:text-left md:p-8">
             {/* unoptimized: la foto es un .webp chico de /public; el sitio no usa el optimizador de imágenes de Next en Cloudflare. */}
@@ -171,7 +171,7 @@ export default function DireccionPage() {
         </div>
       </div>
 
-      <div className="mt-20 md:mt-32">
+      <div className="mt-12 md:mt-16">
         <PageCta
           title="Un caso mal dirigido no se corrige con una mejor estrategia después."
           description="Se decide ahora, con quién lo confía."

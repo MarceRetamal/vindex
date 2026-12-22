@@ -43,7 +43,7 @@ export default function AreasPage() {
         description="Trabajamos con personas y familias en La Plata y en toda la Provincia de Buenos Aires."
       />
 
-      <div className="mt-16 md:mt-24">
+      <div className="mt-10 md:mt-14">
         <StaggerFadeIn delay={0.1} stagger={0.1}>
           <div className="glass grid gap-px overflow-hidden rounded-[32px] bg-white/10">
             {filas.map((fila) => (
@@ -81,7 +81,7 @@ export default function AreasPage() {
         </StaggerFadeIn>
       </div>
 
-      <div className="mt-24 md:mt-32">
+      <div className="mt-14 md:mt-16">
         <PageCta
           eyebrow="Evaluación confidencial"
           title="¿No sabés en qué área entra tu caso?"

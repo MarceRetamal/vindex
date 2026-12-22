@@ -86,7 +86,7 @@ export default function SucesionesPage() {
         description="El patrimonio parado no se cuida solo: se devalúa, o se disputa. VINDEX LEGAL lleva sucesiones simples de punta a punta y particiones donde los herederos no logran un acuerdo. Relevamiento patrimonial y evaluación confidencial del caso."
       />
 
-      <div className="mt-16 md:mt-24">
+      <div className="mt-10 md:mt-14">
         <SectionTitle as="h3" className="mb-6">
           Situaciones que atendemos
         </SectionTitle>
@@ -99,7 +99,7 @@ export default function SucesionesPage() {
         </StaggerFadeIn>
       </div>
 
-      <div className="mt-20 md:mt-28">
+      <div className="mt-12 md:mt-16">
         <SectionTitle as="h3" className="mb-6">
           Preguntas frecuentes
         </SectionTitle>
@@ -130,7 +130,7 @@ export default function SucesionesPage() {
         </p>
       </FadeIn>
 
-      <div className="mt-20 md:mt-32">
+      <div className="mt-12 md:mt-16">
         <PageCta
           eyebrow="Evaluación confidencial"
           title="Cada mes que pasa sin resolver, el desacuerdo se vuelve más difícil de destrabar."

@@ -33,7 +33,7 @@ export default function BlogPage() {
         description="Guías escritas por un abogado sobre las situaciones que más consultas generan. Información general para orientarte antes de decidir."
       />
 
-      <div className="mt-16 md:mt-24">
+      <div className="mt-10 md:mt-14">
         {notas.length === 0 ? (
           <EmptyState
             title="Estamos preparando las primeras guías."
@@ -65,7 +65,7 @@ export default function BlogPage() {
         )}
       </div>
 
-      <div className="mt-20 md:mt-32">
+      <div className="mt-12 md:mt-16">
         <PageCta
           title="Leer orienta. Una consulta resuelve."
           description="Si tu situación necesita algo más que información general, contanos tu caso y te decimos qué podés hacer."

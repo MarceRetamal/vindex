@@ -57,7 +57,7 @@ export default function TipsPage() {
       {categorias.map((c) => {
         const items = tips.filter((t) => t.categoria === c.nombre)
         return (
-          <section key={c.ancla} id={c.ancla} className="mt-16 scroll-mt-28 md:mt-20">
+          <section key={c.ancla} id={c.ancla} className="mt-10 scroll-mt-28 md:mt-12">
             <div className="mb-6 flex items-end justify-between gap-4">
               <SectionTitle>
                 {c.nombre}
@@ -93,7 +93,7 @@ export default function TipsPage() {
         )
       })}
 
-      <div className="mt-20 md:mt-32">
+      <div className="mt-12 md:mt-16">
         <PageCta
           eyebrow="Evaluación confidencial"
           title="¿Tu situación es una de estas?"

@@ -160,7 +160,7 @@ export default async function TipPage({ params }: Props) {
         </p>
       </FadeIn>
 
-      <div className="mt-16 md:mt-24">
+      <div className="mt-10 md:mt-14">
         <PageCta
           eyebrow="Evaluación confidencial"
           title="¿Estás pasando por esto?"

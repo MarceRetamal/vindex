@@ -4,7 +4,7 @@ import { Container } from '@/components/ui/Container'
 
 export function Hero() {
   return (
-    <section className="relative pb-16 pt-10 sm:pt-14 md:pb-28 md:pt-20">
+    <section className="relative pb-10 pt-10 sm:pt-14 md:pb-14 md:pt-20">
       <Container>
         <div className="grid items-center gap-10 md:grid-cols-[1.1fr_0.9fr] md:gap-8">
           <div className="space-y-6 md:space-y-8">
