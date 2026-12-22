@@ -80,20 +80,14 @@ Estas correcciones tocan texto jurídico, así que **requieren aprobación del t
 - Además, `middleware.ts` solo redirige de http a https. No redirige www a la versión sin www.
 - Arreglo: un registro DNS `www` proxied y una regla de redirección 301 en Cloudflare, que se hace desde el panel. Como segunda línea, un 301 de www a la raíz en el middleware.
 
-**3.3. Carga del contenido.** **[Build]** **[LH]** `src/app/(site)/loading.tsx` define un esqueleto "Cargando…" para todo el grupo `(site)`.
+**3.3. Carga del contenido.** **[Build]** `src/app/(site)/loading.tsx` define un esqueleto "Cargando…" para todo el grupo `(site)`.
 
 - **Qué pasa:** en las 41 páginas, el HTML entrega primero ese esqueleto dentro de `<main>`. El contenido real va en un `<div hidden>` que JavaScript intercambia después.
-- **Impacto en buscadores:** Googlebot ejecuta JavaScript, así que indexa igual. Los rastreadores que no lo ejecutan (varios de IA y de redes sociales) ven el esqueleto.
-- **Impacto en velocidad:** el LCP se dispara por demora de renderizado. **[LH]**
+- **Impacto:** Googlebot ejecuta JavaScript y lo indexa igual. Los rastreadores que no ejecutan JavaScript (varios de IA y de redes sociales) solo ven el esqueleto.
+- **Por qué sobra:** las páginas son estáticas, así que el esqueleto no aporta nada.
+- **Estado:** corregido en el lote 1.
 
-  | Página | Demora de renderizado | LCP |
-  |---|---|---|
-  | `/` | 2,2 s | 3,1 s |
-  | `/derecho-de-familia` | 2,9 s | 3,5 s |
-  | `/evaluacion` | 3,0 s | 3,7 s |
-
-- **Por qué sobra:** las 41 páginas son estáticas, así que el esqueleto no aporta nada.
-- **Arreglo propuesto:** eliminar `loading.tsx`. Es un cambio de una línea y no altera el diseño.
+> **Corrección del 22/12.** En la primera versión de este diagnóstico atribuí a este archivo la demora del LCP. Una prueba A/B en el mismo build lo descartó: con y sin `loading.tsx`, el LCP de `/` es de 4,0 s y el de `/derecho-de-familia`, de 3,9 s. La causa real se explica en 3.4.
 
 ### P1: optimización fundamental
 
@@ -109,8 +103,12 @@ Estas correcciones tocan texto jurídico, así que **requieren aprobación del t
 Son mediciones de laboratorio. GA4, Turnstile y Cloudflare Insights no cargaron en la prueba porque esta red los bloquea, así que **en la realidad el resultado es algo peor**. No hay datos de campo (CrUX): PageSpeed Insights agotó su cupo sin clave. **[●] Medir con PSI desde el navegador.**
 
 Causas, en orden de peso:
-1. El punto 3.3.
-2. Las animaciones de entrada (`data-reveal`) y el preloader, que mantienen el contenido invisible hasta que corre JavaScript. **No las toco sin autorización:** son parte del diseño congelado.
+1. **El preloader** (`src/components/motion/Preloader.tsx`).
+   - Es una pantalla completa con la "V" en la primera visita de cada sesión. Quien entra desde Google siempre está en su primera visita.
+   - Tapa la página 1,3 s *después* de que carga JavaScript y tarda 0,8 s más en desaparecer.
+   - Coincide con los 2,2 a 3,5 s de demora de renderizado que mide Lighthouse.
+   - **No lo toco sin autorización:** es parte del diseño congelado.
+2. Las animaciones de entrada (`data-reveal`), que mantienen el contenido invisible hasta que corre JavaScript. Pesan menos que el preloader.
 3. La portada de cada nota es el elemento LCP y se carga con `loading="lazy"`. Debería ir con prioridad, sin lazy (`ArticleShell`).
 4. JavaScript sin usar y polyfills de legado.
 
@@ -169,7 +167,7 @@ Es una decisión de negocio que se cambia en el panel de Cloudflare (AI Crawl Co
    - Societario, y civil y comercial como área propia, solo si de verdad tomás esos casos.
    - Hoy ninguna página los ofrece. Crearlas sin casos reales detrás generaría consultas que no vas a atender.
 3. **Identidad.** La frase propuesta ("conflictos civiles, comerciales, patrimoniales y personales") cambia el copy de la home y de las áreas. La regla vigente es no reescribir el copy existente. Mi recomendación es **no** cambiar la identidad: lo que hoy rinde en Google son las búsquedas de personas (salud, familia). Solo ajustaría el `manifest` y el `alternateName` para que digan lo mismo que el resto.
-4. **Animaciones y preloader** (3.4, punto 2). Son la segunda causa del LCP. ¿Autorizás revisarlos sin cambiar cómo se ven?
+4. **Preloader y animaciones** (3.4). El preloader es la causa principal del LCP lento. Hay dos opciones: mostrarlo solo cuando se entra por la home, o acortarlo a unos 0,4 s. Las dos cambian lo que ve el visitante, así que necesitan tu autorización.
 5. **Texto de la política de privacidad** (3.1). Te paso el texto exacto de cada corrección para aprobar antes de publicarlo.
 6. **DNS de `www`** (3.2). Se hace desde el panel de Cloudflare: te dejo los pasos, o lo hago con la API si me autorizás.
 

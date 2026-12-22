@@ -1,0 +1,33 @@
+# Implementación SEO
+
+## Lote 1: cambios técnicos (22/12/2026)
+
+Este lote no hace cambios de diseño ni reescribe copy existente. La única copy nueva es la firma del autor en los tips y los títulos para Google.
+
+| # | Cambio | Archivos | Hallazgo |
+|---|---|---|---|
+| 1 | Se elimina el esqueleto "Cargando…" del grupo `(site)`. Ahora el contenido llega directo en el `<main>` del HTML, sin el bloque oculto que JavaScript tenía que intercambiar | `src/app/(site)/loading.tsx` (borrado) | 3.3 |
+| 2 | La portada de cada nota se carga de inmediato y con prioridad alta (`loading="eager"`, `fetchPriority="high"`). En los listados sigue diferida | `src/components/blog/Cover.tsx`, `ArticleShell.tsx` | 3.4 |
+| 3 | 301 de `www.vindexlegal.com.ar` a `vindexlegal.com.ar`, conservando la ruta y los parámetros. Solo actúa cuando exista el DNS de `www` (paso manual, abajo) | `src/middleware.ts` | 3.2 |
+| 4 | Fechas reales en el sitemap: home, `/direccion` y `/penal-urgente` pasan al 6/12/2026, el día del último cambio de contenido según git | `src/app/sitemap.ts` | 3.8 |
+| 5 | Title de la home: "Abogados en La Plata \| VINDEX LEGAL", alineado con el H1 | `src/app/(site)/page.tsx` | 3.6 |
+| 6 | Los tips aceptan `titulo_seo`, igual que las notas. Se cargaron 11 títulos de 60 caracteres o menos con el sufijo incluido | `scripts/build-content.mjs`, `src/lib/tips.ts`, `tips/[slug]/page.tsx`, `src/content/tips/*.md` | 3.5 |
+| 7 | La descripción del tip de la aseguradora baja de 178 a 151 caracteres | `src/content/tips/aseguradora-ofrece-pago-no-firmes-sin-leer.md` | 3.5 |
+| 8 | Title de `/evaluacion`: "Consulta jurídica confidencial en La Plata" (57 caracteres con el sufijo) | `src/app/(site)/evaluacion/page.tsx` | 3.5 |
+| 9 | Schema Person con `@id`, `image` (foto real), `worksFor` y `knowsAbout`. La lista de áreas es una sola constante para el estudio y el abogado | `src/lib/schema.ts` | 3.6 |
+| 10 | Autor visible en los tips, con el mismo formato que en las notas: "Por Marcelo Fabián Retamal · Abogado (UNLP)" | `src/app/(site)/tips/[slug]/page.tsx` | 3.6 |
+| 11 | `llms.txt` deja de mencionar la matrícula, que se quitó del sitio el 6/12 | `public/llms.txt` | 3.7 |
+
+### Decisiones
+
+- **El H1 y el título visible de los tips no cambian.** `titulo_seo` solo afecta al `<title>` y a Open Graph, como en las notas. El `headline` del schema sigue siendo el título editorial.
+- **El `manifest` y el `alternateName` quedan como están.** "Estrategia jurídica para conflictos complejos" es la propuesta institucional que fija el propio encargo, así que no hay incoherencia que corregir.
+- **Seis títulos de notas siguen por encima de los 60 caracteres** con el sufijo: van de 61 a 72. Sus `titulo_seo` se aprobaron en el PR #38 y no se tocan sin pedido tuyo.
+- **El preloader no se toca:** es parte del diseño. Ver la sección 3.4 de la auditoría.
+
+### Paso manual pendiente: DNS de `www`
+
+1. En el panel de Cloudflare, entrá a **Workers & Pages → vindex → Settings → Domains & Routes → Add → Custom Domain**.
+2. Escribí `www.vindexlegal.com.ar` y confirmá. Cloudflare crea solo el registro DNS y el certificado. Si ya existe un registro `www`, hay que borrarlo antes.
+3. Esperá unos minutos a que el certificado figure como activo.
+4. Verificá que `https://www.vindexlegal.com.ar/areas` responda `301` con `Location: https://vindexlegal.com.ar/areas`.

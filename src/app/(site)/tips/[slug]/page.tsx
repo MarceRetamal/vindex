@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!tip) return buildMetadata({ title: 'Tip no encontrado', description: '', path: '/tips' })
 
   return buildMetadata({
-    title: tip.titulo,
+    title: tip.tituloSeo || tip.titulo,
     description: tip.descripcion,
     path: `/tips/${tip.slug}`,
     type: 'article',
@@ -81,7 +81,8 @@ export default async function TipPage({ params }: Props) {
             {tip.titulo}
           </h1>
           <p className="mt-5 text-[13px] font-medium text-[var(--text-muted)]">
-            Lectura: {tip.minutos} min · Actualizado el {formatearFecha(tip.actualizado)}
+            Por <span className="text-[var(--text-secondary)]">Marcelo Fabián Retamal</span> · Abogado (UNLP)
+            · Lectura: {tip.minutos} min · Actualizado el {formatearFecha(tip.actualizado)}
           </p>
         </div>
       </FadeIn>

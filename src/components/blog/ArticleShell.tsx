@@ -80,7 +80,7 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
       {nota.imagen ? (
         <FadeIn delay={0.04}>
           <div className="mt-8 max-w-3xl overflow-hidden rounded-[24px] border border-white/10">
-            <Cover src={nota.imagen} />
+            <Cover src={nota.imagen} prioritaria />
           </div>
         </FadeIn>
       ) : null}

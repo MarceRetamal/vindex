@@ -37,6 +37,14 @@ export function middleware(request: NextRequest) {
 
   if (!HOSTS_PRODUCCION.has(host)) return NextResponse.next()
 
+  // www → dominio sin www (301): una sola versión del sitio para Google, la
+  // misma que declaran las canónicas. Solo actúa cuando el registro DNS de
+  // www apunta a este Worker; mientras no exista, www no llega hasta acá.
+  if (host === 'www.vindexlegal.com.ar') {
+    const destino = new URL(request.nextUrl.pathname + request.nextUrl.search, 'https://vindexlegal.com.ar')
+    return NextResponse.redirect(destino, 301)
+  }
+
   const protocolo =
     request.headers.get('x-forwarded-proto')?.split(',')[0].trim().toLowerCase() ??
     request.nextUrl.protocol.replace(':', '')

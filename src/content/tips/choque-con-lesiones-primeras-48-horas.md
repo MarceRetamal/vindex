@@ -1,5 +1,6 @@
 ---
 titulo: "Choque con lesiones: qué hacer en las primeras 48 horas"
+titulo_seo: "Choque con lesiones: qué hacer en 48 horas"
 descripcion: "Después de un choque con lesiones, lo que hagas en los primeros días importa: atención médica, pruebas, datos del otro conductor y qué evitar firmar."
 categoria: "Tránsito"
 fecha: "2026-10-07"

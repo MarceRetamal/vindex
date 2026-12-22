@@ -1,5 +1,6 @@
 ---
 titulo: "Tu obra social o prepaga te negó un tratamiento: qué hacer"
+titulo_seo: "Prepaga u obra social te niega un tratamiento"
 descripcion: "Pasos concretos cuando la cobertura de salud te niega o demora un tratamiento, medicamento o cirugía: qué pedir, qué guardar y cuándo conviene un amparo."
 categoria: "Amparos"
 fecha: "2026-10-07"

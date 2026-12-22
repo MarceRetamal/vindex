@@ -1,5 +1,6 @@
 ---
 titulo: "IOMA te niega o demora una cobertura: cómo reclamar"
+titulo_seo: "IOMA niega o demora cobertura: cómo reclamar"
 descripcion: "Si IOMA niega o demora un medicamento, estudio o tratamiento, estos son los pasos: reclamo escrito, certificado médico y cuándo conviene un amparo."
 categoria: "Amparos"
 fecha: "2026-10-07"

@@ -10,7 +10,7 @@ import { PageShell } from '@/components/ui/PageShell'
 import { SectionTitle } from '@/components/ui/SectionTitle'
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Contanos tu caso | Consulta jurídica en La Plata',
+  title: 'Consulta jurídica confidencial en La Plata',
   description:
     'Contanos qué pasó y te decimos qué podés hacer. Consulta confidencial con respuesta en un plazo máximo de 24 horas hábiles. La Plata y provincia.',
   path: '/evaluacion',

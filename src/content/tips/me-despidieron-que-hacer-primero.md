@@ -1,5 +1,6 @@
 ---
 titulo: "Te despidieron: lo primero que tenés que hacer"
+titulo_seo: "Me despidieron: qué hacer primero"
 descripcion: "Si te despidieron, estos pasos ayudan a proteger tu reclamo: guardar pruebas, no firmar renuncias y dejar constancia por escrito de lo que pasó."
 categoria: "Laboral"
 fecha: "2026-10-07"
