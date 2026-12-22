@@ -1,6 +1,7 @@
 ---
 titulo: "La aseguradora te ofrece un pago: no firmes sin leer"
-descripcion: "Antes de aceptar una oferta de la aseguradora tras un accidente, mirá qué estás firmando: muchos recibos cierran todo reclamo futuro, incluso por lesiones que aún no aparecieron."
+titulo_seo: "Oferta de la aseguradora: no firmes sin leer"
+descripcion: "Antes de aceptar la oferta de la aseguradora, mirá qué firmás: muchos recibos cierran todo reclamo futuro, incluso por lesiones que aún no aparecieron."
 categoria: "Tránsito"
 fecha: "2026-10-07"
 actualizado: "2026-10-07"

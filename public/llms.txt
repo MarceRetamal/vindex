@@ -25,7 +25,7 @@
 
 - [Inicio](https://vindexlegal.com.ar/): presentación del estudio.
 - [Áreas de práctica](https://vindexlegal.com.ar/areas): listado de todas las áreas.
-- [Dirección del estudio](https://vindexlegal.com.ar/direccion): perfil profesional y matrícula del Dr. Marcelo F. Retamal, ubicación de la oficina.
+- [Dirección del estudio](https://vindexlegal.com.ar/direccion): perfil profesional del Dr. Marcelo F. Retamal, ubicación de la oficina.
 - [Evaluación del caso](https://vindexlegal.com.ar/evaluacion): formulario de consulta confidencial.
 
 ## Contenido informativo

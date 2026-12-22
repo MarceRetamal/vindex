@@ -1,5 +1,6 @@
 ---
 titulo: "Discapacidad: qué hacer si te niegan prestaciones, el CUD o la pensión"
+titulo_seo: "Discapacidad: CUD o pensión negada, qué hacer"
 descripcion: "Qué reunir y qué reclamar cuando te niegan o demoran prestaciones de discapacidad, el certificado (CUD) o una pensión. Cuándo corresponde un amparo."
 categoria: "Amparos"
 fecha: "2026-10-07"

@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { buildMetadata } from '@/lib/metadata'
-import { AREAS, obtenerArea } from '@/data/areas'
+import { AREAS, DETALLE_AREA, obtenerArea } from '@/data/areas'
 import { obtenerNotas, formatearFecha } from '@/lib/blog'
 import { obtenerTips } from '@/lib/tips'
 import { FadeIn } from '@/components/motion/FadeIn'
@@ -48,6 +48,7 @@ export default async function AreaPage({ params }: Props) {
   const { area } = await params
   const data = obtenerArea(area)
   if (!data) notFound()
+  const detalle = DETALLE_AREA[area]
 
   const tips = obtenerTips()
     .filter((t) => t.categoria === data.categoriaTips)
@@ -115,6 +116,23 @@ export default async function AreaPage({ params }: Props) {
           </div>
         </StaggerFadeIn>
       </div>
+
+      {detalle ? (
+        <div className="mt-20 grid gap-12 md:mt-28 md:grid-cols-2">
+          <FadeIn>
+            <SectionTitle className="mb-6">Dónde se tramita</SectionTitle>
+            <p className="text-[15px] leading-relaxed text-[var(--text-secondary)] md:text-[16px]">{detalle.donde}</p>
+          </FadeIn>
+          <FadeIn delay={0.05}>
+            <SectionTitle className="mb-6">Qué traer a la primera consulta</SectionTitle>
+            <ul className="list-disc space-y-2 pl-5 text-[15px] leading-relaxed text-[var(--text-secondary)] md:text-[16px]">
+              {detalle.documentos.map((d) => (
+                <li key={d}>{d}</li>
+              ))}
+            </ul>
+          </FadeIn>
+        </div>
+      ) : null}
 
       <div className="mt-20 md:mt-28">
         <SectionTitle className="mb-6">

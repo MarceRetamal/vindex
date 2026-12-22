@@ -166,6 +166,7 @@ function generar() {
   const tips = leerCarpeta(TIPS_DIR, 'tips').map(({ slug, datos, resumen, cuerpo, fecha, html }) => ({
     slug,
     titulo: datos.titulo,
+    tituloSeo: datos.titulo_seo || '',
     descripcion: datos.descripcion || '',
     categoria: datos.categoria || 'General',
     // Slug de la nota del blog que desarrolla el tema en profundidad (opcional).

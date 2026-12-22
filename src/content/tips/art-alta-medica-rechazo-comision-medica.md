@@ -1,5 +1,6 @@
 ---
 titulo: "La ART te dio el alta o rechazó tu caso: qué podés hacer"
+titulo_seo: "ART: alta médica o rechazo, qué podés hacer"
 descripcion: "Si la ART te dio el alta sin estar recuperado o rechazó tu accidente o enfermedad, hay vías para discutirlo: comisión médica y después la justicia."
 categoria: "ART"
 fecha: "2026-10-07"

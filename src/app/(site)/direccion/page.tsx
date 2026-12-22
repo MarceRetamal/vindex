@@ -1,16 +1,20 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
+import Link from 'next/link'
 import { buildMetadata } from '@/lib/metadata'
 import { FadeIn } from '@/components/motion/FadeIn'
 import { PageCta } from '@/components/ui/PageCta'
 import { PageIntro } from '@/components/ui/PageIntro'
 import { PageShell } from '@/components/ui/PageShell'
 import { SectionTitle } from '@/components/ui/SectionTitle'
+import { LinkList } from '@/components/ui/LinkList'
+import { AREAS, OTROS_SERVICIOS } from '@/data/areas'
+import { obtenerNota } from '@/lib/blog'
 
 export const metadata: Metadata = buildMetadata({
   title: 'Marcelo F. Retamal, abogado en La Plata',
   description:
-    'Marcelo F. Retamal, abogado (UNLP) en La Plata. Trayectoria y áreas de actuación de VINDEX LEGAL.',
+    'Marcelo Fabián Retamal, abogado (UNLP) y director de VINDEX LEGAL en La Plata. Familia, laboral, ART, salud y discapacidad, accidentes, penal y sucesiones.',
   path: '/direccion',
 })
 
@@ -20,14 +24,24 @@ const credentials = {
   photoSrc: '/marcelo-retamal.webp',
 }
 
+// Las mismas siete áreas que la home, /areas y el schema.
 const areasOfPractice = [
-  'Derecho de Familia',
-  'Derecho Laboral',
-  'Derecho Penal',
-  'Daños y Perjuicios',
-  'Derecho Administrativo',
-  'Derecho Ambiental',
+  ...AREAS.map((a) => ({ href: `/${a.slug}`, nombre: a.nombre })),
+  ...OTROS_SERVICIOS.map((s) => ({ href: s.href, nombre: s.titulo })),
 ]
+
+// Las notas más leídas según Search Console (nov. 2026).
+const notasDestacadas = [
+  'amparo-por-mora-andis-pension-no-contributiva',
+  'cuota-alimentaria-cuanto-corresponde-hasta-cuando',
+  'no-me-dejan-ver-a-mis-hijos-impedimento-contacto',
+]
+  .map((slug) => obtenerNota(slug))
+  .filter((nota) => nota !== undefined)
+  .map((nota) => ({ href: `/blog/${nota.slug}`, texto: nota.titulo }))
+
+const enlace = 'text-[var(--text-primary)] underline decoration-white/20 underline-offset-4 transition-colors hover:text-white hover:decoration-white/60'
+const parrafo = 'max-w-3xl text-[15px] leading-relaxed text-[var(--text-secondary)] md:text-[16px]'
 
 export default function DireccionPage() {
   return (
@@ -61,6 +75,39 @@ export default function DireccionPage() {
         </FadeIn>
 
         <div className="mt-14">
+          <SectionTitle className="mb-5">Cómo trabaja</SectionTitle>
+          <FadeIn delay={0.05}>
+            <p className={parrafo}>
+              Cada consulta la lee y la evalúa personalmente el Dr. Retamal, sin intermediarios. Antes de proponer
+              cualquier medida, se reconstruye qué pasó, qué documentación existe y qué plazos están corriendo. Recién
+              entonces se define la vía: negociación, reclamo administrativo o juicio. El método está explicado en{' '}
+              <Link href="/criterio" className={enlace}>
+                Criterio
+              </Link>{' '}
+              y en{' '}
+              <Link href="/sistema" className={enlace}>
+                Sistema
+              </Link>
+              .
+            </p>
+          </FadeIn>
+        </div>
+
+        <div className="mt-14">
+          <SectionTitle className="mb-5">Dónde actúa</SectionTitle>
+          <FadeIn delay={0.05}>
+            <p className={parrafo}>
+              El estudio tiene sede en La Plata y actúa ante los tribunales de la Provincia de Buenos Aires. Las
+              consultas se reciben por el{' '}
+              <Link href="/evaluacion" className={enlace}>
+                formulario de evaluación
+              </Link>{' '}
+              o por WhatsApp, con respuesta dentro de las 24 horas hábiles.
+            </p>
+          </FadeIn>
+        </div>
+
+        <div className="mt-14">
           <SectionTitle className="mb-5">
             Dónde estamos
           </SectionTitle>
@@ -92,14 +139,34 @@ export default function DireccionPage() {
           <FadeIn delay={0.1}>
             <div className="flex flex-wrap gap-2">
               {areasOfPractice.map((area) => (
-                <span
-                  key={area}
-                  className="glass rounded-full px-3.5 py-1.5 text-xs font-semibold text-[var(--text-secondary)]"
+                <Link
+                  key={area.href}
+                  href={area.href}
+                  className="glass rounded-full px-3.5 py-1.5 text-xs font-semibold text-[var(--text-secondary)] transition-colors hover:text-white"
                 >
-                  {area}
-                </span>
+                  {area.nombre}
+                </Link>
               ))}
             </div>
+          </FadeIn>
+        </div>
+
+        <div className="mt-14">
+          <SectionTitle className="mb-5">Guías del blog</SectionTitle>
+          <FadeIn delay={0.1}>
+            <p className={parrafo}>
+              El Dr. Retamal escribe las guías del{' '}
+              <Link href="/blog" className={enlace}>
+                blog
+              </Link>{' '}
+              y los{' '}
+              <Link href="/tips" className={enlace}>
+                tips
+              </Link>{' '}
+              del sitio: explicaciones prácticas sobre familia, trabajo, salud y discapacidad, accidentes, sucesiones y
+              defensa penal, con las normas vigentes y la fecha de su última actualización.
+            </p>
+            <LinkList items={notasDestacadas} className="mt-6 space-y-3" />
           </FadeIn>
         </div>
       </div>

@@ -9,12 +9,12 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   ...buildMetadata({
-    title: 'VINDEX LEGAL | Estudio Jurídico en La Plata, Buenos Aires',
+    title: 'Abogados en La Plata | VINDEX LEGAL',
     description:
       'Estudio jurídico en La Plata: familia, accidentes de tránsito, laboral, ART y amparos de salud. Consulta confidencial con respuesta en 24 hs hábiles.',
   }),
   title: {
-    absolute: 'VINDEX LEGAL | Estudio Jurídico en La Plata, Buenos Aires',
+    absolute: 'Abogados en La Plata | VINDEX LEGAL',
   },
 }
 

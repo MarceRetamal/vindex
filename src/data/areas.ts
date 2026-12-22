@@ -399,3 +399,63 @@ export const SERVICIO_POR_MATERIA: Record<string, { href: string; titulo: string
 export const CATEGORIA_TIP_POR_MATERIA: Record<string, string> = Object.fromEntries(
   AREAS.map((a) => [a.materia, a.categoriaTips])
 )
+
+// Dónde se tramita y qué traer a la primera consulta, por área (lote 3 SEO,
+// 22/12/2026). Solo normas de cita segura; el resto queda sin cita.
+export const DETALLE_AREA: Record<string, { donde: string; documentos: string[] }> = {
+  'derecho-de-familia': {
+    donde:
+      'Los reclamos sobre hijos (cuota, cuidado personal, comunicación) se tramitan ante el juzgado de familia del lugar donde el niño o la niña tiene su centro de vida (art. 716 del Código Civil y Comercial). Si viven en La Plata, interviene un juzgado de familia del Departamento Judicial La Plata. Muchos reclamos empiezan con una instancia de conciliación en el propio juzgado antes del juicio.',
+    documentos: [
+      'DNI y partidas de nacimiento de los hijos (y de matrimonio, si corresponde).',
+      'Recibos de sueldo o constancias de tus ingresos y, si los tenés, datos del trabajo o ingresos del otro progenitor.',
+      'Comprobantes de gastos de los chicos: colegio, salud, actividades, vivienda.',
+      'Acuerdos, actas de mediación o resoluciones judiciales anteriores.',
+      'Mensajes o constancias de incumplimientos (pagos que no llegan, visitas impedidas).',
+    ],
+  },
+  'accidentes-de-transito': {
+    donde:
+      'El reclamo contra el responsable y su aseguradora tramita ante la justicia civil de la Provincia de Buenos Aires. Antes de demandar es obligatoria la mediación prejudicial (Ley 13.951). El plazo general para reclamar los daños es de tres años desde el accidente (art. 2561 del Código Civil y Comercial).',
+    documentos: [
+      'DNI, licencia de conducir y cédula del vehículo.',
+      'Datos del otro vehículo, del conductor y de su aseguradora (póliza o número de siniestro).',
+      'Denuncia policial o acta, y la denuncia hecha ante tu propia aseguradora.',
+      'Certificados de atención médica, estudios y comprobantes de gastos.',
+      'Fotos del lugar y de los daños, presupuestos o facturas de reparación, y datos de testigos.',
+    ],
+  },
+  'derecho-laboral': {
+    donde:
+      'Los reclamos laborales se tramitan ante la justicia del trabajo de la Provincia de Buenos Aires, con el procedimiento de la Ley 15.057. Las acciones derivadas del contrato de trabajo prescriben a los dos años (art. 256 de la Ley de Contrato de Trabajo), por eso conviene consultar apenas termina la relación o empieza el conflicto.',
+    documentos: [
+      'DNI y recibos de sueldo (todos los que tengas).',
+      'Telegramas y cartas documento enviados o recibidos.',
+      'Constancia de alta o, si trabajabas en negro, pruebas de la relación: mensajes, fotos, transferencias, datos de compañeros.',
+      'Horarios y tareas que hacías, y la fecha de ingreso real.',
+      'Certificado de trabajo o constancias de aportes, si te los entregaron.',
+    ],
+  },
+  'accidentes-laborales-art': {
+    donde:
+      'Antes de ir a juicio, la ley exige pasar por las comisiones médicas (Ley 27.348, a la que adhirió la Provincia de Buenos Aires). Lo que decide la comisión médica puede revisarse luego ante la justicia del trabajo provincial. Cada etapa tiene plazos cortos: conviene consultar antes de firmar o de dejar vencer un dictamen.',
+    documentos: [
+      'DNI y datos del empleador y de la ART.',
+      'Número de siniestro o constancia de la denuncia del accidente.',
+      'Certificados médicos, estudios y alta médica, si te la dieron.',
+      'Dictámenes o citaciones de la comisión médica.',
+      'Recibos de sueldo de los últimos meses.',
+    ],
+  },
+  'amparos-salud-discapacidad': {
+    donde:
+      'El juzgado competente depende de contra quién sea el reclamo: IOMA, una obra social, una prepaga o un organismo de discapacidad. Lo definimos en la primera consulta. Lo decisivo para un amparo es acreditar la prescripción médica, el pedido formal y la negativa o la demora del financiador.',
+    documentos: [
+      'DNI y credencial de afiliación.',
+      'Certificado Único de Discapacidad (CUD), si lo tenés.',
+      'Prescripción médica y resumen de historia clínica firmados por el profesional tratante.',
+      'Pedidos presentados al financiador y sus respuestas, o la constancia de que no respondieron.',
+      'Presupuesto del tratamiento, medicamento o prestador.',
+    ],
+  },
+}

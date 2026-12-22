@@ -1,5 +1,6 @@
 ---
 titulo: "Querés divorciarte y la otra persona no acepta: qué necesitás"
+titulo_seo: "Divorcio sin acuerdo: qué necesitás presentar"
 descripcion: "El divorcio puede pedirlo uno solo, sin alegar causa. Qué hay que presentar, qué se discute después y qué documentos conviene tener a mano."
 categoria: "Familia"
 fecha: "2026-10-07"

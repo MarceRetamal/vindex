@@ -6,6 +6,8 @@ import tipsGenerados from '@/content/tips.generated.json'
 export type Tip = {
   slug: string
   titulo: string
+  /** Título para Google (<title>), más corto que el editorial. Vacío si no hay. */
+  tituloSeo?: string
   descripcion: string
   categoria: string
   /** Slug de la nota del blog que desarrolla el tema completo. Vacío si no hay. */

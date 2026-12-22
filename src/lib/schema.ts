@@ -10,11 +10,25 @@ import { SITE_URL, contacto, redesSociales } from '@/data/site'
 const ID_ESTUDIO = `${SITE_URL}/#estudio`
 const URL_GOOGLE_MAPS = redesSociales.find((r) => r.red === 'google')?.href
 
+// Áreas en las que trabaja el estudio (y su abogado), iguales en todo el schema.
+const AREAS_DE_TRABAJO = [
+  'Derecho de Familia',
+  'Accidentes de Tránsito',
+  'Derecho Laboral',
+  'Riesgos del Trabajo (ART)',
+  'Amparos de Salud y Discapacidad',
+  'Derecho Penal',
+  'Sucesiones',
+]
+
 const abogado = {
   '@type': 'Person',
+  '@id': `${SITE_URL}/direccion#abogado`,
   name: 'Marcelo Fabián Retamal',
   jobTitle: 'Abogado',
   url: `${SITE_URL}/direccion`,
+  image: `${SITE_URL}/marcelo-retamal.webp`,
+  worksFor: { '@id': ID_ESTUDIO },
 } as const
 
 export const legalServiceSchema = {
@@ -44,16 +58,9 @@ export const legalServiceSchema = {
   attorney: {
     ...abogado,
     alumniOf: 'Universidad Nacional de La Plata',
+    knowsAbout: AREAS_DE_TRABAJO,
   },
-  knowsAbout: [
-    'Derecho de Familia',
-    'Accidentes de Tránsito',
-    'Derecho Laboral',
-    'Riesgos del Trabajo (ART)',
-    'Amparos de Salud y Discapacidad',
-    'Derecho Penal',
-    'Sucesiones',
-  ],
+  knowsAbout: AREAS_DE_TRABAJO,
   // Perfiles oficiales del estudio fuera de este sitio. Le confirman a Google
   // y a los modelos de IA que "VINDEX LEGAL — Marcelo F. Retamal" es una sola
   // entidad (y no otra con nombre parecido). Se cargan en src/data/site.ts.

@@ -1,5 +1,6 @@
 ---
 titulo: "Trabajás en negro: cómo juntar pruebas antes de reclamar"
+titulo_seo: "Trabajo en negro: cómo juntar pruebas"
 descripcion: "Si trabajás sin registrar o mal registrado, estas son las pruebas que ayudan a demostrar la relación laboral: mensajes, pagos, fotos y testigos."
 categoria: "Laboral"
 fecha: "2026-10-07"

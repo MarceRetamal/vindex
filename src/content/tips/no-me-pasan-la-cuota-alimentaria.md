@@ -1,5 +1,6 @@
 ---
 titulo: "No me pasan la cuota alimentaria: qué hacer paso a paso"
+titulo_seo: "No me pasan la cuota alimentaria: qué hacer"
 descripcion: "Qué hacer si el otro progenitor no paga la cuota alimentaria o todavía no hay una fijada: ejecución, descuento por recibo y qué pruebas juntar."
 categoria: "Familia"
 fecha: "2026-10-07"
