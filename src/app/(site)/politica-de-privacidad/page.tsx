@@ -34,14 +34,14 @@ const sections = [
     num: '03',
     title: 'Finalidades del Tratamiento',
     content: [
-      'Los datos personales recopilados son utilizados exclusivamente para las siguientes finalidades: gestionar y responder consultas jurídicas recibidas por cualquier canal habilitado; prestar los servicios legales contratados y administrar la relación cliente-estudio; enviar comunicaciones relacionadas con el estado de expedientes, plazos procesales y novedades del caso; atender consultas a través del canal de WhatsApp Business, mediante sistemas de inteligencia artificial con carácter orientativo e informativo; y cumplir obligaciones legales, reglamentarias y deontológicas aplicables al ejercicio de la abogacía en la Provincia de Buenos Aires (Ley N° 5.177 y normativa del CAJLP).',
+      'Los datos personales recopilados son utilizados exclusivamente para las siguientes finalidades: gestionar y responder consultas jurídicas recibidas por cualquier canal habilitado; prestar los servicios legales contratados y administrar la relación cliente-estudio; enviar comunicaciones relacionadas con el estado de expedientes, plazos procesales y novedades del caso; atender consultas a través del canal de WhatsApp Business, incluidas respuestas automáticas de carácter orientativo e informativo; y cumplir obligaciones legales, reglamentarias y deontológicas aplicables al ejercicio de la abogacía en la Provincia de Buenos Aires (Ley N° 5.177 y normativa del CAJLP).',
     ],
   },
   {
     num: '04',
-    title: 'Canal de WhatsApp Business e Inteligencia Artificial',
+    title: 'Canal de WhatsApp Business',
     content: [
-      'VINDEX LEGAL utiliza WhatsApp Business API (Meta Platforms, Inc.) como canal oficial de comunicación. Las interacciones realizadas a través de este canal pueden ser procesadas por sistemas de inteligencia artificial para clasificar y priorizar consultas entrantes, brindar orientación general de carácter informativo sobre el ordenamiento jurídico argentino, y derivar la comunicación al profesional responsable cuando corresponda.',
+      'VINDEX LEGAL utiliza WhatsApp Business API (Meta Platforms, Inc.) como canal oficial de comunicación. Las consultas recibidas por este canal pueden ser respondidas inicialmente por un sistema de respuestas automáticas programadas, que no utiliza inteligencia artificial, para brindar orientación general de carácter informativo y derivar la comunicación al profesional responsable.',
       'Las respuestas automatizadas tienen carácter meramente orientativo e informativo. No constituyen asesoramiento jurídico, no crean relación abogado-cliente y no reemplazan la consulta profesional personalizada.',
       'Los mensajes intercambiados a través de WhatsApp están sujetos adicionalmente a la Política de Privacidad de WhatsApp y las condiciones de Meta Platforms, Inc.',
     ],

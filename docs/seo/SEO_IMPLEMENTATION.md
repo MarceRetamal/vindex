@@ -38,7 +38,7 @@ Archivo: `src/app/(site)/politica-de-privacidad/page.tsx`. Hallazgo 3.1 de la au
 - **Errores de texto:** el dominio decía "VINDEX LEGAL.website" y el nombre aparecía duplicado ("VINDEX LEGAL LEGAL").
 - **Datos sensibles:** el texto ahora se apoya en la voluntariedad (art. 7, inc. 1, Ley 25.326) y en el secreto profesional.
 - **Conservación:** se informa el resguardo temporal en Cloudflare KV, que se borra a los 30 días.
-- **Proveedores:** ahora figuran los reales (Google Analytics, Turnstile y el proveedor de correo). Se quitó "Google LLC (servicios de inteligencia artificial)": el bot de WhatsApp no usa IA de Google.
+- **Proveedores:** ahora figuran los reales (Google Analytics, Turnstile y el proveedor de correo). Se quitaron las menciones de inteligencia artificial (secciones 03, 04 y 07): el bot de WhatsApp no usa IA; da respuestas automáticas programadas.
 - **Derechos:**
   - se quitó la portabilidad, que no está en la Ley 25.326;
   - se agregaron los plazos de los arts. 14 (10 días corridos) y 16 (5 días hábiles);
