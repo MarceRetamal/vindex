@@ -179,7 +179,7 @@ export default function DireccionPage() {
           title="Un caso mal dirigido no se corrige con una mejor estrategia después."
           description="Se decide ahora, con quién lo confía."
           buttonHref="/evaluacion"
-          buttonLabel="Solicitar Evaluación del Caso"
+          buttonLabel="Contar mi caso"
         />
       </div>
     </PageShell>

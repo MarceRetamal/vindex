@@ -2,12 +2,12 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 import { fontBody, fontHeading, fontItalic } from '@/lib/fonts'
 import { legalServiceSchema } from '@/lib/schema'
-import { SITE_URL } from '@/data/site'
+import { LEMA, SITE_URL } from '@/data/site'
 import { JsonLd } from '@/components/seo/JsonLd'
 import { GoogleAnalytics } from '@/components/analytics/GoogleAnalytics'
 
 const descripcion =
-  'Estudio jurídico en La Plata: familia, accidentes de tránsito, laboral, ART y amparos de salud.'
+  `${LEMA} en La Plata y toda la Provincia de Buenos Aires: familia, tránsito, laboral, ART y salud.`
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

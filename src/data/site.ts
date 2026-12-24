@@ -13,9 +13,14 @@ export const contacto = {
   email: 'info@vindexlegal.com.ar',
 }
 
+// Posicionamiento institucional: se escribe una sola vez y se usa en el pie, el
+// manifiesto, el schema y las descripciones generales. Cada especialidad
+// mantiene su propio mensaje en su página.
+export const LEMA = 'Estrategia jurídica para conflictos complejos'
+
 export const siteConfig = {
   name: 'VINDEX LEGAL',
-  claim: 'Estudio jurídico en La Plata para personas y familias.',
+  claim: `${LEMA}. Estudio jurídico en La Plata, con casos en toda la Provincia de Buenos Aires.`,
   cta: {
     label: 'Contar mi caso',
     href: '/evaluacion',

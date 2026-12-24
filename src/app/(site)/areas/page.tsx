@@ -40,7 +40,7 @@ export default function AreasPage() {
       <PageIntro
         eyebrow="Áreas de trabajo"
         title="Eligí tu situación y te contamos cómo la abordamos."
-        description="Trabajamos con personas y familias en La Plata y en toda la Provincia de Buenos Aires."
+        description="Estrategia jurídica para conflictos complejos: trabajamos con personas y familias en La Plata y en toda la Provincia de Buenos Aires."
       />
 
       <div className="mt-10 md:mt-14">
