@@ -3,8 +3,9 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { buildMetadata } from '@/lib/metadata'
 import { CATEGORIAS_TIPS, obtenerTip, obtenerTips } from '@/lib/tips'
-import { formatearFecha, obtenerNota } from '@/lib/blog'
+import { obtenerNota } from '@/lib/blog'
 import { FadeIn } from '@/components/motion/FadeIn'
+import { AutorLinea } from '@/components/blog/AutorLinea'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { Eyebrow } from '@/components/ui/Eyebrow'
 import { PageCta } from '@/components/ui/PageCta'
@@ -80,10 +81,7 @@ export default async function TipPage({ params }: Props) {
           <h1 className="text-balance text-[1.9rem] font-extrabold leading-[1.1] tracking-tight text-white sm:text-4xl md:text-5xl">
             {tip.titulo}
           </h1>
-          <p className="mt-5 text-[13px] font-medium text-[var(--text-muted)]">
-            Por <span className="text-[var(--text-secondary)]">Marcelo Fabián Retamal</span> · Abogado (UNLP)
-            · Lectura: {tip.minutos} min · Actualizado el {formatearFecha(tip.actualizado)}
-          </p>
+          <AutorLinea fecha={tip.fecha} actualizado={tip.actualizado} minutos={tip.minutos} />
         </div>
       </FadeIn>
 

@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { CATEGORIA_TIP_POR_MATERIA, SERVICIO_POR_MATERIA } from '@/data/areas'
 import { FadeIn } from '@/components/motion/FadeIn'
+import { AutorLinea } from '@/components/blog/AutorLinea'
 import { Cover } from '@/components/blog/Cover'
 import { TrackedLink } from '@/components/analytics/TrackedLink'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
@@ -10,18 +11,22 @@ import { PageShell } from '@/components/ui/PageShell'
 import { LinkList } from '@/components/ui/LinkList'
 import { ReadingProgress } from '@/components/blog/ReadingProgress'
 import { TableOfContentsDesktop, TableOfContentsMobile } from '@/components/blog/TableOfContents'
-import { formatearFecha, obtenerNotas, type NotaCompleta } from '@/lib/blog'
+import { obtenerNotas, type NotaCompleta } from '@/lib/blog'
 import { obtenerTips } from '@/lib/tips'
 import { articleSchema } from '@/lib/schema'
 import { SITE_URL } from '@/data/site'
 import { JsonLd } from '@/components/seo/JsonLd'
 import { Overline } from '@/components/ui/Overline'
 
+// Primero las de la misma materia. Si faltan, se completa con las que siguen en
+// el listado (circular), no siempre con las mismas: así cada nota recibe enlaces
+// de otras y ninguna queda aislada.
 function notasRelacionadas(nota: NotaCompleta) {
-  const otras = obtenerNotas().filter((n) => n.slug !== nota.slug)
-  const mismaMateria = otras.filter((n) => n.materia === nota.materia)
-  const resto = otras.filter((n) => n.materia !== nota.materia)
-  return [...mismaMateria, ...resto].slice(0, 3)
+  const todas = obtenerNotas()
+  const i = todas.findIndex((n) => n.slug === nota.slug)
+  const mismaMateria = todas.filter((n) => n.slug !== nota.slug && n.materia === nota.materia)
+  const siguientes = [...todas.slice(i + 1), ...todas.slice(0, Math.max(i, 0))].filter((n) => n.materia !== nota.materia)
+  return [...mismaMateria, ...siguientes].slice(0, 3)
 }
 
 function tipsRelacionados(nota: NotaCompleta) {
@@ -70,10 +75,7 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
             {nota.titulo}
           </h1>
 
-          <p className="mt-5 text-[13px] font-medium text-[var(--text-muted)]">
-            Por <span className="text-[var(--text-secondary)]">Marcelo Fabián Retamal</span> · Abogado (UNLP)
-            · {formatearFecha(nota.fecha)} · Lectura: {nota.minutos} min
-          </p>
+          <AutorLinea fecha={nota.fecha} actualizado={nota.actualizado} minutos={nota.minutos} />
         </div>
       </FadeIn>
 
@@ -141,7 +143,7 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
         <div className="mt-10 max-w-3xl glass rounded-[28px] p-6 md:p-8">
           <Overline>Sobre el autor</Overline>
           <p className="mt-3 text-[15px] leading-relaxed text-[var(--text-secondary)]">
-            <strong className="font-semibold text-white">Marcelo Fabián Retamal</strong> es abogado (UNLP) y director de
+            <strong className="font-semibold text-white">Marcelo F. Retamal</strong> es abogado (UNLP) y director de
             VINDEX LEGAL. Ejerce en La Plata y en
             toda la Provincia de Buenos Aires.{' '}
             <Link href="/direccion" className="font-medium text-[var(--accent)] underline-offset-4 hover:underline">

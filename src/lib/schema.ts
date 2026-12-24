@@ -5,7 +5,7 @@
 // Todo el JSON-LD del sitio sale de este archivo, para que el estudio y su
 // abogado se describan siempre igual en cada página.
 
-import { SITE_URL, contacto, redesSociales } from '@/data/site'
+import { LEMA, SITE_URL, contacto, redesSociales } from '@/data/site'
 
 const ID_ESTUDIO = `${SITE_URL}/#estudio`
 const URL_GOOGLE_MAPS = redesSociales.find((r) => r.red === 'google')?.href
@@ -24,7 +24,8 @@ const AREAS_DE_TRABAJO = [
 const abogado = {
   '@type': 'Person',
   '@id': `${SITE_URL}/direccion#abogado`,
-  name: 'Marcelo Fabián Retamal',
+  name: 'Marcelo F. Retamal',
+  alternateName: 'Marcelo Fabián Retamal',
   jobTitle: 'Abogado',
   url: `${SITE_URL}/direccion`,
   image: `${SITE_URL}/marcelo-retamal.webp`,
@@ -40,7 +41,7 @@ export const legalServiceSchema = {
   url: SITE_URL,
   image: `${SITE_URL}/og-image.jpg`,
   description:
-    'Estudio jurídico en La Plata, Buenos Aires: derecho de familia, accidentes de tránsito, derecho laboral, accidentes de trabajo y ART, amparos de salud y discapacidad, defensa penal y sucesiones.',
+    `${LEMA}. Estudio jurídico en La Plata, Buenos Aires: derecho de familia, accidentes de tránsito, derecho laboral, accidentes de trabajo y ART, amparos de salud y discapacidad, defensa penal y sucesiones.`,
   telephone: contacto.telefono,
   email: contacto.email,
   address: {
