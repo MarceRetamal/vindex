@@ -3,11 +3,20 @@
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useEffect, useRef, useState } from 'react'
-import { navigation } from '@/data/navigation'
+import { navigationAreas, navigationContenido, type EnlaceMenu } from '@/data/navigation'
 import { siteConfig } from '@/data/site'
 import { Button } from '@/components/ui/Button'
+import { MasAreasMenu } from '@/components/layout/MasAreasMenu'
 import { MobileMenu } from '@/components/layout/MobileMenu'
 import { cn } from '@/lib/utils'
+
+const claseLink = (activo: boolean) =>
+  cn(
+    'relative whitespace-nowrap rounded-full px-4 py-2 text-[14px] font-medium transition-all duration-300',
+    activo
+      ? 'bg-white/[0.12] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.35)]'
+      : 'text-[var(--text-secondary)] hover:bg-white/[0.06] hover:text-white'
+  )
 
 export function Header() {
   const pathname = usePathname()
@@ -40,6 +49,15 @@ export function Header() {
     }
   }, [isOpen])
 
+  const enlace = (item: EnlaceMenu) => {
+    const isActive = pathname === item.href || pathname.startsWith(item.href + '/')
+    return (
+      <Link key={item.href} href={item.href} aria-current={isActive ? 'page' : undefined} className={claseLink(isActive)}>
+        {item.label}
+      </Link>
+    )
+  }
+
   function cerrarMenu({ devolverFoco = false } = {}) {
     setIsOpen(false)
     if (devolverFoco) botonMenuRef.current?.focus()
@@ -66,28 +84,13 @@ export function Header() {
             </span>
           </Link>
 
-          <nav className="ml-10 hidden items-center gap-1 md:flex" aria-label="Principal">
-            {navigation.map((item) => {
-              const isActive = pathname === item.href || pathname.startsWith(item.href + '/')
-              return (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  aria-current={isActive ? 'page' : undefined}
-                  className={cn(
-                    'relative whitespace-nowrap rounded-full px-4 py-2 text-[14px] font-medium transition-all duration-300',
-                    isActive
-                      ? 'bg-white/[0.12] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.35)]'
-                      : 'text-[var(--text-secondary)] hover:bg-white/[0.06] hover:text-white'
-                  )}
-                >
-                  {item.label}
-                </Link>
-              )
-            })}
+          <nav className="ml-10 hidden items-center gap-1 lg:flex" aria-label="Principal">
+            {navigationAreas.map(enlace)}
+            <MasAreasMenu pathname={pathname} claseLink={claseLink} />
+            {navigationContenido.map(enlace)}
           </nav>
 
-          <div className="ml-auto hidden md:block">
+          <div className="ml-auto hidden lg:block">
             <Button href={siteConfig.cta.href} size="sm">
               {siteConfig.cta.label}
             </Button>
@@ -100,7 +103,7 @@ export function Header() {
             aria-expanded={isOpen}
             aria-controls="menu-movil"
             onClick={() => setIsOpen((p) => !p)}
-            className="glass relative z-50 ml-auto inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full md:hidden"
+            className="glass relative z-50 ml-auto inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full lg:hidden"
           >
             <span className={`absolute h-[2px] w-5 rounded bg-white transition-all duration-500 ${isOpen ? 'rotate-45' : '-translate-y-[5px]'}`} />
             <span className={`absolute h-[2px] w-5 rounded bg-white transition-all duration-500 ${isOpen ? '-rotate-45' : 'translate-y-[5px]'}`} />
