@@ -1,5 +1,4 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
 import { buildMetadata } from '@/lib/metadata'
 import { FadeIn } from '@/components/motion/FadeIn'
 import { StaggerFadeIn } from '@/components/motion/StaggerFadeIn'
@@ -8,6 +7,9 @@ import { PageCta } from '@/components/ui/PageCta'
 import { PageIntro } from '@/components/ui/PageIntro'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { PageShell } from '@/components/ui/PageShell'
+import { OtrasAreas } from '@/components/ui/OtrasAreas'
+import { GuiasRelacionadas } from '@/components/blog/GuiasRelacionadas'
+import { obtenerNotas } from '@/lib/blog'
 import { SectionTitle } from '@/components/ui/SectionTitle'
 
 export const metadata: Metadata = buildMetadata({
@@ -139,22 +141,19 @@ export default function PenalUrgentePage() {
         </StaggerFadeIn>
       </div>
 
-      <FadeIn>
-        <p className="mt-10 text-[15px] leading-relaxed text-[var(--text-secondary)]">
-          Guía relacionada:{' '}
-          <Link href="/blog/citacion-penal-provincia-buenos-aires-que-hacer" className="font-medium text-[var(--accent)] underline-offset-4 hover:underline">
-            Citación penal en la Provincia de Buenos Aires: qué hacer en las primeras 48 horas →
-          </Link>
-        </p>
-      </FadeIn>
+      <div className="mt-12 md:mt-16 max-w-3xl">
+        <GuiasRelacionadas notas={obtenerNotas().filter((n) => n.materia === 'Penal')} />
+      </div>
+
+      <OtrasAreas actual="/penal-urgente" />
 
       <div className="mt-12 md:mt-16">
         <PageCta
           eyebrow="Evaluación confidencial"
           title="Cada hora que pasa sin encuadre técnico es una hora que juega para la otra parte."
-          description="La consulta inicial es confidencial y no lo compromete a nada hasta contar con un dictamen de viabilidad."
+          description="Te respondemos en un plazo máximo de 24 horas hábiles. Tu consulta es confidencial."
           buttonHref="/evaluacion"
-          buttonLabel="Solicitar Evaluación del Caso"
+          buttonLabel="Contar mi caso"
         />
       </div>
     </PageShell>

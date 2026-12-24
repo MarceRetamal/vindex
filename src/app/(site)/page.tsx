@@ -5,13 +5,14 @@ import { Hero } from '@/components/sections/home/Hero'
 import { ServiceEvaluator } from '@/components/sections/home/ServiceEvaluator'
 import { TipsPreview } from '@/components/sections/home/TipsPreview'
 import { buildMetadata } from '@/lib/metadata'
+import { LEMA } from '@/data/site'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   ...buildMetadata({
     title: 'Abogados en La Plata | VINDEX LEGAL',
     description:
-      'Estudio jurídico en La Plata: familia, accidentes de tránsito, laboral, ART y amparos de salud. Consulta confidencial con respuesta en 24 hs hábiles.',
+      `${LEMA} en La Plata: familia, tránsito, laboral, ART y salud. Consulta confidencial, respuesta en 24 hs hábiles.`,
   }),
   title: {
     absolute: 'Abogados en La Plata | VINDEX LEGAL',

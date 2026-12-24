@@ -1,9 +1,8 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { buildMetadata } from '@/lib/metadata'
 import { AREAS, DETALLE_AREA, obtenerArea } from '@/data/areas'
-import { obtenerNotas, formatearFecha } from '@/lib/blog'
+import { obtenerNotas } from '@/lib/blog'
 import { obtenerTips } from '@/lib/tips'
 import { FadeIn } from '@/components/motion/FadeIn'
 import { StaggerFadeIn } from '@/components/motion/StaggerFadeIn'
@@ -14,6 +13,8 @@ import { PageCta } from '@/components/ui/PageCta'
 import { PageIntro } from '@/components/ui/PageIntro'
 import { PageShell } from '@/components/ui/PageShell'
 import { LinkList } from '@/components/ui/LinkList'
+import { OtrasAreas } from '@/components/ui/OtrasAreas'
+import { GuiasRelacionadas } from '@/components/blog/GuiasRelacionadas'
 import { FaqList } from '@/components/ui/FaqList'
 import { JsonLd } from '@/components/seo/JsonLd'
 import { faqSchema, serviceSchema } from '@/lib/schema'
@@ -56,7 +57,6 @@ export default async function AreaPage({ params }: Props) {
   const notas = obtenerNotas()
     .filter((n) => n.materia === data.materia)
     .slice(0, 3)
-  const otrasAreas = AREAS.filter((a) => a.slug !== data.slug)
   const preguntas = data.faqs.map((f) => ({ pregunta: f.q, respuesta: f.a }))
 
   return (
@@ -154,42 +154,11 @@ export default async function AreaPage({ params }: Props) {
             </FadeIn>
           ) : null}
 
-          {notas.length > 0 ? (
-            <FadeIn delay={0.05}>
-              <Overline>
-                Guías para leer
-              </Overline>
-              <LinkList
-                className="mt-4 space-y-3"
-                items={notas.map((n) => ({
-                  href: `/blog/${n.slug}`,
-                  texto: n.titulo,
-                  extra: <span className="ml-2 text-[12px] text-[var(--text-muted)]">{formatearFecha(n.fecha)}</span>,
-                }))}
-              />
-            </FadeIn>
-          ) : null}
+          <GuiasRelacionadas notas={notas} delay={0.05} />
         </div>
       ) : null}
 
-      <FadeIn>
-        <div className="mt-16">
-          <Overline>Otras áreas</Overline>
-          <div className="mt-4 flex flex-wrap gap-2.5">
-            {otrasAreas.map((a) => (
-              <Link key={a.slug} href={`/${a.slug}`} data-glass className="glass glass-chip">
-                {a.nombre}
-              </Link>
-            ))}
-            <Link href="/penal-urgente" data-glass className="glass glass-chip">
-              Defensa penal
-            </Link>
-            <Link href="/sucesiones" data-glass className="glass glass-chip">
-              Sucesiones
-            </Link>
-          </div>
-        </div>
-      </FadeIn>
+      <OtrasAreas actual={`/${data.slug}`} />
 
       <FadeIn>
         <p className="mt-10 max-w-3xl text-[12.5px] leading-relaxed text-[var(--text-muted)]">

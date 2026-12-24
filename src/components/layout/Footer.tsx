@@ -3,7 +3,7 @@ import { Container } from '@/components/ui/Container'
 import { TrackedLink } from '@/components/analytics/TrackedLink'
 import { SocialLinks } from '@/components/ui/SocialLinks'
 import { AREAS } from '@/data/areas'
-import { contacto, whatsappUrl } from '@/data/site'
+import { contacto, siteConfig, whatsappUrl } from '@/data/site'
 import { Overline } from '@/components/ui/Overline'
 
 const linkClass = 'transition-colors hover:text-white'
@@ -25,7 +25,7 @@ export function Footer() {
             </div>
 
             <p className="max-w-md text-[15px] leading-7 text-[var(--text-secondary)] md:text-base">
-              Estudio jurídico en La Plata. Familia, accidentes, trabajo y salud.
+              {siteConfig.claim}
             </p>
 
             <address className="space-y-1 text-[13px] not-italic leading-6 text-[var(--text-muted)]">
