@@ -1,13 +1,14 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
 import { buildMetadata } from '@/lib/metadata'
-import { FadeIn } from '@/components/motion/FadeIn'
 import { StaggerFadeIn } from '@/components/motion/StaggerFadeIn'
 import { Card } from '@/components/ui/Card'
 import { PageCta } from '@/components/ui/PageCta'
 import { PageIntro } from '@/components/ui/PageIntro'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { PageShell } from '@/components/ui/PageShell'
+import { OtrasAreas } from '@/components/ui/OtrasAreas'
+import { GuiasRelacionadas } from '@/components/blog/GuiasRelacionadas'
+import { obtenerNotas } from '@/lib/blog'
 import { SectionTitle } from '@/components/ui/SectionTitle'
 
 export const metadata: Metadata = buildMetadata({
@@ -124,22 +125,19 @@ export default function SucesionesPage() {
         </StaggerFadeIn>
       </div>
 
-      <FadeIn>
-        <p className="mt-10 text-[15px] leading-relaxed text-[var(--text-secondary)]">
-          Guía relacionada:{' '}
-          <Link href="/blog/cuanto-cuesta-tarda-sucesion-provincia-buenos-aires" className="font-medium text-[var(--accent)] underline-offset-4 hover:underline">
-            Cuánto cuesta y cuánto tarda una sucesión en la Provincia de Buenos Aires →
-          </Link>
-        </p>
-      </FadeIn>
+      <div className="mt-12 md:mt-16 max-w-3xl">
+        <GuiasRelacionadas notas={obtenerNotas().filter((n) => n.materia === 'Sucesiones')} />
+      </div>
+
+      <OtrasAreas actual="/sucesiones" />
 
       <div className="mt-12 md:mt-16">
         <PageCta
           eyebrow="Evaluación confidencial"
           title="Cada mes que pasa sin resolver, el desacuerdo se vuelve más difícil de destrabar."
-          description="La consulta inicial es confidencial y no lo compromete a nada hasta contar con un dictamen de viabilidad."
+          description="Te respondemos en un plazo máximo de 24 horas hábiles. Tu consulta es confidencial."
           buttonHref="/evaluacion"
-          buttonLabel="Solicitar Evaluación del Caso"
+          buttonLabel="Contar mi caso"
         />
       </div>
     </PageShell>
