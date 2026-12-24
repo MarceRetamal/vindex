@@ -5,7 +5,7 @@ descripcion: "Si no le dejan ver a sus hijos o lo bloquean, hay tres vías: pedi
 copete: "El teléfono que no contesta, los fines de semana que se cancelan a último momento, las excusas que se acumulan. La ley tiene nombre para eso, y también tiene herramientas. Ninguna de las tres empieza por pelearse."
 materia: "Familia"
 fecha: "2026-07-31"
-actualizado: "2026-11-14"
+actualizado: "2026-07-31"
 resumen:
   - El régimen de comunicación es un derecho de los hijos, no una decisión discrecional de los adultos.
   - Existen tres vías: las medidas del artículo 557 del Código Civil, la denuncia penal y el reclamo de daños y perjuicios.
