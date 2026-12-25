@@ -40,7 +40,7 @@ Elegidas: 1, 2, 3 y 4.
 - **El blog no reconoce subtítulos de tercer nivel.** El parser (`scripts/markdown.mjs`) solo convierte `## ` en subtítulo; un `### ` se publicaría como texto. Por eso las cuatro secciones son H2 y entran en el índice de la nota.
 - **Cada ítem de lista va separado por una línea en blanco**, como en el resto de las notas. Si no, el parser junta todos los ítems en uno.
 - **Las frases marcadas con (revisar) no están en el sitio.** Las agregué porque la pregunta las necesita; confirmalas o sacalas.
-- **Un dato de la nota sobre impedimento de contacto hay que verificarlo.** La nota dice hoy que el delito de la Ley 24.270 "depende de instancia privada". No lo repetí en la sección nueva y quedó como `[TODO]`.
+- **El dato de instancia privada de la nota actual está bien.** Lo verifiqué: la Ley 24.270 (art. 4) incorporó el impedimento de contacto al art. 72 del Código Penal, y la Ley 27.455 lo mantuvo como inciso 3. No hace falta corregir esa frase.
 - **Revisá la fecha de las notas.** Si incorporás una sección, actualizá el campo `actualizado` en el encabezado. No toqué títulos ni metadescripciones.
 
 ---
@@ -52,13 +52,30 @@ Elegidas: 1, 2, 3 y 4.
 **Página:** `src/content/blog/no-me-dejan-ver-a-mis-hijos-impedimento-contacto.md`
 **Ubicación:** H2 nuevo, inmediatamente después del bloque "## Segunda vía: la penal, que existe y conviene entender bien" y antes de "## Tercera vía: los daños y perjuicios".
 **Enlaces internos:** `/tips/no-me-dejan-ver-a-mis-hijos-primeros-pasos` (qué guardar) y `/evaluacion`.
+**Fuentes verificadas el 25/12/2026:**
+- Ley 24.270, texto en argentina.gob.ar: https://www.argentina.gob.ar/normativa/nacional/norma-668/texto
+- Art. 72 del Código Penal según Ley 27.455: https://www.argentina.gob.ar/normativa/nacional/norma-315663/texto
+- Ministerio Público de la Provincia de Buenos Aires, "¿Cómo hacer una denuncia?": https://www.mpba.gov.ar/denuncia
+- Domicilio y teléfonos de la Oficina de Denuncias de La Plata, según el folleto oficial del MPF: https://www.mpba.gov.ar/files/folletos/violencia/LaPlata.pdf
 
 ```markdown
 ## Cómo denunciar al padre o a la madre de sus hijos si lo bloquea y no le deja verlos
 
-Impedir u obstruir el contacto de los hijos menores con el progenitor que no convive es delito (Ley 24.270) y se denuncia ante [TODO: dónde se recibe la denuncia en La Plata]. Se presenta la prueba del impedimento: mensajes, bloqueos, fechas de encuentros frustrados y testigos. La denuncia tiene más peso si ya existe un régimen de comunicación fijado.
+Impedir u obstruir ilegalmente el contacto de los hijos menores con el progenitor que no convive es delito (Ley 24.270). En La Plata se denuncia en la Oficina de Denuncias del Ministerio Público Fiscal, en la fiscalía de turno o en una comisaría. Hay que llevar el DNI y la prueba del impedimento: mensajes, bloqueos, fechas y testigos.
 
-La ley protege igual a la madre que al padre: lo que cuenta es quién convive con los hijos y quién no. Si es usted quien quedó del lado de afuera, la denuncia está a su alcance sin importar cuál de los dos sea.
+La ley protege igual a la madre que al padre: lo que cuenta es quién convive con los hijos y quién no. La pena prevista es de un mes a un año de prisión, y de seis meses a tres años si el hijo tiene menos de diez años o una discapacidad. También es delito mudar al chico de domicilio sin autorización judicial para impedir el contacto.
+
+Dónde presentarla:
+
+- **Oficina de Denuncias del Ministerio Público Fiscal de La Plata:** calle 7 entre 56 y 57 N° 1155, teléfonos (221) 416-5308 y (221) 416-5309. Las oficinas de denuncias atienden de 8 a 14.
+
+- **Fuera de ese horario,** en la fiscalía de turno o en la comisaría más cercana, que comunica la denuncia a la fiscalía.
+
+- **En línea,** por el sistema Mi Seguridad del Ministerio de Seguridad de la Provincia.
+
+La denuncia es gratuita y no exige abogado, aunque conviene llevarla preparada. Las vías y los horarios vigentes figuran en la [página de denuncias del Ministerio Público](https://www.mpba.gov.ar/denuncia).
+
+Un dato que cambia la estrategia: es un delito de instancia privada (art. 72 del Código Penal). Por regla, la causa arranca con su denuncia, no de oficio. La ley prevé excepciones, pero no conviene esperar que la fiscalía actúe por su cuenta.
 
 Qué conviene llevar el día que denuncie:
 
@@ -74,14 +91,17 @@ Qué conviene llevar el día que denuncie:
 
 Un bloqueo aislado o un fin de semana fallido no alcanzan: la denuncia necesita una conducta sostenida y probada. Por eso conviene empezar a documentar desde hoy, aunque todavía no haya decidido denunciar. En [qué guardar y qué no hacer cuando le impiden ver a sus hijos](/tips/no-me-dejan-ver-a-mis-hijos-primeros-pasos) tiene la lista paso a paso.
 
-[TODO: qué pasa después de presentar la denuncia. Confirmar si el juez puede disponer un régimen de contacto provisorio y en qué plazo (art. 3, Ley 24.270), y cómo sigue la causa.]
+Qué pasa después: la ley obliga al tribunal a disponer, en un plazo no mayor de diez días, los medios necesarios para restablecer el contacto. Si corresponde, puede fijar un régimen de comunicación provisorio de hasta tres meses o, si ya existe uno, hacerlo cumplir. En todos los casos, los antecedentes se envían a la justicia de familia (art. 3, Ley 24.270).
 
-[TODO: confirmar la naturaleza de la acción penal de la Ley 24.270 antes de afirmar quién puede impulsarla.]
-
-Si existe una medida judicial que restringe el contacto, como una prohibición de acercamiento, no hay un impedimento ilegítimo que denunciar: lo que corresponde es pedir su revisión ante el juzgado que la dictó. (revisar)
+La ley castiga a quien impide el contacto ilegalmente. Si una medida judicial lo restringe, como una prohibición de acercamiento, cumplirla no es delito: lo que corresponde es pedir su revisión ante el juzgado que la dictó.
 
 La denuncia funciona mejor como respaldo de un reclamo ordenado en el juzgado de familia que como primer paso. Si quiere saber cuál de las dos vías le conviene empezar en su caso, puede contarnos su situación por la [evaluación confidencial](/evaluacion).
 ```
+
+**Para revisar antes de publicar:**
+- El domicilio y los teléfonos salen del folleto del MPF sobre violencia de género de La Plata; la página general no los repite. Confirmá que sigan vigentes, o reemplazalos por el enlace al [mapa de dependencias](https://www.mpba.gov.ar/mapa).
+- La página del MPF ofrece Mi Seguridad como vía general de denuncia en línea. No verifiqué que acepte este delito en particular.
+- Las excepciones a la instancia privada (art. 72, inc. c, CP) incluyen el caso del delito cometido por un ascendiente "cuando resultare más conveniente para el interés superior" del chico. En la sección lo dejé como "la ley prevé excepciones", sin desarrollarlo. Definí si querés ampliarlo.
 
 ---
 
@@ -183,22 +203,19 @@ Si necesita calcular la cuota de sus hijos con números reales, puede enviarnos 
 ## 4. Lista de [TODO] para completar
 
 **Sección 1 · Denuncia por impedimento de contacto**
-1. Dónde se recibe la denuncia en La Plata.
-2. Qué pasa después de la denuncia: si el juez puede disponer un régimen de contacto provisorio y en qué plazo (art. 3, Ley 24.270), y cómo sigue la causa.
-3. Naturaleza de la acción penal de la Ley 24.270: confirmar antes de afirmar quién puede impulsarla. Revisar también la frase actual de la nota ("depende de instancia privada").
-4. (revisar) La frase sobre medidas judiciales que restringen el contacto.
+Completada con fuentes oficiales el 25/12/2026. Quedan tres puntos para revisar, listados al pie de la sección: vigencia del domicilio de la Oficina de Denuncias, alcance de Mi Seguridad y si se amplían las excepciones del art. 72.
 
 **Sección 2 · Uber en La Plata**
-5. Fecha de revisión del estado normativo.
-6. Estado actual del proyecto de regulación en el Concejo Deliberante.
-7. Si la normativa local prevé alguna sanción para el pasajero.
+1. Fecha de revisión del estado normativo.
+2. Estado actual del proyecto de regulación en el Concejo Deliberante.
+3. Si la normativa local prevé alguna sanción para el pasajero.
 
 **Sección 3 · Cuota por hijo este año**
-8. Qué referencia se usa como piso para hijos de 13 a 21 años, porque la canasta del INDEC llega hasta los 12.
+4. Qué referencia se usa como piso para hijos de 13 a 21 años, porque la canasta del INDEC llega hasta los 12.
 
 **Sección 4 · Cuota por dos hijos**
-9. Decisión sobre publicar o no franjas orientativas de porcentaje.
-10. (revisar) La frase sobre cómo se reparte la cuota cuando el mayor llega al límite de edad.
+5. Decisión sobre publicar o no franjas orientativas de porcentaje.
+6. (revisar) La frase sobre cómo se reparte la cuota cuando el mayor llega al límite de edad.
 
 **Completados con datos del INDEC (25/12/2026):** valores de noviembre de 2026 por tramo de edad (menores de 1 año, $602.230; 1 a 3 años, $716.786; 4 a 5 años, $608.989; 6 a 12 años, $765.721), según el informe técnico del 17/12/2026. Fuente: https://www.indec.gob.ar/indec/web/Nivel4-Tema-4-43-173. El ejemplo de dos hijos (4 y 8 años) suma $1.374.710.
 
