@@ -39,7 +39,7 @@ Elegidas: 1, 2, 3 y 4.
 
 - **El blog no reconoce subtítulos de tercer nivel.** El parser (`scripts/markdown.mjs`) solo convierte `## ` en subtítulo; un `### ` se publicaría como texto. Por eso las cuatro secciones son H2 y entran en el índice de la nota.
 - **Cada ítem de lista va separado por una línea en blanco**, como en el resto de las notas. Si no, el parser junta todos los ítems en uno.
-- **Las frases marcadas con (revisar) no están en el sitio.** Las agregué porque la pregunta las necesita; confirmalas o sacalas.
+- **Ya no quedan [TODO] en los textos.** Lo que queda por confirmar está en la lista de la sección 4 de este archivo y al pie de las secciones 1 y 2.
 - **El dato de instancia privada de la nota actual está bien.** Lo verifiqué: la Ley 24.270 (art. 4) incorporó el impedimento de contacto al art. 72 del Código Penal, y la Ley 27.455 lo mantuvo como inciso 3. No hace falta corregir esa frase.
 - **Revisá la fecha de las notas.** Si incorporás una sección, actualizá el campo `actualizado` en el encabezado. No toqué títulos ni metadescripciones.
 
@@ -176,7 +176,7 @@ No hay un monto fijo por hijo: cada cuota se calcula según lo que necesita ese 
 
 Son los valores del informe técnico que el INDEC publicó el 17 de diciembre de 2026. El próximo, con los valores de diciembre, sale el 18 de enero de 2027. Los informes y la serie completa desde 2020 están en la [página oficial de la canasta de crianza del INDEC](https://www.indec.gob.ar/indec/web/Nivel4-Tema-4-43-173).
 
-La canasta llega hasta los 12 años. Para hijos de 13 años o más, el INDEC no publica una valorización propia. [TODO: qué referencia se usa como piso para adolescentes de 13 a 21 años.]
+La canasta llega hasta los 12 años. Para hijos de 13 años o más, el INDEC no publica un valor propio, porque considera que desde esa edad disminuyen las horas de cuidado. Las necesidades, en cambio, no bajan: los tribunales toman como base el tramo de 6 a 12 años y la ajustan hacia arriba según la edad y los gastos reales del adolescente. Por ejemplo, en junio de 2024 la Cámara de Apelaciones de Gualeguaychú fijó para dos adolescentes una cuota equivalente a una vez y media la canasta de 6 a 12 años.
 
 Tres cosas para leer bien ese número:
 
@@ -210,13 +210,13 @@ Un ejemplo de cómo se arma el piso con la canasta:
 
 - Piso de referencia para los dos: $1.374.710 por mes.
 
-Son valores de noviembre de 2026, según el informe del INDEC publicado el 17 de diciembre de 2026. Si uno de los hijos tiene 13 años o más, la canasta no lo cubre y hay que usar otra referencia.
+Son valores de noviembre de 2026, según el informe del INDEC publicado el 17 de diciembre de 2026. Si uno de los hijos tiene 13 años o más, la canasta no tiene un valor para su edad: se parte del tramo de 6 a 12 años y se ajusta según sus necesidades, como explicamos en la sección anterior.
 
 Sobre ese piso se agregan los gastos propios de cada uno, como el colegio, la salud o las actividades, y se descuenta lo que ya aporta el progenitor que convive con ellos, porque las tareas cotidianas de cuidado también cuentan como aporte (art. 660 del Código Civil y Comercial).
 
-Cuando la cuota se fija como porcentaje del sueldo, ese porcentaje cambia según cuántos hijos haya, pero no hay una tabla legal. [TODO: decidir si se publican franjas orientativas para uno, dos y tres hijos. Hoy la nota no lo hace y dice que quien promete un número exacto por teléfono está improvisando.]
+Cuando la cuota se fija como porcentaje del sueldo, ese porcentaje cambia según cuántos hijos haya, pero no hay una tabla legal que diga cuánto corresponde para uno, dos o tres. Cada juez lo define según las necesidades de los chicos y la capacidad del obligado.
 
-Un detalle que conviene prever: la obligación con cada hijo corre según su propia edad, hasta los 21 años o hasta los 25 si estudia. Cuando el mayor llega a ese límite, sirve que el acuerdo o la sentencia diga cómo se reparte la cuota entre los dos. (revisar)
+Un detalle que conviene prever: la obligación con cada hijo corre según su propia edad, hasta los 21 años o hasta los 25 si estudia. Si la cuota se fija como un monto único para los dos, conviene que el acuerdo diga qué parte le corresponde a cada uno. Así, cuando el mayor llegue a ese límite, queda claro qué se mantiene para el menor y se evita otra discusión.
 
 Si necesita calcular la cuota de sus hijos con números reales, puede enviarnos la información por la [evaluación confidencial](/evaluacion).
 ```
@@ -232,11 +232,10 @@ Completada con fuentes oficiales el 25/12/2026. Quedan tres puntos para revisar,
 Completada el 25/12/2026 con fuentes de prensa. Quedan para revisar: confirmar con el Concejo que ningún proyecto se aprobó, y decidir si queda la oración sobre el pasajero. **Además, la nota publicada tiene un dato desactualizado sobre Mar del Plata**; la corrección sugerida está al pie de la sección.
 
 **Sección 3 · Cuota por hijo este año**
-1. Qué referencia se usa como piso para hijos de 13 a 21 años, porque la canasta del INDEC llega hasta los 12.
+Completada el 25/12/2026. Para adolescentes de 13 a 21 años se usa como ejemplo un fallo de la Cámara de Apelaciones de Gualeguaychú (Entre Ríos, 06/06/2024), citado en la doctrina de Deolinda S. Almada, "Canasta de crianza y adolescentes" (Microjuris, MJ-DOC-17950-AR, 09/09/2024): https://aldiaargentina.microjuris.com/2024/09/11/doctrina-canasta-de-crianza-y-adolescentes/. No es un precedente de la Provincia de Buenos Aires. Si tenés uno de la SCBA o de la Cámara de La Plata, conviene reemplazarlo.
 
 **Sección 4 · Cuota por dos hijos**
-2. Decisión sobre publicar o no franjas orientativas de porcentaje.
-3. (revisar) La frase sobre cómo se reparte la cuota cuando el mayor llega al límite de edad.
+Completada el 25/12/2026. Dos decisiones que tomé y que podés revertir: no publicar franjas de porcentaje, para mantener el criterio que ya tiene la nota, y reformular la frase sobre el reparto de la cuota como consejo práctico, sin citar una norma.
 
 **Completados con datos del INDEC (25/12/2026):** valores de noviembre de 2026 por tramo de edad (menores de 1 año, $602.230; 1 a 3 años, $716.786; 4 a 5 años, $608.989; 6 a 12 años, $765.721), según el informe técnico del 17/12/2026. Fuente: https://www.indec.gob.ar/indec/web/Nivel4-Tema-4-43-173. El ejemplo de dos hijos (4 y 8 años) suma $1.374.710.
 
