@@ -121,11 +121,19 @@ Si ya le secuestraron el auto, más abajo explicamos por qué el secuestro no es
 ```markdown
 ## Cuánto es la cuota alimentaria por hijo este año
 
-No hay un monto fijo por hijo: cada cuota se calcula según lo que necesita ese hijo y lo que puede pagar quien la debe. La referencia que más usan los juzgados como piso es la Canasta de Crianza del INDEC, que se publica todos los meses. Para [TODO: mes y año de referencia] marca estos valores según la edad.
+No hay un monto fijo por hijo: cada cuota se calcula según lo que necesita ese hijo y lo que puede pagar quien la debe. La referencia que más usan los juzgados como piso es la Canasta de Crianza del INDEC, que se publica todos los meses. Para noviembre de 2026 marca estos valores mensuales por hijo, según la edad:
 
-[TODO: tabla con los tramos de edad que usa el INDEC y el valor de cada uno para el mes de referencia.]
+- Menores de 1 año: $602.230.
 
-[TODO: enlace a la publicación oficial de la Canasta de Crianza en el sitio del INDEC.]
+- De 1 a 3 años: $716.786.
+
+- De 4 a 5 años: $608.989.
+
+- De 6 a 12 años: $765.721.
+
+Son los valores del informe técnico que el INDEC publicó el 17 de diciembre de 2026. El próximo, con los valores de diciembre, sale el 18 de enero de 2027. Los informes y la serie completa desde 2020 están en la [página oficial de la canasta de crianza del INDEC](https://www.indec.gob.ar/indec/web/Nivel4-Tema-4-43-173).
+
+La canasta llega hasta los 12 años. Para hijos de 13 años o más, el INDEC no publica una valorización propia. [TODO: qué referencia se usa como piso para adolescentes de 13 a 21 años.]
 
 Tres cosas para leer bien ese número:
 
@@ -153,11 +161,13 @@ Tampoco hay un número fijo para dos hijos. Se miran las necesidades de cada uno
 
 Un ejemplo de cómo se arma el piso con la canasta:
 
-- Hijo de [TODO: edad] años: [TODO: valor de la canasta para ese tramo y mes].
+- Hijo de 4 años (tramo de 4 a 5 años): $608.989.
 
-- Hijo de [TODO: edad] años: [TODO: valor de la canasta para ese tramo y mes].
+- Hijo de 8 años (tramo de 6 a 12 años): $765.721.
 
-- Piso de referencia para los dos: [TODO: suma de ambos valores].
+- Piso de referencia para los dos: $1.374.710 por mes.
+
+Son valores de noviembre de 2026, según el informe del INDEC publicado el 17 de diciembre de 2026. Si uno de los hijos tiene 13 años o más, la canasta no lo cubre y hay que usar otra referencia.
 
 Sobre ese piso se agregan los gastos propios de cada uno, como el colegio, la salud o las actividades, y se descuenta lo que ya aporta el progenitor que convive con ellos, porque las tareas cotidianas de cuidado también cuentan como aporte (art. 660 del Código Civil y Comercial).
 
@@ -184,14 +194,12 @@ Si necesita calcular la cuota de sus hijos con números reales, puede enviarnos 
 7. Si la normativa local prevé alguna sanción para el pasajero.
 
 **Sección 3 · Cuota por hijo este año**
-8. Mes y año de referencia de la Canasta de Crianza.
-9. Tabla de tramos de edad y valores del INDEC para ese mes.
-10. Enlace a la publicación oficial del INDEC.
+8. Qué referencia se usa como piso para hijos de 13 a 21 años, porque la canasta del INDEC llega hasta los 12.
 
 **Sección 4 · Cuota por dos hijos**
-11. Las dos edades del ejemplo y sus valores de canasta.
-12. La suma del ejemplo.
-13. Decisión sobre publicar o no franjas orientativas de porcentaje.
-14. (revisar) La frase sobre cómo se reparte la cuota cuando el mayor llega al límite de edad.
+9. Decisión sobre publicar o no franjas orientativas de porcentaje.
+10. (revisar) La frase sobre cómo se reparte la cuota cuando el mayor llega al límite de edad.
 
-**Mantenimiento:** los valores de la canasta cambian todos los meses. Si publicás la tabla de la sección 3, definí cada cuánto la vas a actualizar, o reemplazala por el enlace al INDEC para que no quede desactualizada.
+**Completados con datos del INDEC (25/12/2026):** valores de noviembre de 2026 por tramo de edad (menores de 1 año, $602.230; 1 a 3 años, $716.786; 4 a 5 años, $608.989; 6 a 12 años, $765.721), según el informe técnico del 17/12/2026. Fuente: https://www.indec.gob.ar/indec/web/Nivel4-Tema-4-43-173. El ejemplo de dos hijos (4 y 8 años) suma $1.374.710.
+
+**Mantenimiento:** los valores cambian todos los meses. El próximo informe sale el 18/01/2027, con los valores de diciembre de 2026. Si publicás estos montos, actualizalos cada mes o dejá solo el enlace al INDEC, para que la nota no quede desactualizada.
