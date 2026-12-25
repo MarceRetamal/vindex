@@ -110,25 +110,48 @@ La denuncia funciona mejor como respaldo de un reclamo ordenado en el juzgado de
 **Página:** `src/content/blog/secuestro-autos-uber-didi-cabify-la-plata.md`
 **Ubicación:** primer H2 de la nota, después del párrafo de entrada (el que termina en "…no tiene hoy una ordenanza propia que prohíba esta actividad.") y antes de "## El vacío que nadie le cuenta".
 **Enlaces internos:** `/evaluacion`. La sección remite a los apartados de la misma nota.
-**Nota:** el párrafo de entrada ya anticipa el vacío normativo. La sección lo dice como respuesta directa, y "El vacío que nadie le cuenta" queda como desarrollo. Si te resulta repetido, se puede acortar la última oración del párrafo de entrada.
+**Fuentes consultadas el 25/12/2026** (son notas de prensa; no encontré el digesto ni los expedientes del Concejo Deliberante en línea):
+- Mar del Plata habilitó Uber, Cabify y Didi (Letra P, 18/06/2026): https://www.letrap.com.ar/conurbano/mar-del-plata-habilito-uber-cabify-y-didi-un-fuerte-debate-oficialismo-y-oposicion-n5424564
+- Proyecto de suspensión de multas por 180 días en La Plata (Diputados Bonaerenses, 26/06/2026): https://diputadosbsas.com.ar/choferes-de-accaura-moratoria-multas-apps/
+- Remiseros piden al Concejo que avance con la regulación (La Plata 1, 03/11/2026): https://www.laplata1.com/2026-11-03/remiseros-de-la-plata-se-movilizan-contra-las-aplicaciones-de-viajes-y-exigen-cambios-en-la-ordenanza-126972/
 
 ```markdown
 ## ¿Es legal trabajar con Uber, Didi o Cabify en La Plata?
 
 En La Plata no hay una ordenanza que prohíba ni que habilite el transporte por aplicaciones. Aun así, la Municipalidad labra actas y secuestra autos de choferes aplicando por analogía la ordenanza de remises, que fue escrita para otra actividad. Esa base es débil y es la que permite cuestionar el secuestro y reclamar los daños.
 
-Esta es la situación al [TODO: fecha de revisión]. El Concejo Deliberante tiene en debate un proyecto de regulación para Uber, Didi y Cabify. [TODO: estado actual del proyecto.] Si se aprueba, la respuesta cambia.
+Esta es la situación a diciembre de 2026. En el Concejo Deliberante hay propuestas en debate: una para regular la actividad y otra, presentada en junio de 2026, para suspender por 180 días las multas y los secuestros a los choferes de aplicaciones. Según la información pública disponible, ninguna se aprobó. Si alguna se aprueba, esta respuesta cambia.
 
 Qué significa en la práctica, según de qué lado esté:
 
 - **Si maneja:** el riesgo concreto es el acta y el secuestro del auto. Que no exista una norma propia no impide que el municipio actúe; lo que hace es debilitar su fundamento. Guarde el acta, anote la fecha y el lugar del secuestro y saque fotos del estado del vehículo antes y después.
 
-- **Si viaja como pasajero:** las actas y los secuestros que describe esta nota apuntan al chofer y al vehículo. [TODO: confirmar si la normativa local prevé alguna sanción para el pasajero.]
+- **Si viaja como pasajero:** las actas y los secuestros conocidos apuntan al chofer y al vehículo. No conocemos ninguna norma local que sancione al pasajero.
 
-La comparación que más se escucha es con Mar del Plata, y conviene tenerla clara: allí sí hay una ordenanza específica desde 2024, y la justicia confirmó multas a choferes. La Plata no tiene esa norma, y por eso no puede invocar el mismo fundamento.
+El caso de Mar del Plata muestra hacia dónde puede ir esto. Durante años, el municipio sancionó a los choferes con una norma específica, y la justicia confirmó multas. En junio de 2026, el Concejo Deliberante de General Pueyrredon aprobó una ordenanza que habilita y regula Uber, Didi y Cabify. La Plata no tiene ni la norma que prohibía ni la que hoy habilita.
 
 Si ya le secuestraron el auto, más abajo explicamos por qué el secuestro no es una multa y qué puede reclamar el propietario.
 ```
+
+**Para revisar antes de publicar:**
+- Las dos afirmaciones sobre el Concejo de La Plata (que hay propuestas en debate y que ninguna se aprobó) salen de notas de prensa, la más reciente del 03/11/2026. Si podés, confirmalas con el Concejo o con el digesto municipal antes de publicar.
+- "No conocemos ninguna norma local que sancione al pasajero" es una afirmación de lo que no encontré, no de lo que la ley dice. Si preferís, sacá esa oración y dejá solo la primera.
+
+**Corrección necesaria en la nota ya publicada.** La nota actual (fechada el 13/10/2026) dice que Mar del Plata "desde 2024 tiene una ordenanza específica que tipifica de manera expresa la prestación de transporte de pasajeros sin habilitación municipal", y usa ese caso como ejemplo de prohibición vigente. Desde el 18/06/2026, Mar del Plata habilita y regula las aplicaciones. Hay que corregir dos lugares:
+
+1. En "## El vacío que nadie le cuenta", el primer párrafo. Texto sugerido:
+
+```markdown
+A diferencia de Mar del Plata, que durante años sancionó esta actividad con una norma específica y en junio de 2026 aprobó una ordenanza que la habilita y la regula, La Plata no cuenta con una norma propia que regule, prohíba o siquiera mencione el transporte por aplicaciones. El propio Concejo Deliberante lo reconoce: los proyectos que impulsan una regulación para Uber, Didi y Cabify describen la situación actual como un vacío normativo, no como una prohibición vigente.
+```
+
+2. En "## Lo que dice la jurisprudencia, sin maquillarla", las primeras oraciones del primer párrafo. Texto sugerido:
+
+```markdown
+Hay que ser honestos con lo que existe y lo que no. En Mar del Plata, mientras rigió una norma específica, la Justicia Correccional confirmó multas a choferes de Uber por prestar transporte sin habilitación municipal: ahí la norma existía, estaba tipificada, y el municipio tenía sustento. Ese antecedente juega en contra de quien pretenda sostener que la actividad es lícita sin más análisis. Pero La Plata nunca tuvo esa norma, y no puede invocar el mismo fundamento.
+```
+
+Además, conviene actualizar el campo `actualizado` y el cierre de la nota, que dice "a octubre de 2026".
 
 ---
 
@@ -206,16 +229,14 @@ Si necesita calcular la cuota de sus hijos con números reales, puede enviarnos 
 Completada con fuentes oficiales el 25/12/2026. Quedan tres puntos para revisar, listados al pie de la sección: vigencia del domicilio de la Oficina de Denuncias, alcance de Mi Seguridad y si se amplían las excepciones del art. 72.
 
 **Sección 2 · Uber en La Plata**
-1. Fecha de revisión del estado normativo.
-2. Estado actual del proyecto de regulación en el Concejo Deliberante.
-3. Si la normativa local prevé alguna sanción para el pasajero.
+Completada el 25/12/2026 con fuentes de prensa. Quedan para revisar: confirmar con el Concejo que ningún proyecto se aprobó, y decidir si queda la oración sobre el pasajero. **Además, la nota publicada tiene un dato desactualizado sobre Mar del Plata**; la corrección sugerida está al pie de la sección.
 
 **Sección 3 · Cuota por hijo este año**
-4. Qué referencia se usa como piso para hijos de 13 a 21 años, porque la canasta del INDEC llega hasta los 12.
+1. Qué referencia se usa como piso para hijos de 13 a 21 años, porque la canasta del INDEC llega hasta los 12.
 
 **Sección 4 · Cuota por dos hijos**
-5. Decisión sobre publicar o no franjas orientativas de porcentaje.
-6. (revisar) La frase sobre cómo se reparte la cuota cuando el mayor llega al límite de edad.
+2. Decisión sobre publicar o no franjas orientativas de porcentaje.
+3. (revisar) La frase sobre cómo se reparte la cuota cuando el mayor llega al límite de edad.
 
 **Completados con datos del INDEC (25/12/2026):** valores de noviembre de 2026 por tramo de edad (menores de 1 año, $602.230; 1 a 3 años, $716.786; 4 a 5 años, $608.989; 6 a 12 años, $765.721), según el informe técnico del 17/12/2026. Fuente: https://www.indec.gob.ar/indec/web/Nivel4-Tema-4-43-173. El ejemplo de dos hijos (4 y 8 años) suma $1.374.710.
 
