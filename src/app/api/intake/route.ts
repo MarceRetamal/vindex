@@ -131,9 +131,18 @@ async function verifyTurnstile(token: string, remoteIp: string | null): Promise<
       method: 'POST',
       body: formData,
     })
-    if (!response.ok) return 'error'
-    const outcome = (await response.json()) as { success?: boolean }
-    return outcome.success === true
+    if (!response.ok) {
+      console.error('Turnstile siteverify respondió HTTP', response.status)
+      return 'error'
+    }
+    const outcome = (await response.json()) as { success?: boolean; 'error-codes'?: string[]; hostname?: string }
+    if (outcome.success === true) return true
+    const codes = outcome['error-codes'] ?? []
+    // Se registran los códigos de Cloudflare (no el token ni datos de la persona) para poder diagnosticar.
+    console.error('Turnstile rechazó el token:', codes.join(', ') || 'sin código', 'hostname:', outcome.hostname ?? '-')
+    // Clave secreta ausente o que no corresponde al widget: es un error de configuración, no del visitante.
+    if (codes.some((c) => c === 'invalid-input-secret' || c === 'missing-input-secret')) return 'error'
+    return false
   } catch (error) {
     console.error('No se pudo consultar Turnstile:', error)
     return 'error'

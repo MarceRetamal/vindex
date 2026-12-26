@@ -57,6 +57,7 @@ export function EvaluationForm() {
   const [serverError, setServerError] = useState('')
   const [turnstileToken, setTurnstileToken] = useState('')
   const [turnstileReady, setTurnstileReady] = useState(false)
+  const [turnstileError, setTurnstileError] = useState('')
   const turnstileContainerRef = useRef<HTMLDivElement>(null)
   const turnstileWidgetId = useRef<string | null>(null)
   const formIniciado = useRef(false)
@@ -69,9 +70,19 @@ export function EvaluationForm() {
 
     turnstileWidgetId.current = window.turnstile.render(turnstileContainerRef.current, {
       sitekey: TURNSTILE_SITE_KEY,
-      callback: (token: string) => setTurnstileToken(token),
+      callback: (token: string) => {
+        setTurnstileToken(token)
+        setTurnstileError('')
+      },
       'expired-callback': () => setTurnstileToken(''),
-      'error-callback': () => setTurnstileToken(''),
+      // Cloudflare informa un código (por ejemplo 110200: dominio no autorizado en el widget).
+      // Se muestra para poder diagnosticar en lugar de dejar el envío bloqueado sin explicación.
+      'error-callback': (code?: string) => {
+        setTurnstileToken('')
+        setTurnstileError(code ? String(code) : 'desconocido')
+        console.error('Turnstile error-callback:', code)
+        track('turnstile_error', { codigo: code ? String(code) : 'desconocido' })
+      },
     })
 
     return () => {
@@ -120,7 +131,11 @@ export function EvaluationForm() {
     setIsSuccess(false)
 
     if (!turnstileToken) {
-      setServerError('Esperá un instante a que termine la verificación de seguridad e intentá de nuevo.')
+      setServerError(
+        turnstileError
+          ? `La verificación de seguridad no pudo completarse (código ${turnstileError}). Recargá la página e intentá de nuevo. Si sigue fallando, escribinos por WhatsApp.`
+          : 'Esperá un instante a que termine la verificación de seguridad e intentá de nuevo.'
+      )
       return
     }
 
