@@ -5,7 +5,7 @@ descripcion: "La ley no fija un porcentaje de cuota alimentaria: cómo la calcul
 copete: "Tres preguntas concentran casi todas las consultas: cuánto, hasta cuándo y qué pasa si no paga. Las tres tienen respuesta legal precisa — y varias desmienten lo que se repite en las charlas de WhatsApp."
 materia: "Familia"
 fecha: "2026-07-31"
-actualizado: "2026-11-14"
+actualizado: "2026-12-25"
 faq:
   - pregunta: "¿Qué porcentaje del sueldo es la cuota alimentaria?"
     respuesta: "Ninguno fijado por ley. Es la pregunta más repetida, y la respuesta honesta es que el Código Civil y Comercial no establece un porcentaje: ni el 20, ni el 30, ni ningún otro número de los que circulan. El juez fija la cuota mirando dos cosas, cuánto necesita el hijo y cuánto puede pagar el obligado, y recién después la expresa de alguna forma."
@@ -54,6 +54,54 @@ La ley **no fija un porcentaje**. La cuota se determina en función de dos varia
 - **Trabajadores informales o que "no tienen nada".** La falta de recibo de sueldo no libera de la obligación: el nivel de vida visible, los movimientos bancarios y de billeteras virtuales, los vehículos y los viajes permiten presumir capacidad económica. La informalidad complica la prueba; no borra el derecho del hijo.
 
 Un punto de técnica que evita volver a tribunales cada seis meses: la cuota debe pactarse o pedirse **con mecanismo de actualización** (por índice), porque una suma fija en pesos se licúa con la inflación y condena a renegociar permanentemente.
+
+## Cuánto es la cuota alimentaria por hijo este año
+
+No hay un monto fijo por hijo: cada cuota se calcula según lo que necesita ese hijo y lo que puede pagar quien la debe. La referencia que más usan los juzgados como piso es la Canasta de Crianza del INDEC, que se publica todos los meses. Para noviembre de 2026 marca estos valores mensuales por hijo, según la edad:
+
+- Menores de 1 año: $602.230.
+
+- De 1 a 3 años: $716.786.
+
+- De 4 a 5 años: $608.989.
+
+- De 6 a 12 años: $765.721.
+
+Son los valores del informe técnico que el INDEC publicó el 17 de diciembre de 2026. El próximo, con los valores de diciembre, sale el 18 de enero de 2027. Los informes y la serie completa desde 2020 están en la [página oficial de la canasta de crianza del INDEC](https://www.indec.gob.ar/indec/web/Nivel4-Tema-4-43-173).
+
+La canasta llega hasta los 12 años. Para hijos de 13 años o más, el INDEC no publica un valor propio, porque considera que desde esa edad disminuyen las horas de cuidado. Las necesidades, en cambio, no bajan: los tribunales toman como base el tramo de 6 a 12 años y la ajustan hacia arriba según la edad y los gastos reales del adolescente. Por ejemplo, en junio de 2024 la Cámara de Apelaciones de Gualeguaychú fijó para dos adolescentes una cuota equivalente a una vez y media la canasta de 6 a 12 años.
+
+Tres cosas para leer bien ese número:
+
+- **Es un piso, no un techo.** La canasta mide el costo de crianza promedio. Si el nivel de vida del obligado es mayor, la cuota puede estar muy por encima: en abril de 2026, la Cámara de Apelaciones de Bariloche confirmó una cuota equivalente a 2,6 veces la canasta.
+
+- **Incluye el valor del cuidado.** Además de comida, salud, educación y vivienda, la canasta suma el valor del tiempo que dedica quien cría. Por eso sirve también para mostrar cuánto aporta el progenitor que convive.
+
+- **Los montos de años anteriores no sirven.** Si encontró una cifra de 2023 o de 2024, ya no refleja lo que cuesta hoy criar a un hijo. Por la misma razón, una cuota fijada en pesos sin actualización pierde valor mes a mes.
+
+Cuando quien debe la cuota tiene sueldo registrado, el juez suele fijarla como un porcentaje de sus ingresos, y la canasta funciona como control de que ese porcentaje alcance. Los fallos más recientes sobre cómo se usa están en [la canasta de crianza y lo que están fallando los jueces](/blog/canasta-crianza-cuota-alimentaria-fallos).
+
+## Cuánto es la cuota alimentaria por dos hijos
+
+Tampoco hay un número fijo para dos hijos. Se miran las necesidades de cada uno por separado, según su edad, sus gastos y su nivel de vida, y se las pone frente a la capacidad económica de quien debe la cuota. La Canasta de Crianza del INDEC ayuda porque da un valor distinto para cada tramo de edad.
+
+Un ejemplo de cómo se arma el piso con la canasta:
+
+- Hijo de 4 años (tramo de 4 a 5 años): $608.989.
+
+- Hijo de 8 años (tramo de 6 a 12 años): $765.721.
+
+- Piso de referencia para los dos: $1.374.710 por mes.
+
+Son valores de noviembre de 2026, según el informe del INDEC publicado el 17 de diciembre de 2026. Si uno de los hijos tiene 13 años o más, la canasta no tiene un valor para su edad: se parte del tramo de 6 a 12 años y se ajusta según sus necesidades, como explicamos en la sección anterior.
+
+Sobre ese piso se agregan los gastos propios de cada uno, como el colegio, la salud o las actividades, y se descuenta lo que ya aporta el progenitor que convive con ellos, porque las tareas cotidianas de cuidado también cuentan como aporte (art. 660 del Código Civil y Comercial).
+
+Cuando la cuota se fija como porcentaje del sueldo, ese porcentaje cambia según cuántos hijos haya, pero no hay una tabla legal que diga cuánto corresponde para uno, dos o tres. Cada juez lo define según las necesidades de los chicos y la capacidad del obligado.
+
+Un detalle que conviene prever: la obligación con cada hijo corre según su propia edad, hasta los 21 años o hasta los 25 si estudia. Si la cuota se fija como un monto único para los dos, conviene que el acuerdo diga qué parte le corresponde a cada uno. Así, cuando el mayor llegue a ese límite, queda claro qué se mantiene para el menor y se evita otra discusión.
+
+Si necesita calcular la cuota de sus hijos con números reales, puede enviarnos la información por la [evaluación confidencial](/evaluacion).
 
 ## Desde cuándo se debe: el detalle que vale meses de cuota
 
