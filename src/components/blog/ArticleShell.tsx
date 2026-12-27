@@ -4,7 +4,6 @@ import { FadeIn } from '@/components/motion/FadeIn'
 import { Cover } from '@/components/blog/Cover'
 import { TrackedLink } from '@/components/analytics/TrackedLink'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
-import { Eyebrow } from '@/components/ui/Eyebrow'
 import { PageCta } from '@/components/ui/PageCta'
 import { PageShell } from '@/components/ui/PageShell'
 import { LinkList } from '@/components/ui/LinkList'
@@ -39,6 +38,7 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
   const urlNota = `${SITE_URL}/blog/${nota.slug}`
 
   return (
+    <div className="tema-claro">
     <PageShell>
       <ReadingProgress />
 
@@ -62,11 +62,8 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
 
       <FadeIn>
         <div className="max-w-3xl">
-          <div className="mb-5">
-            <Eyebrow>{nota.materia}</Eyebrow>
-          </div>
 
-          <h1 className="text-[1.9rem] font-extrabold leading-[1.1] tracking-tight text-white sm:text-4xl md:text-5xl text-balance">
+          <h1 className="text-[1.9rem] leading-[1.1] tracking-tight text-[var(--text-pure)] sm:text-4xl md:text-5xl text-balance">
             {nota.titulo}
           </h1>
 
@@ -79,7 +76,7 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
 
       {nota.imagen ? (
         <FadeIn delay={0.04}>
-          <div className="mt-8 max-w-3xl overflow-hidden rounded-[24px] border border-white/10">
+          <div className="mt-8 max-w-3xl overflow-hidden rounded-[24px] border border-[var(--border-subtle)]">
             <Cover src={nota.imagen} prioritaria />
           </div>
         </FadeIn>
@@ -109,12 +106,12 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
           <div
             className="vindex-article-body max-w-3xl
               [&>p:first-child]:text-[18px] [&>p:first-child]:leading-[1.7] [&>p:first-child]:text-[var(--text-primary)] md:[&>p:first-child]:text-[20px]
-              [&_h2]:mt-14 [&_h2]:mb-5 [&_h2]:flex [&_h2]:items-center [&_h2]:text-[1.4rem] [&_h2]:font-extrabold [&_h2]:tracking-tight [&_h2]:text-white md:[&_h2]:mt-16 md:[&_h2]:text-[1.65rem]
+              [&_h2]:mt-14 [&_h2]:mb-5 [&_h2]:flex [&_h2]:items-center [&_h2]:text-[1.4rem] [&_h2]:tracking-tight [&_h2]:text-[var(--text-pure)] md:[&_h2]:mt-16 md:[&_h2]:text-[1.65rem]
               [&_p]:mt-4 [&_p]:text-[15.5px] [&_p]:leading-relaxed [&_p]:text-[var(--text-secondary)] md:[&_p]:text-[17px]
               [&_ul]:mt-4 [&_ul]:list-disc [&_ul]:space-y-2 [&_ul]:pl-6
               [&_ol]:mt-4 [&_ol]:list-decimal [&_ol]:space-y-2 [&_ol]:pl-6
               [&_li]:text-[15.5px] [&_li]:leading-relaxed [&_li]:text-[var(--text-secondary)] md:[&_li]:text-[17px]
-              [&_strong]:font-semibold [&_strong]:text-white
+              [&_strong]:font-semibold [&_strong]:text-[var(--text-pure)]
               [&_a]:font-medium [&_a]:text-[var(--accent)] [&_a]:underline-offset-4 hover:[&_a]:underline"
             dangerouslySetInnerHTML={{ __html: nota.html }}
           />
@@ -130,7 +127,7 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
             evento="share"
             params={{ method: 'whatsapp', content_type: 'nota', item_id: nota.slug }}
             external
-            className="text-[14px] font-semibold text-[var(--accent)] underline-offset-4 hover:underline"
+            className="inline-flex min-h-11 items-center md:min-h-0 text-[14px] font-semibold text-[var(--accent)] underline-offset-4 hover:underline"
           >
             Compartir por WhatsApp
           </TrackedLink>
@@ -141,7 +138,7 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
         <div className="mt-10 max-w-3xl glass rounded-[28px] p-6 md:p-8">
           <Overline>Sobre el autor</Overline>
           <p className="mt-3 text-[15px] leading-relaxed text-[var(--text-secondary)]">
-            <strong className="font-semibold text-white">Marcelo Fabián Retamal</strong> es abogado (UNLP) y director de
+            <strong className="font-semibold text-[var(--text-pure)]">Marcelo Fabián Retamal</strong> es abogado (UNLP) y director de
             VINDEX LEGAL. Ejerce en La Plata y en
             toda la Provincia de Buenos Aires.{' '}
             <Link href="/direccion" className="font-medium text-[var(--accent)] underline-offset-4 hover:underline">
@@ -160,7 +157,7 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
                   Servicio relacionado
                 </Overline>
                 <Link href={servicio.href} className="glass glass-lift mt-3 block rounded-[24px] p-5 md:p-6">
-                  <span className="block text-lg font-bold text-white">{servicio.titulo}</span>
+                  <span className="block text-lg font-bold text-[var(--text-pure)]">{servicio.titulo}</span>
                   <span className="mt-1 block text-[15px] leading-relaxed text-[var(--text-secondary)]">
                     {servicio.texto}
                   </span>
@@ -211,5 +208,6 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
         />
       </div>
     </PageShell>
+    </div>
   )
 }

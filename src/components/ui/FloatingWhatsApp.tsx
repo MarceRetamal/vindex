@@ -1,11 +1,27 @@
 'use client'
 
-import { useState } from 'react'
+import { usePathname } from 'next/navigation'
+import { useEffect, useState } from 'react'
 import { whatsappUrl as armarUrlWhatsApp } from '@/data/site'
 import { track } from '@/lib/track'
 
 export function FloatingWhatsApp() {
   const [isHovered, setIsHovered] = useState(false)
+  // Mientras el hero (que ya tiene su botón de WhatsApp) está en pantalla, el flotante se oculta
+  // para no duplicarlo ni tapar contenido. En páginas sin [data-hero] se ve siempre.
+  const [heroVisible, setHeroVisible] = useState(false)
+  const pathname = usePathname()
+
+  useEffect(() => {
+    const hero = document.querySelector('[data-hero]')
+    if (!hero) return
+    const io = new IntersectionObserver(([e]) => setHeroVisible(e.isIntersecting))
+    io.observe(hero)
+    return () => {
+      io.disconnect()
+      setHeroVisible(false)
+    }
+  }, [pathname])
 
   const whatsappUrl = armarUrlWhatsApp('Hola, quisiera solicitar una evaluación jurídica.')
 
@@ -18,7 +34,14 @@ export function FloatingWhatsApp() {
     tooltipVisibilityClass
 
   return (
-    <aside aria-label="Contacto rápido" data-fondo className="fixed bottom-6 right-6 z-50 flex items-center gap-4">
+    <aside
+      aria-label="Contacto rápido"
+      data-fondo
+      aria-hidden={heroVisible || undefined}
+      className={`fixed bottom-6 right-6 z-50 flex items-center gap-4 transition-all duration-500 ${
+        heroVisible ? 'pointer-events-none translate-y-4 opacity-0' : 'opacity-100'
+      }`}
+    >
       <div className={tooltipClassName}>
         <span className="text-sm font-medium text-white">Contactar por WhatsApp</span>
       </div>
@@ -28,11 +51,13 @@ export function FloatingWhatsApp() {
         target="_blank"
         rel="noopener noreferrer"
         data-glass
+        data-sobre-claro
         className="glass glass-strong relative group flex items-center justify-center w-14 h-14 rounded-full hover:scale-105"
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
         onClick={() => track('contact_whatsapp', { event_category: 'WhatsApp', event_label: 'Botón flotante' })}
         aria-label="Contactar por WhatsApp"
+        tabIndex={heroVisible ? -1 : undefined}
       >
         <div className="absolute inset-0 rounded-full bg-[var(--accent)]/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 

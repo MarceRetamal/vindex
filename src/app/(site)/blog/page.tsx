@@ -24,11 +24,11 @@ export default function BlogPage() {
   const notas = obtenerNotas()
 
   return (
+    <div className="tema-claro">
     <PageShell>
       <Breadcrumbs items={[{ name: 'Blog' }]} />
 
       <PageIntro
-        eyebrow="Blog jurídico"
         title="Respuestas claras a problemas legales reales."
         description="Guías escritas por un abogado sobre las situaciones que más consultas generan. Información general para orientarte antes de decidir."
       />
@@ -53,7 +53,7 @@ export default function BlogPage() {
                   footer={
                     <Link
                       href={`/blog/${nota.slug}`}
-                      className="text-[14px] font-semibold text-(--accent) underline-offset-4 hover:underline"
+                      className="inline-flex min-h-11 items-center md:min-h-0 text-[14px] font-semibold text-(--accent) underline-offset-4 hover:underline"
                     >
                       Leer la guía completa<span className="sr-only">: {nota.titulo}</span>
                     </Link>
@@ -74,5 +74,6 @@ export default function BlogPage() {
         />
       </div>
     </PageShell>
+    </div>
   )
 }

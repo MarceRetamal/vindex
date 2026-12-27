@@ -6,6 +6,7 @@
 // abogado se describan siempre igual en cada página.
 
 import { SITE_URL, contacto, redesSociales } from '@/data/site'
+import { HORARIO } from '@/data/evaluador'
 
 const ID_ESTUDIO = `${SITE_URL}/#estudio`
 const URL_GOOGLE_MAPS = redesSociales.find((r) => r.red === 'google')?.href
@@ -50,6 +51,15 @@ export const legalServiceSchema = {
     addressRegion: 'Buenos Aires',
     postalCode: 'B1900THK',
     addressCountry: 'AR',
+  },
+  // Mismo horario que usa el evaluador (src/data/evaluador.ts). Feriados y feria de enero no se declaran acá.
+  openingHoursSpecification: {
+    '@type': 'OpeningHoursSpecification',
+    dayOfWeek: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'].filter((_, i) =>
+      HORARIO.dias.includes(i)
+    ),
+    opens: `${String(HORARIO.desde).padStart(2, '0')}:00`,
+    closes: `${String(HORARIO.hasta).padStart(2, '0')}:00`,
   },
   areaServed: [
     { '@type': 'City', name: 'La Plata' },

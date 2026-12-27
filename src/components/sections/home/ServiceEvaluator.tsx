@@ -18,10 +18,10 @@ import {
 import { cn } from '@/lib/utils'
 import { track } from '@/lib/track'
 
-// Evaluador preliminar: catálogo de 6 áreas → 3 preguntas de opción única →
+// Evaluador preliminar: catálogo de 7 áreas → 3 preguntas de opción única →
 // resumen y envío a WhatsApp. El catálogo (títulos y subtítulos) se renderiza
 // en el HTML inicial: es el estado de entrada del componente, así Googlebot
-// indexa las 6 áreas sin depender de ningún clic.
+// indexa las 7 áreas sin depender de ningún clic.
 
 const principales = AREAS_EVALUADOR.filter((a) => a.principal)
 const secundarias = AREAS_EVALUADOR.filter((a) => !a.principal)

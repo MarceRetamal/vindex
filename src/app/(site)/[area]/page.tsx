@@ -9,7 +9,7 @@ import { FadeIn } from '@/components/motion/FadeIn'
 import { StaggerFadeIn } from '@/components/motion/StaggerFadeIn'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { Button } from '@/components/ui/Button'
-import { Card } from '@/components/ui/Card'
+import { RowList } from '@/components/ui/RowList'
 import { PageCta } from '@/components/ui/PageCta'
 import { PageIntro } from '@/components/ui/PageIntro'
 import { PageShell } from '@/components/ui/PageShell'
@@ -73,7 +73,7 @@ export default async function AreaPage({ params }: Props) {
 
       <Breadcrumbs items={[{ name: 'Áreas', href: '/areas' }, { name: data.nombre }]} />
 
-      <PageIntro eyebrow={data.eyebrow} title={data.h1} description={data.intro} />
+      <PageIntro title={data.h1} description={data.intro} />
 
       <FadeIn delay={0.1}>
         <div className="mt-8">
@@ -85,13 +85,7 @@ export default async function AreaPage({ params }: Props) {
         <SectionTitle className="mb-6">
           ¿Te pasó algo de esto?
         </SectionTitle>
-        <StaggerFadeIn stagger={0.1}>
-          <div className="grid gap-6 sm:grid-cols-2">
-            {data.situaciones.map((s, i) => (
-              <Card key={s.title} eyebrow={`0${i + 1}`} title={s.title} description={s.description} />
-            ))}
-          </div>
-        </StaggerFadeIn>
+        <RowList items={data.situaciones} />
       </div>
 
       <FadeIn>
@@ -108,13 +102,7 @@ export default async function AreaPage({ params }: Props) {
         <SectionTitle className="mb-6">
           Qué hacer primero
         </SectionTitle>
-        <StaggerFadeIn stagger={0.1}>
-          <div className="grid gap-6 md:grid-cols-3">
-            {data.pasos.map((p, i) => (
-              <Card key={p.title} eyebrow={`Paso ${i + 1}`} title={p.title} description={p.description} />
-            ))}
-          </div>
-        </StaggerFadeIn>
+        <RowList items={data.pasos} pasos />
       </div>
 
       {detalle ? (

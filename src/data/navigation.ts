@@ -7,6 +7,7 @@ export const navigation = [
   { label: 'Tránsito', href: '/accidentes-de-transito' },
   { label: 'Laboral', href: '/derecho-laboral' },
   { label: 'ART', href: '/accidentes-laborales-art' },
+  { label: 'Amparos', href: '/amparos-salud-discapacidad' },
   { label: 'Tips', href: '/tips' },
   { label: 'Blog', href: '/blog' },
 ]

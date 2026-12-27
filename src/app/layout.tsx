@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
-import { fontBody, fontHeading, fontItalic } from '@/lib/fonts'
+import { fontBody, fontHeading, fontItalic, fontSerif } from '@/lib/fonts'
 import { legalServiceSchema } from '@/lib/schema'
 import { SITE_URL } from '@/data/site'
 import { JsonLd } from '@/components/seo/JsonLd'
@@ -43,7 +43,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="es-AR" data-scroll-behavior="smooth" className={`${fontBody.variable} ${fontHeading.variable} ${fontItalic.variable}`}>
+    <html lang="es-AR" data-scroll-behavior="smooth" className={`${fontBody.variable} ${fontHeading.variable} ${fontItalic.variable} ${fontSerif.variable}`}>
       <body className="min-h-dvh bg-[#07090C] antialiased">
       <GoogleAnalytics />
         <noscript>

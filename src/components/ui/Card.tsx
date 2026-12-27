@@ -28,7 +28,7 @@ export function Card({ title, description, eyebrow, className = '', footer, medi
           {eyebrow}
         </Overline>
       ) : null}
-      <Heading className="text-xl font-bold leading-tight text-white md:text-2xl">{title}</Heading>
+      <Heading className="text-xl font-bold leading-tight text-[var(--text-pure)] md:text-2xl">{title}</Heading>
       <p className="mt-3 text-[15px] leading-7 text-[var(--text-secondary)] md:mt-4 md:text-base">
         {description}
       </p>

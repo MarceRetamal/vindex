@@ -24,7 +24,7 @@ sistema).
 
 - **Superficie**: negro premium en 5 profundidades (`bg-deep` → `bg-float`),
   nunca negro puro plano — da jerarquía sin recurrir a color.
-- **Acento**: oro/bronce (`#D4AF37`, hover `#E5C158`, mute `#6B583E`) —
+- **Acento**: plata (`#C7CCD3`, hover `#FFFFFF`, mute `#8B929C`); sin dorado desde el rediseño de 12/2026 —
   único color de marca, reservado para CTAs, foco, líneas de énfasis y
   citas de fallos/normas. Nunca como fondo grande ni color de texto de
   cuerpo.

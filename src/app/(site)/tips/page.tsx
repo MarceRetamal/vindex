@@ -26,11 +26,11 @@ export default function TipsPage() {
   const categorias = CATEGORIAS_TIPS.filter((c) => tips.some((t) => t.categoria === c.nombre))
 
   return (
+    <div className="tema-claro">
     <PageShell>
       <Breadcrumbs items={[{ name: 'Tips jurídicos' }]} />
 
       <PageIntro
-        eyebrow="Tips jurídicos"
         title="Lo que conviene saber antes de que pase."
         description="Respuestas cortas para situaciones de todos los días. Cada tip se lee en un minuto."
       />
@@ -64,7 +64,7 @@ export default function TipsPage() {
               </SectionTitle>
               <Link
                 href={c.areaHref}
-                className="text-[13px] font-semibold text-[var(--accent)] underline-offset-4 hover:underline"
+                className="inline-flex min-h-11 items-center md:min-h-0 text-[13px] font-semibold text-[var(--accent)] underline-offset-4 hover:underline"
               >
                 Ver el área<span className="sr-only"> de {c.nombre}</span> <span aria-hidden="true">→</span>
               </Link>
@@ -80,7 +80,7 @@ export default function TipsPage() {
                     footer={
                       <Link
                         href={`/tips/${t.slug}`}
-                        className="text-[14px] font-semibold text-(--accent) underline-offset-4 hover:underline"
+                        className="inline-flex min-h-11 items-center md:min-h-0 text-[14px] font-semibold text-(--accent) underline-offset-4 hover:underline"
                       >
                         Leer el tip<span className="sr-only">: {t.titulo}</span>
                       </Link>
@@ -103,5 +103,6 @@ export default function TipsPage() {
         />
       </div>
     </PageShell>
+    </div>
   )
 }

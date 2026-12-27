@@ -43,7 +43,7 @@ export function MobileMenu({ isOpen, pathname, onClose }: MobileMenuProps) {
       // Cerrado, el menú queda inerte: invisible para el teclado y los lectores de pantalla.
       inert={!isOpen}
       className={cn(
-        'fixed inset-0 z-40 bg-[var(--bg-deep)]/70 backdrop-blur-2xl transition-all duration-700 [transition-timing-function:var(--ease-liquid)] md:hidden',
+        'fixed inset-0 z-40 bg-[var(--bg-deep)]/70 backdrop-blur-2xl transition-all duration-700 [transition-timing-function:var(--ease-liquid)] lg:hidden',
         isOpen ? 'pointer-events-auto opacity-100' : 'pointer-events-none opacity-0'
       )}
     >

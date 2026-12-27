@@ -38,7 +38,7 @@ export function SocialLinks({ className, tabIndex }: { className?: string; tabIn
             aria-label={`VINDEX LEGAL en ${r.nombre}`}
             title={r.nombre}
             data-glass
-            className="glass grid h-10 w-10 place-items-center rounded-full text-[var(--vindex-silver)] transition-colors hover:text-white"
+            className="glass grid h-11 w-11 place-items-center rounded-full text-[var(--vindex-silver)] transition-colors hover:text-white"
           >
             <svg
               viewBox="0 0 24 24"

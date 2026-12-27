@@ -50,6 +50,7 @@ export function Header() {
       <header className="sticky top-0 z-50 px-3 pt-3 md:px-6 md:pt-4">
         <div
           data-glass
+          data-sobre-claro
           className={cn(
             'glass mx-auto flex h-[62px] max-w-[1200px] items-center rounded-full px-3 pl-5 md:h-[66px] md:pl-7',
             'transition-[max-width,background] duration-700 [transition-timing-function:var(--ease-liquid)]',
@@ -66,7 +67,7 @@ export function Header() {
             </span>
           </Link>
 
-          <nav className="ml-10 hidden items-center gap-1 md:flex" aria-label="Principal">
+          <nav className="ml-6 hidden items-center gap-1 lg:flex xl:ml-10" aria-label="Principal">
             {navigation.map((item) => {
               const isActive = pathname === item.href || pathname.startsWith(item.href + '/')
               return (
@@ -87,7 +88,7 @@ export function Header() {
             })}
           </nav>
 
-          <div className="ml-auto hidden md:block">
+          <div className="ml-auto hidden lg:block">
             <Button href={siteConfig.cta.href} size="sm">
               {siteConfig.cta.label}
             </Button>
@@ -100,7 +101,7 @@ export function Header() {
             aria-expanded={isOpen}
             aria-controls="menu-movil"
             onClick={() => setIsOpen((p) => !p)}
-            className="glass relative z-50 ml-auto inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full md:hidden"
+            className="glass relative z-50 ml-auto inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full lg:hidden"
           >
             <span className={`absolute h-[2px] w-5 rounded bg-white transition-all duration-500 ${isOpen ? 'rotate-45' : '-translate-y-[5px]'}`} />
             <span className={`absolute h-[2px] w-5 rounded bg-white transition-all duration-500 ${isOpen ? '-rotate-45' : 'translate-y-[5px]'}`} />

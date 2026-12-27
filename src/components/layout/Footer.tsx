@@ -6,7 +6,8 @@ import { AREAS } from '@/data/areas'
 import { contacto, whatsappUrl } from '@/data/site'
 import { Overline } from '@/components/ui/Overline'
 
-const linkClass = 'transition-colors hover:text-white'
+// En móvil cada enlace ocupa 44 px de alto (objetivo táctil); en escritorio vuelve al alto del texto.
+const linkClass = 'inline-flex min-h-11 items-center transition-colors hover:text-white md:min-h-0'
 
 export function Footer() {
   const wa = whatsappUrl()
@@ -63,7 +64,7 @@ export function Footer() {
               Áreas
             </Overline>
 
-            <nav className="flex flex-col gap-2.5 text-[15px] text-[var(--text-secondary)] md:gap-3 md:text-sm" aria-label="Áreas">
+            <nav className="flex flex-col items-start text-[15px] text-[var(--text-secondary)] md:gap-3 md:text-sm" aria-label="Áreas">
               {AREAS.map((a) => (
                 <Link key={a.slug} href={`/${a.slug}`} className={linkClass}>
                   {a.nombre}
@@ -83,7 +84,7 @@ export function Footer() {
               El estudio
             </Overline>
 
-            <nav className="flex flex-col gap-2.5 text-[15px] text-[var(--text-secondary)] md:gap-3 md:text-sm" aria-label="Estudio">
+            <nav className="flex flex-col items-start text-[15px] text-[var(--text-secondary)] md:gap-3 md:text-sm" aria-label="Estudio">
               <Link href="/tips" className={linkClass}>
                 Tips jurídicos
               </Link>
@@ -99,7 +100,7 @@ export function Footer() {
               <Link href="/sistema" className={linkClass}>
                 Sistema VINDEX
               </Link>
-              <Link href="/evaluacion" className="text-white transition-colors hover:text-[var(--accent)]">
+              <Link href="/evaluacion" className={`${linkClass} text-white`}>
                 Contar mi caso
               </Link>
             </nav>
@@ -113,7 +114,7 @@ export function Footer() {
             </p>
             <Link
               href="/politica-de-privacidad"
-              className="text-[11px] leading-6 text-[var(--text-muted)] underline decoration-dashed underline-offset-4 transition-colors hover:text-white md:text-xs"
+              className="inline-flex min-h-11 items-center text-[11px] leading-6 text-[var(--text-muted)] md:min-h-0 underline decoration-dashed underline-offset-4 transition-colors hover:text-white md:text-xs"
             >
               Política de Privacidad
             </Link>

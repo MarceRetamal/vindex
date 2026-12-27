@@ -1,4 +1,5 @@
 import { AreasPreview } from '@/components/sections/home/AreasPreview'
+import { Authority } from '@/components/sections/home/Authority'
 import { FinalCta } from '@/components/sections/home/FinalCta'
 import { FrequentSituations } from '@/components/sections/home/FrequentSituations'
 import { Hero } from '@/components/sections/home/Hero'
@@ -27,6 +28,7 @@ export default function HomePage() {
       <Hero />
       <FrequentSituations />
       <AreasPreview />
+      <Authority />
       <ServiceEvaluator />
       <TipsPreview />
       <FinalCta />

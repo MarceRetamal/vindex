@@ -15,7 +15,6 @@ export type Area = {
   categoriaTips: string
   titleSeo: string
   description: string
-  eyebrow: string
   h1: string
   intro: string
   cardTitle: string
@@ -35,7 +34,6 @@ export const AREAS: Area[] = [
     titleSeo: 'Abogado de Familia en La Plata',
     description:
       'Cuota alimentaria, régimen de comunicación con tus hijos, divorcio y cuidado personal en La Plata y toda la Provincia de Buenos Aires.',
-    eyebrow: 'Derecho de familia',
     h1: 'Abogado de familia en La Plata',
     intro:
       'Cuota alimentaria, contacto con tus hijos, divorcio y cuidado personal. Te explicamos tu situación en lenguaje claro y actuamos en toda la Provincia de Buenos Aires.',
@@ -102,7 +100,6 @@ export const AREAS: Area[] = [
     titleSeo: 'Abogado de Accidentes de Tránsito en La Plata',
     description:
       'Reclamo por lesiones y daños tras un choque, un accidente en moto o un atropello. Aseguradoras, indemnización y plazos en La Plata y la Provincia.',
-    eyebrow: 'Accidentes de tránsito',
     h1: 'Abogado de accidentes de tránsito en La Plata',
     intro:
       'Si te chocaron, te atropellaron o perdiste a un familiar en un accidente, hay plazos y pruebas que cuidar desde el primer día. Te decimos qué reclamar y a quién.',
@@ -168,7 +165,6 @@ export const AREAS: Area[] = [
     titleSeo: 'Abogado Laboral en La Plata: despido y reclamos',
     description:
       'Despido sin causa, trabajo en negro, sueldos y horas extras sin pagar. Abogado laboral en La Plata y la Provincia de Buenos Aires.',
-    eyebrow: 'Derecho laboral',
     h1: 'Abogado laboral en La Plata',
     intro:
       'Despidos, trabajo no registrado, sueldos adeudados y empleadores que no cumplen. Revisamos tu situación y te decimos qué te corresponde reclamar.',
@@ -234,7 +230,6 @@ export const AREAS: Area[] = [
     titleSeo: 'Abogado de ART y Accidentes de Trabajo',
     description:
       'Accidente de trabajo, enfermedad profesional o in itinere. Reclamos a la ART, comisión médica e incapacidad en La Plata y la Provincia de Buenos Aires.',
-    eyebrow: 'Accidentes laborales y ART',
     h1: 'Abogado de accidentes de trabajo y ART en La Plata',
     intro:
       'Si te lesionaste trabajando o la ART no cubre tu caso, hay pasos que no conviene saltear. Te explicamos qué hacer, qué guardar y qué podrías reclamar.',
@@ -300,7 +295,6 @@ export const AREAS: Area[] = [
     titleSeo: 'Amparos de Salud, Discapacidad e IOMA',
     description:
       'Amparos contra obras sociales, prepagas e IOMA, y por pensiones y prestaciones de discapacidad. También cuando la sentencia no se cumple.',
-    eyebrow: 'Amparos de salud y discapacidad',
     h1: 'Amparos de salud, discapacidad e IOMA',
     intro:
       'Cuando una obra social, una prepaga, IOMA o el Estado niega o demora una prestación de salud o de discapacidad, el amparo es la vía rápida. También actuamos cuando hay sentencia y no se cumple.',
