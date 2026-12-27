@@ -42,7 +42,7 @@ const notasDestacadas = [
   .map((nota) => ({ href: `/blog/${nota.slug}`, texto: nota.titulo }))
 
 const enlace = 'text-[var(--text-primary)] underline decoration-white/20 underline-offset-4 transition-colors hover:text-white hover:decoration-white/60'
-const parrafo = 'max-w-3xl text-[15px] leading-relaxed text-[var(--text-secondary)] md:text-[16px]'
+const parrafo = 'max-w-3xl t-body'
 
 export default function DireccionPage() {
   return (
@@ -57,23 +57,36 @@ export default function DireccionPage() {
 
       <div className="mt-10 md:mt-14">
         <FadeIn>
-          <div data-glass className="glass flex flex-col items-center gap-6 rounded-[28px] p-6 text-center sm:flex-row sm:items-center sm:text-left md:p-8">
-            {/* unoptimized: la foto es un .webp chico de /public; el sitio no usa el optimizador de imágenes de Next en Cloudflare. */}
-            <Image
-              unoptimized
-              src={credentials.photoSrc}
-              alt={credentials.fullName}
-              width={160}
-              height={160}
-              className="h-28 w-28 shrink-0 rounded-full border border-[var(--border-strong)] object-cover object-top grayscale-[10%] contrast-[1.05] md:h-36 md:w-36"
-            />
-            <div className="space-y-1.5">
-              <p className="text-xl font-bold text-white md:text-2xl">{credentials.fullName}</p>
-              <p className="text-[13px] font-bold uppercase tracking-[0.14em] text-[var(--vindex-silver)]">
-                Abogado
+          <div className="grid gap-8 border-t border-[var(--line)] pt-10 md:grid-cols-[13rem_1fr] md:gap-16 md:pt-14">
+            <div className="flex items-center gap-5 md:block">
+              {/* unoptimized: la foto es un .webp chico de /public; el sitio no usa el optimizador de imágenes de Next en Cloudflare. */}
+              <Image
+                unoptimized
+                src={credentials.photoSrc}
+                alt={credentials.fullName}
+                width={160}
+                height={160}
+                className="h-24 w-24 shrink-0 rounded-full border border-[var(--border-strong)] object-cover object-top grayscale md:h-40 md:w-40"
+              />
+              <p className="md:mt-6">
+                <span className="block text-lg font-bold text-white">{credentials.fullName}</span>
+                <span className="t-index mt-1 block uppercase">Director</span>
               </p>
-              <p className="text-[14px] text-[var(--text-secondary)]">{credentials.university}</p>
             </div>
+            {/* Credenciales del manual de marca 2026 (§7). */}
+            <dl className="border-b border-[var(--line)]">
+              {[
+                ['Formación', `Abogado, ${credentials.university}`],
+                ['Matrícula', 'Colegio de Abogados de La Plata, T° LXVI F° 263'],
+                ['Fuero federal', 'Matrícula habilitante'],
+                ['Cobertura', 'Toda la Provincia de Buenos Aires'],
+              ].map(([t, v]) => (
+                <div key={t} className="grid gap-1 border-t border-[var(--line)] py-5 first:border-t-0 first:pt-0 sm:grid-cols-[11rem_1fr] sm:gap-8">
+                  <dt className="t-index uppercase sm:pt-1">{t}</dt>
+                  <dd className="text-base leading-7 text-white md:text-[1.0625rem]">{v}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
         </FadeIn>
 
@@ -100,38 +113,13 @@ export default function DireccionPage() {
           <SectionTitle className="mb-5">Dónde actúa</SectionTitle>
           <FadeIn delay={0.05}>
             <p className={parrafo}>
-              El estudio tiene sede en La Plata y actúa ante los tribunales de la Provincia de Buenos Aires. Las
+              El estudio actúa ante los tribunales de toda la Provincia de Buenos Aires. Las
               consultas se reciben por el{' '}
               <Link href="/evaluacion" className={enlace}>
                 formulario de evaluación
               </Link>{' '}
               o por WhatsApp, con respuesta dentro de las 24 horas hábiles.
             </p>
-          </FadeIn>
-        </div>
-
-        <div className="mt-14">
-          <SectionTitle className="mb-5">
-            Dónde estamos
-          </SectionTitle>
-          <FadeIn delay={0.05}>
-            <div data-glass className="glass overflow-hidden rounded-[28px]">
-              <iframe
-                title="Ubicación de VINDEX LEGAL — Av. 13 N° 821, La Plata"
-                src="https://www.google.com/maps?q=Av.+13+821,+La+Plata,+Buenos+Aires,+Argentina&output=embed"
-                width="100%"
-                height="320"
-                style={{ border: 0, filter: 'grayscale(15%) contrast(1.05)' }}
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-              />
-              <div className="flex flex-col gap-1 border-t border-white/10 bg-white/[0.03] p-5 sm:flex-row sm:items-center sm:justify-between">
-                <p className="text-[14px] text-[var(--text-secondary)]">
-                  Av. 13 N° 821, La Plata, Provincia de Buenos Aires.
-                </p>
-                <a href="https://www.google.com/maps/search/?api=1&query=Av.+13+821,+La+Plata,+Buenos+Aires,+Argentina" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center md:min-h-0 text-[13px] font-semibold text-[var(--accent)] transition-colors hover:text-[var(--accent-bright)]">Cómo llegar →</a>
-              </div>
-            </div>
           </FadeIn>
         </div>
 
@@ -158,7 +146,7 @@ export default function DireccionPage() {
           <SectionTitle className="mb-5">Guías del blog</SectionTitle>
           <FadeIn delay={0.1}>
             <p className={parrafo}>
-              El Dr. Retamal escribe las guías del{' '}
+              Las guías del{' '}
               <Link href="/blog" className={enlace}>
                 blog
               </Link>{' '}
@@ -166,7 +154,7 @@ export default function DireccionPage() {
               <Link href="/tips" className={enlace}>
                 tips
               </Link>{' '}
-              del sitio: explicaciones prácticas sobre familia, trabajo, salud y discapacidad, accidentes, sucesiones y
+              explican situaciones concretas de familia, trabajo, salud y discapacidad, accidentes, sucesiones y
               defensa penal, con las normas vigentes y la fecha de su última actualización.
             </p>
             <LinkList items={notasDestacadas} className="mt-6 space-y-3" />

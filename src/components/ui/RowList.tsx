@@ -9,14 +9,14 @@ type RowListProps = {
   as?: 'h2' | 'h3'
 }
 
-// Índice editorial: filas con filete dentro de un solo panel de vidrio. Reemplaza las grillas de tarjetas iguales.
-// Las dos columnas dependen del ancho del panel (container query), no de la pantalla: en una columna angosta se apila.
+// Índice editorial: filas con filete, sin panel (mismo patrón que la home). Reemplaza las grillas de tarjetas iguales.
+// Las dos columnas dependen del ancho del contenedor (container query), no de la pantalla: en una columna angosta se apila.
 export function RowList({ items, pasos = false, as: Heading = 'h3' }: RowListProps) {
   const Lista = pasos ? 'ol' : 'ul'
   return (
-    <div data-glass className="glass @container rounded-[24px] px-5 md:rounded-[32px] md:px-10">
+    <div className="@container border-y border-[var(--line)]">
       <StaggerFadeIn stagger={0.08}>
-        <Lista className="divide-y divide-[var(--border-subtle)]">
+        <Lista className="divide-y divide-[var(--line)]">
           {items.map((it, i) => (
             <li
               key={it.title}
@@ -24,13 +24,11 @@ export function RowList({ items, pasos = false, as: Heading = 'h3' }: RowListPro
             >
               <div className="flex items-baseline gap-4">
                 {pasos ? (
-                  <span className="shrink-0 text-[12px] font-bold uppercase tracking-[0.16em] text-[var(--text-muted)]">
-                    Paso {i + 1}
-                  </span>
+                  <span className="t-index shrink-0">{String(i + 1).padStart(2, '0')}</span>
                 ) : null}
-                <Heading className="text-xl leading-tight text-white md:text-2xl">{it.title}</Heading>
+                <Heading className="t-h3">{it.title}</Heading>
               </div>
-              <p className="text-[15px] leading-7 text-[var(--text-secondary)] md:text-base">{it.description}</p>
+              <p className="t-body">{it.description}</p>
             </li>
           ))}
         </Lista>

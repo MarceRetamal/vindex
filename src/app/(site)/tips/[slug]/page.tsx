@@ -78,8 +78,7 @@ export default async function TipPage({ params }: Props) {
             {tip.titulo}
           </h1>
           <p className="mt-5 text-[13px] font-medium text-[var(--text-muted)]">
-            Por <span className="text-[var(--text-secondary)]">Marcelo Fabián Retamal</span> · Abogado (UNLP)
-            · Lectura: {tip.minutos} min · Actualizado el {formatearFecha(tip.actualizado)}
+            Lectura: {tip.minutos} min · Actualizado el {formatearFecha(tip.actualizado)}
           </p>
         </div>
       </FadeIn>

@@ -1,4 +1,4 @@
-import { Lato, Newsreader } from 'next/font/google'
+import { Lato } from 'next/font/google'
 
 // Lato: familia de texto (navegación, formularios, botones, cuerpo). Pesos recortados a los que realmente se usan
 // (Black para headlines/wordmark, Bold para CTAs y sub-énfasis, Regular
@@ -27,15 +27,3 @@ export const fontItalic = Lato({
 // --font-body en vez de pedir la fuente dos veces. Es la del wordmark
 // "VINDEX LEGAL", que por manual va siempre en Lato Black/Bold.
 export const fontHeading = fontBody
-
-// Serif editorial de los titulares (h1–h3), aprobada en 12/2026 como
-// excepción al manual de una sola familia. Fuente variable: un archivo
-// cubre los pesos 200–800, y el eje opsz da trazos más finos y contrastados
-// a tamaño display (font-optical-sizing: auto, el valor por defecto).
-export const fontSerif = Newsreader({
-  subsets: ['latin'],
-  style: ['normal'],
-  axes: ['opsz'],
-  variable: '--font-serif',
-  display: 'swap',
-})

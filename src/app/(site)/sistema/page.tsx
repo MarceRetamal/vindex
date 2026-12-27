@@ -68,7 +68,7 @@ export default function SistemaPage() {
                 
                 <div className="space-y-4 md:space-y-6 pt-1 md:pt-4">
                   <h2 className="text-xl md:text-3xl font-bold text-white tracking-tight">{phase.title}</h2>
-                  <p className="text-[15px] leading-relaxed text-[var(--text-secondary)] md:text-lg max-w-3xl">
+                  <p className="t-body md:text-lg max-w-3xl">
                     {phase.description}
                   </p>
                   

@@ -120,7 +120,7 @@ export default function SucesionesPage() {
                   {f.q}
                   <span className="text-[var(--accent)] group-open:rotate-45 transition-transform">+</span>
                 </summary>
-                <p className="mt-3 text-[15px] leading-relaxed text-[var(--text-secondary)]">{f.a}</p>
+                <p className="mt-3 t-body">{f.a}</p>
               </details>
             ))}
           </div>
@@ -128,7 +128,7 @@ export default function SucesionesPage() {
       </div>
 
       <FadeIn>
-        <p className="mt-10 text-[15px] leading-relaxed text-[var(--text-secondary)]">
+        <p className="mt-10 t-body">
           Guía relacionada:{' '}
           <Link href="/blog/cuanto-cuesta-tarda-sucesion-provincia-buenos-aires" className="font-medium text-[var(--accent)] underline-offset-4 hover:underline">
             Cuánto cuesta y cuánto tarda una sucesión en la Provincia de Buenos Aires →

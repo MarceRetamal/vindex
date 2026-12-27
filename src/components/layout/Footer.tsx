@@ -26,11 +26,10 @@ export function Footer() {
             </div>
 
             <p className="max-w-md text-[15px] leading-7 text-[var(--text-secondary)] md:text-base">
-              Estudio jurídico en La Plata. Familia, accidentes, trabajo y salud.
+              Estudio jurídico. Intervenimos en toda la Provincia de Buenos Aires.
             </p>
 
             <address className="space-y-1 text-[13px] not-italic leading-6 text-[var(--text-muted)]">
-              <p>Avenida 13 N° 821, La Plata (B1900THK), Provincia de Buenos Aires.</p>
               <p>
                 <TrackedLink
                   href={`tel:${contacto.telefono}`}
@@ -110,7 +109,7 @@ export function Footer() {
         <div className="mt-8 border-t border-[var(--border-strong)] pt-5 md:mt-10 md:pt-6">
           <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
             <p className="text-[11px] leading-6 text-[var(--text-muted)] md:text-xs">
-              VINDEX LEGAL — estudio jurídico en La Plata.
+              Dr. Marcelo F. Retamal · Matrícula CALP T° LXVI F° 263 · Matrícula federal
             </p>
             <Link
               href="/politica-de-privacidad"

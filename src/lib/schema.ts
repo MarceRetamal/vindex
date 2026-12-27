@@ -45,11 +45,10 @@ export const legalServiceSchema = {
   telephone: contacto.telefono,
   email: contacto.email,
   address: {
+    // Sin calle ni código postal: el estudio no publica domicilio físico.
     '@type': 'PostalAddress',
-    streetAddress: 'Avenida 13 N° 821',
     addressLocality: 'La Plata',
     addressRegion: 'Buenos Aires',
-    postalCode: 'B1900THK',
     addressCountry: 'AR',
   },
   // Mismo horario que usa el evaluador (src/data/evaluador.ts). Feriados y feria de enero no se declaran acá.
