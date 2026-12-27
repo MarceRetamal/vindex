@@ -388,6 +388,11 @@ i {
 }
 
 /* ─── Aurora: luz líquida detrás del vidrio ─── */
+/* Secciones bajo el primer pliegue y pie: el navegador no las maqueta ni pinta hasta acercarse a
+   pantalla. Sin cambio visual; en la home móvil adelanta el primer pintado ~0,5 s (layout de 7
+   secciones con vidrio antes del FCP). `auto` recuerda la altura real una vez renderizada. */
+main > section + section, body footer { content-visibility: auto; contain-intrinsic-size: auto 900px; }
+
 .aurora { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; background: var(--bg-main); }
 .aurora-orb {
   position: absolute;
