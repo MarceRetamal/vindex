@@ -60,9 +60,9 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
         ]}
       />
 
-      <FadeIn>
-        <div className="max-w-3xl">
-
+      {/* Título y portada sin FadeIn: son el primer pliegue y el elemento LCP; con data-reveal la portada
+          se descargaba en ~0,5 s pero se pintaba recién a los ~7 s en móvil. El resto conserva su animación. */}
+      <div className="max-w-3xl">
           <h1 className="text-[1.9rem] leading-[1.1] tracking-tight text-[var(--text-pure)] sm:text-4xl md:text-5xl text-balance">
             {nota.titulo}
           </h1>
@@ -70,15 +70,12 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
           <p className="mt-5 text-[13px] font-medium text-[var(--text-muted)]">
             {formatearFecha(nota.fecha)} · Lectura: {nota.minutos} min
           </p>
-        </div>
-      </FadeIn>
+      </div>
 
       {nota.imagen ? (
-        <FadeIn delay={0.04}>
-          <div className="mt-8 max-w-3xl overflow-hidden rounded-[24px] border border-[var(--border-subtle)]">
-            <Cover src={nota.imagen} prioritaria />
-          </div>
-        </FadeIn>
+        <div className="mt-8 max-w-3xl overflow-hidden rounded-[24px] border border-[var(--border-subtle)]">
+          <Cover src={nota.imagen} prioritaria />
+        </div>
       ) : null}
 
       {nota.resumen.length > 0 ? (
