@@ -48,7 +48,7 @@ function TarjetaArea({
         destacada ? 'p-6 md:p-8' : 'p-5 md:p-6'
       )}
     >
-<h3
+      <h3
         className={cn(
           'mt-0 font-bold leading-tight text-white',
           destacada ? 'text-xl md:text-2xl' : 'text-lg md:text-xl'

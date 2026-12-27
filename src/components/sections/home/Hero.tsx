@@ -4,35 +4,27 @@ import { TrackedButton } from '@/components/analytics/TrackedButton'
 import { Container } from '@/components/ui/Container'
 import { whatsappUrl } from '@/data/site'
 
-// Credenciales reales del manual de marca 2026 (§7). Son la prueba de autoridad de la portada.
-const CREDENCIALES = [
-  { termino: 'Matrícula', valor: 'CALP T° LXVI F° 263' },
-  { termino: 'Fuero federal', valor: 'Matrícula habilitante' },
-  { termino: 'Cobertura', valor: 'Toda la Provincia de Buenos Aires' },
-  { termino: 'Respuesta', valor: '24 horas hábiles' },
-]
-
 export function Hero() {
   const wa = whatsappUrl()
 
   return (
-    <section data-hero className="relative pb-14 pt-10 md:pb-20 md:pt-16 lg:pt-20">
+    <section data-hero className="relative pb-12 pt-10 sm:pt-12 md:pb-16 md:pt-16 lg:pt-20">
       <Container>
-        <div className="grid items-center gap-12 lg:grid-cols-[1.3fr_0.7fr] lg:gap-8">
-          <div>
-            {/* Rótulo, H1 y bajada se pintan visibles de entrada, sin animación: son el LCP de la home. */}
-            <p className="t-label">Abogados · Provincia de Buenos Aires</p>
+        <div className="grid items-center gap-8 lg:grid-cols-[minmax(0,1.16fr)_minmax(360px,0.84fr)] lg:gap-5">
+          <div className="relative z-10 max-w-[720px]">
+            <p className="t-label">Estudio jurídico · La Plata</p>
 
-            <h1 className="t-display mt-7 max-w-[15ch]">
-              Lectura precisa del conflicto. <strong>Estrategia antes de actuar.</strong>
+            <h1 className="vindex-display mt-7 max-w-[18ch]">
+              <span className="block">Abogados en La Plata</span>
+              <span className="vindex-display-accent block">para tu problema legal.</span>
             </h1>
 
-            <p className="t-lead mt-7 max-w-[44ch]">
-              Familia, trabajo, accidentes, ART, amparos de salud, defensa penal y sucesiones. Cada caso se estudia
-              antes de proponer un camino.
+            <p className="mt-7 max-w-[54ch] text-base leading-7 text-[var(--text-secondary)] sm:text-[17px] sm:leading-8">
+              Estrategia jurídica para conflictos complejos. Analizamos tu situación, te explicamos las alternativas
+              y definimos cómo actuar. Trabajamos en La Plata y en toda la Provincia de Buenos Aires.
             </p>
 
-            <div className="anim-rise mt-10 flex flex-col gap-3 sm:flex-row sm:gap-4" style={{ ['--d' as string]: '0.15s' }}>
+            <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:gap-4">
               <Button href="/evaluacion">Contar mi caso</Button>
               {wa ? (
                 <TrackedButton
@@ -46,22 +38,14 @@ export function Hero() {
                 </TrackedButton>
               ) : null}
             </div>
+
+            <p className="mt-5 text-[13px] leading-6 text-[var(--text-muted)]">
+              Dr. Marcelo F. Retamal <span aria-hidden="true">·</span> Abogado (UNLP)
+            </p>
           </div>
 
           <HeroStage />
         </div>
-
-        <dl
-          className="anim-rise mt-14 grid grid-cols-2 border-y border-[var(--line)] md:mt-20 md:grid-cols-4"
-          style={{ ['--d' as string]: '0.3s' }}
-        >
-          {CREDENCIALES.map((c) => (
-            <div key={c.termino} className="py-5 pr-4 md:py-7">
-              <dt className="t-index uppercase">{c.termino}</dt>
-              <dd className="mt-2 text-[15px] font-bold leading-snug text-white md:text-base">{c.valor}</dd>
-            </div>
-          ))}
-        </dl>
       </Container>
     </section>
   )
