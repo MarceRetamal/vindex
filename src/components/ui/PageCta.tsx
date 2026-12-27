@@ -19,7 +19,7 @@ export function PageCta({
   return (
     <FadeIn>
       <div data-glass className="glass glass-strong relative mt-14 overflow-hidden rounded-[28px] px-6 py-12 md:mt-16 md:rounded-[40px] md:px-14 md:py-16">
-        <div aria-hidden className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[radial-gradient(circle,rgba(199,204,211,0.16),transparent_65%)]" />
+        <div aria-hidden className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[radial-gradient(circle,rgba(199,204,211,0.07),transparent_65%)]" />
         <p className="t-label">{eyebrow}</p>
         <h2 className="t-h2 mt-6 max-w-[24ch]">{title}</h2>
         <p className="t-lead mt-6 max-w-[52ch]">{description}</p>

@@ -282,7 +282,7 @@ export function ServiceEvaluator() {
                       }}
                       placeholder="Detalle breve o fecha de vencimiento (opcional, máx. 140 caracteres)"
                       autoComplete="off"
-                      className="glass-field w-full rounded-2xl px-4 py-3.5 text-[15px] text-white placeholder:text-[var(--text-muted)] focus:outline-none focus-visible:outline-2 focus-visible:outline-[var(--accent)]"
+                      className="glass-field w-full rounded-2xl px-4 py-3.5 text-[15px] text-white placeholder:text-[var(--field-placeholder)] hover:border-[var(--field-edge-hover)] focus:outline-none focus-visible:outline-2 focus-visible:outline-[var(--accent)]"
                     />
                     <p className="mt-1.5 text-right text-xs text-[var(--text-muted)]">
                       {detalle.length}/{DETALLE_MAX}

@@ -84,7 +84,7 @@ export function HeroStage() {
       <div
         className="absolute left-1/2 top-1/2 h-[78%] w-[78%] -translate-x-1/2 -translate-y-1/2 rounded-full"
         style={{
-          background: 'radial-gradient(circle at 45% 40%, rgba(213,217,223,0.42), rgba(139,146,156,0.16) 42%, transparent 70%)',
+          background: 'radial-gradient(circle at 45% 40%, rgba(213,217,223,0.2), rgba(139,146,156,0.06) 40%, transparent 64%)',
           transform: 'translate3d(calc(var(--gx) * -0.8), calc(var(--gy) * -0.8), 0)',
         }}
       />
@@ -97,7 +97,7 @@ export function HeroStage() {
         <div className="glass glass-strong absolute inset-[7%] rounded-full" style={{ ['--glass-blur' as string]: '28px' }}>
           <span className="absolute inset-0 overflow-hidden rounded-full">
             <span
-              className="absolute inset-y-0 w-1/4 bg-gradient-to-r from-transparent via-white/25 to-transparent"
+              className="absolute inset-y-0 w-1/4 bg-gradient-to-r from-transparent via-white/15 to-transparent"
               style={{ animation: 'sheen 7s var(--ease-liquid) 2.6s infinite' }}
             />
           </span>
@@ -116,7 +116,7 @@ export function HeroStage() {
           <circle cx="200" cy="200" r="190" fill="none" stroke="url(#ring-edge)" strokeWidth="1" pathLength={1} className="emb-draw" style={{ ['--d' as string]: '0.8s' }} />
           {/* Haz de luz que recorre el anillo exterior en bucle. */}
           <g className="emb-fill" style={{ ['--d' as string]: '2.4s' }}>
-            <circle className="beam" cx="200" cy="200" r="190" pathLength={1} fill="none" stroke="#C7CCD3" strokeWidth="6" strokeLinecap="round" strokeDasharray="0.05 0.95" filter="url(#beamGlow)" opacity=".85" />
+            <circle className="beam" cx="200" cy="200" r="190" pathLength={1} fill="none" stroke="#C7CCD3" strokeWidth="6" strokeLinecap="round" strokeDasharray="0.05 0.95" filter="url(#beamGlow)" opacity=".6" />
             <circle className="beam" cx="200" cy="200" r="190" pathLength={1} fill="none" stroke="#fff" strokeWidth="2.2" strokeLinecap="round" strokeDasharray="0.03 0.97" />
           </g>
           <g className="emb-spin" style={{ ['--spin' as string]: '240s' }}>
