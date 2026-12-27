@@ -6,6 +6,7 @@ export type Crumb = { name: string; href?: string }
 
 // Migas de pan visibles + datos estructurados (BreadcrumbList) para Google.
 // "Inicio" se agrega solo. El último elemento es la página actual (sin enlace).
+// Enlaces con min-h-6: área táctil de 24 px de alto (WCAG 2.2, 2.5.8) sin agrandar el texto.
 export function Breadcrumbs({ items }: { items: Crumb[] }) {
   const todas: Crumb[] = [{ name: 'Inicio', href: '/' }, ...items]
 
@@ -30,7 +31,7 @@ export function Breadcrumbs({ items }: { items: Crumb[] }) {
             return (
               <li key={`${c.name}-${i}`} className="flex items-center gap-2">
                 {c.href && !esUltima ? (
-                  <Link href={c.href} className="transition-colors hover:text-[var(--text-pure)]">
+                  <Link href={c.href} className="inline-flex min-h-6 items-center transition-colors hover:text-[var(--text-pure)]">
                     {c.name}
                   </Link>
                 ) : (

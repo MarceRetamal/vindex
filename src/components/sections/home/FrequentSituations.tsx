@@ -1,8 +1,9 @@
 import Link from 'next/link'
+import { ArrowUpRight } from 'lucide-react'
 import { FadeIn } from '@/components/motion/FadeIn'
 import { StaggerFadeIn } from '@/components/motion/StaggerFadeIn'
-import { Eyebrow } from '@/components/ui/Eyebrow'
 import { Section } from '@/components/ui/Section'
+import { SectionHeading } from '@/components/ui/SectionHeading'
 
 const situations = [
   {
@@ -37,40 +38,33 @@ const situations = [
   },
 ]
 
+// Índice editorial: filas numeradas con filete, sin tarjetas. El vidrio queda para lo que se toca (botones, evaluador).
 export function FrequentSituations() {
   return (
-    <Section variant="surface" id="situaciones">
-      <div className="space-y-8 md:space-y-10">
-        <FadeIn>
-          <div className="max-w-2xl space-y-3 md:space-y-4">
-            <Eyebrow>Situaciones frecuentes</Eyebrow>
-            <h2 className="text-2xl font-extrabold leading-tight sm:text-3xl md:text-4xl">
-              Si te pasó algo de esto, empezá por acá.
-            </h2>
-          </div>
-        </FadeIn>
+    <Section id="situaciones">
+      <FadeIn>
+        <SectionHeading index="01" label="Por dónde empezar" title="Situaciones frecuentes, con un primer paso claro." />
+      </FadeIn>
 
-        <StaggerFadeIn stagger={0.08}>
-          <div className="grid gap-4 md:grid-cols-2 md:gap-5 lg:grid-cols-3">
-            {situations.map((s) => (
-              <Link
-                data-glass
-                key={s.href}
-                href={s.href}
-                className="glass glass-lift group block rounded-[28px] p-6 md:p-8"
-              >
-                <h3 className="text-xl font-bold leading-tight text-white md:text-2xl">{s.title}</h3>
-                <p className="mt-3 text-[15px] leading-7 text-[var(--text-secondary)] md:text-base">
-                  {s.description}
-                </p>
-                <span className="mt-5 inline-flex items-center gap-1.5 text-[13px] font-semibold text-[var(--accent-bright)] transition-transform group-hover:translate-x-1">
-                  Leer →
+      <StaggerFadeIn stagger={0.06}>
+        <ul className="mt-12 grid border-b border-[var(--line)] md:mt-16 md:grid-cols-2 md:gap-x-16">
+          {situations.map((s, i) => (
+            <li key={s.href} className="border-t border-[var(--line)]">
+              <Link href={s.href} className="group grid grid-cols-[2.5rem_1fr_auto] items-start gap-x-4 py-7 md:py-8">
+                <span className="t-index pt-1.5">{String(i + 1).padStart(2, '0')}</span>
+                <span>
+                  <span className="t-h3 block text-white">{s.title}</span>
+                  <span className="t-body mt-2 block">{s.description}</span>
                 </span>
+                <ArrowUpRight
+                  aria-hidden
+                  className="mt-1 h-5 w-5 text-[var(--silver-deep)] transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-white"
+                />
               </Link>
-            ))}
-          </div>
-        </StaggerFadeIn>
-      </div>
+            </li>
+          ))}
+        </ul>
+      </StaggerFadeIn>
     </Section>
   )
 }

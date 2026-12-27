@@ -16,8 +16,8 @@ export function SectionTitle({
   as?: 'h2' | 'h3'
 }) {
   return (
-    // Titular serif en caja normal (antes: rótulo chico en mayúsculas, que con la serif se leía como etiqueta).
-    <Tag className={cn('text-2xl leading-tight text-[var(--text-pure)] md:text-3xl', className)}>
+    // Titular de bloque interior: Lato Bold, un escalón debajo del h2 de sección.
+    <Tag className={cn('text-[1.6rem] leading-[1.12] tracking-[-0.022em] text-[var(--text-pure)] md:text-[2.1rem]', className)}>
       {children}
     </Tag>
   )

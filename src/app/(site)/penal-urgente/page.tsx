@@ -135,7 +135,7 @@ export default function PenalUrgentePage() {
                   {f.q}
                   <span className="text-[var(--accent)] group-open:rotate-45 transition-transform">+</span>
                 </summary>
-                <p className="mt-3 text-[15px] leading-relaxed text-[var(--text-secondary)]">{f.a}</p>
+                <p className="mt-3 t-body">{f.a}</p>
               </details>
             ))}
           </div>
@@ -143,7 +143,7 @@ export default function PenalUrgentePage() {
       </div>
 
       <FadeIn>
-        <p className="mt-10 text-[15px] leading-relaxed text-[var(--text-secondary)]">
+        <p className="mt-10 t-body">
           Guía relacionada:{' '}
           <Link href="/blog/citacion-penal-provincia-buenos-aires-que-hacer" className="font-medium text-[var(--accent)] underline-offset-4 hover:underline">
             Citación penal en la Provincia de Buenos Aires: qué hacer en las primeras 48 horas →

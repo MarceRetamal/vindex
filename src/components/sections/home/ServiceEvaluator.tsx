@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react'
 import { ArrowLeft, Check, Copy } from 'lucide-react'
-import { Eyebrow } from '@/components/ui/Eyebrow'
+import { SectionHeading } from '@/components/ui/SectionHeading'
 import { Section } from '@/components/ui/Section'
 import {
   AREAS_EVALUADOR,
@@ -154,16 +154,12 @@ export function ServiceEvaluator() {
   return (
     <Section id="evaluador">
       <div ref={contenedorRef} className="scroll-mt-28 space-y-8 md:space-y-10">
-        <div className="max-w-3xl space-y-3 md:space-y-4">
-          <Eyebrow>Evaluación preliminar</Eyebrow>
-          <h2 className="text-2xl font-extrabold leading-tight sm:text-3xl md:text-5xl">
-            Elegí el área y contanos tu caso en tres respuestas.
-          </h2>
-          <p className="max-w-2xl text-[15px] leading-7 text-[var(--text-secondary)] md:text-lg md:leading-8">
-            Lectura técnica del caso, evaluación de viabilidad y estrategia procesal definida antes de actuar.
-            Atención con cita previa en La Plata y toda la Provincia de Buenos Aires.
-          </p>
-        </div>
+        <SectionHeading
+          index="04"
+          label="Evaluación preliminar"
+          title="Elegí el área y contanos tu caso en tres respuestas."
+          lead="Lectura técnica del caso, evaluación de viabilidad y estrategia definida antes de actuar. Atención en toda la Provincia de Buenos Aires."
+        />
 
         {paso === 0 || !area ? (
           <div className="space-y-4 md:space-y-5">
@@ -286,7 +282,7 @@ export function ServiceEvaluator() {
                       }}
                       placeholder="Detalle breve o fecha de vencimiento (opcional, máx. 140 caracteres)"
                       autoComplete="off"
-                      className="glass-field w-full rounded-2xl px-4 py-3.5 text-[15px] text-white placeholder:text-[var(--text-muted)] focus:outline-none focus-visible:outline-2 focus-visible:outline-[var(--accent)]"
+                      className="glass-field w-full rounded-2xl px-4 py-3.5 text-[15px] text-white placeholder:text-[var(--field-placeholder)] hover:border-[var(--field-edge-hover)] focus:outline-none focus-visible:outline-2 focus-visible:outline-[var(--accent)]"
                     />
                     <p className="mt-1.5 text-right text-xs text-[var(--text-muted)]">
                       {detalle.length}/{DETALLE_MAX}

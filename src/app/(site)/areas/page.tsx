@@ -59,7 +59,7 @@ export default function AreasPage() {
                 </div>
 
                 <div>
-                  <p className="mb-5 text-[15px] leading-relaxed text-[var(--text-secondary)] md:text-[16px]">{fila.texto}</p>
+                  <p className="mb-5 t-body">{fila.texto}</p>
                   {fila.tags.length > 0 ? (
                     <div className="mb-5 flex flex-wrap gap-2">
                       {fila.tags.map((tag) => (

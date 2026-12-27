@@ -1,6 +1,5 @@
 import { FadeIn } from '@/components/motion/FadeIn'
 import { Button } from '@/components/ui/Button'
-import { Overline } from '@/components/ui/Overline'
 
 type PageCtaProps = {
   eyebrow?: string
@@ -19,23 +18,13 @@ export function PageCta({
 }: PageCtaProps) {
   return (
     <FadeIn>
-      <div data-glass className="glass glass-strong mt-14 overflow-hidden rounded-[28px] p-6 md:mt-16 md:rounded-[36px] md:p-12">
-        <div className="max-w-3xl space-y-4 md:space-y-5">
-          <Overline className="md:text-xs">
-            {eyebrow}
-          </Overline>
-
-          <h2 className="max-w-[15ch] text-2xl font-extrabold leading-tight md:max-w-[13ch] md:text-5xl">
-            {title}
-          </h2>
-
-          <p className="max-w-[62ch] text-[15px] leading-7 text-[var(--text-secondary)] md:text-lg md:leading-8">
-            {description}
-          </p>
-
-          <div className="pt-1 md:pt-2">
-            <Button href={buttonHref}>{buttonLabel}</Button>
-          </div>
+      <div data-glass className="glass glass-strong relative mt-14 overflow-hidden rounded-[28px] px-6 py-12 md:mt-16 md:rounded-[40px] md:px-14 md:py-16">
+        <div aria-hidden className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[radial-gradient(circle,rgba(199,204,211,0.07),transparent_65%)]" />
+        <p className="t-label">{eyebrow}</p>
+        <h2 className="t-h2 mt-6 max-w-[24ch]">{title}</h2>
+        <p className="t-lead mt-6 max-w-[52ch]">{description}</p>
+        <div className="mt-9">
+          <Button href={buttonHref}>{buttonLabel}</Button>
         </div>
       </div>
     </FadeIn>

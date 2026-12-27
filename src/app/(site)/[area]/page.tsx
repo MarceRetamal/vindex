@@ -109,11 +109,11 @@ export default async function AreaPage({ params }: Props) {
         <div className="mt-12 grid gap-10 md:mt-16 md:grid-cols-2">
           <FadeIn>
             <SectionTitle className="mb-6">Dónde se tramita</SectionTitle>
-            <p className="text-[15px] leading-relaxed text-[var(--text-secondary)] md:text-[16px]">{detalle.donde}</p>
+            <p className="t-body">{detalle.donde}</p>
           </FadeIn>
           <FadeIn delay={0.05}>
             <SectionTitle className="mb-6">Qué traer a la primera consulta</SectionTitle>
-            <ul className="list-disc space-y-2 pl-5 text-[15px] leading-relaxed text-[var(--text-secondary)] md:text-[16px]">
+            <ul className="list-disc space-y-2 pl-5 t-body">
               {detalle.documentos.map((d) => (
                 <li key={d}>{d}</li>
               ))}
