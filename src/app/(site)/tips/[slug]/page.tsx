@@ -6,7 +6,6 @@ import { CATEGORIAS_TIPS, obtenerTip, obtenerTips } from '@/lib/tips'
 import { formatearFecha, obtenerNota } from '@/lib/blog'
 import { FadeIn } from '@/components/motion/FadeIn'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
-import { Eyebrow } from '@/components/ui/Eyebrow'
 import { PageCta } from '@/components/ui/PageCta'
 import { PageShell } from '@/components/ui/PageShell'
 import { LinkList } from '@/components/ui/LinkList'
@@ -52,6 +51,7 @@ export default async function TipPage({ params }: Props) {
     .slice(0, 3)
 
   return (
+    <div className="tema-claro">
     <PageShell>
       <JsonLd
         data={articleSchema({
@@ -74,10 +74,7 @@ export default async function TipPage({ params }: Props) {
 
       <FadeIn>
         <div className="max-w-3xl">
-          <div className="mb-5">
-            <Eyebrow>{tip.categoria}</Eyebrow>
-          </div>
-          <h1 className="text-balance text-[1.9rem] font-extrabold leading-[1.1] tracking-tight text-white sm:text-4xl md:text-5xl">
+          <h1 className="text-balance text-[1.9rem] leading-[1.1] tracking-tight text-[var(--text-pure)] sm:text-4xl md:text-5xl">
             {tip.titulo}
           </h1>
           <p className="mt-5 text-[13px] font-medium text-[var(--text-muted)]">
@@ -104,12 +101,12 @@ export default async function TipPage({ params }: Props) {
         <div
           className="vindex-article-body mt-10 max-w-3xl
             [&>p:first-child]:text-[18px] [&>p:first-child]:leading-[1.7] [&>p:first-child]:text-[var(--text-primary)] md:[&>p:first-child]:text-[20px]
-            [&_h2]:mt-12 [&_h2]:mb-4 [&_h2]:flex [&_h2]:items-center [&_h2]:text-[1.3rem] [&_h2]:font-extrabold [&_h2]:tracking-tight [&_h2]:text-white md:[&_h2]:text-[1.5rem]
+            [&_h2]:mt-12 [&_h2]:mb-4 [&_h2]:flex [&_h2]:items-center [&_h2]:text-[1.3rem] [&_h2]:tracking-tight [&_h2]:text-[var(--text-pure)] md:[&_h2]:text-[1.5rem]
             [&_p]:mt-4 [&_p]:text-[15.5px] [&_p]:leading-relaxed [&_p]:text-[var(--text-secondary)] md:[&_p]:text-[17px]
             [&_ul]:mt-4 [&_ul]:list-disc [&_ul]:space-y-2 [&_ul]:pl-6
             [&_ol]:mt-4 [&_ol]:list-decimal [&_ol]:space-y-2 [&_ol]:pl-6
             [&_li]:text-[15.5px] [&_li]:leading-relaxed [&_li]:text-[var(--text-secondary)] md:[&_li]:text-[17px]
-            [&_strong]:font-semibold [&_strong]:text-white
+            [&_strong]:font-semibold [&_strong]:text-[var(--text-pure)]
             [&_a]:font-medium [&_a]:text-[var(--accent)] [&_a]:underline-offset-4 hover:[&_a]:underline"
           dangerouslySetInnerHTML={{ __html: tip.html }}
         />
@@ -124,7 +121,7 @@ export default async function TipPage({ params }: Props) {
             <Overline as="span" className="block">
               Guía completa
             </Overline>
-            <span className="mt-2 block text-lg font-bold text-white">{notaPilar.titulo}</span>
+            <span className="mt-2 block text-lg font-bold text-[var(--text-pure)]">{notaPilar.titulo}</span>
           </Link>
         </FadeIn>
       ) : null}
@@ -138,7 +135,7 @@ export default async function TipPage({ params }: Props) {
             <Overline as="span" className="block">
               Área relacionada
             </Overline>
-            <span className="mt-2 block text-lg font-bold text-white">Ver cómo trabajamos en {tip.categoria}</span>
+            <span className="mt-2 block text-lg font-bold text-[var(--text-pure)]">Ver cómo trabajamos en {tip.categoria}</span>
           </Link>
         </FadeIn>
       ) : null}
@@ -170,5 +167,6 @@ export default async function TipPage({ params }: Props) {
         />
       </div>
     </PageShell>
+    </div>
   )
 }

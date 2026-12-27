@@ -10,26 +10,38 @@
   --bg-surface: #12161D;
   --bg-float: #1A1E26;
 
-  /* Accent (Gold/Bronze refined for premium corporate) */
-  --accent-mute: #6b583e;
-  --accent: #D4AF37;
-  --accent-bright: #E5C158;
+  /* Paleta silver aprobada (Fase 3, 12/2026). El dorado quedó fuera de la
+     interfaz: --accent* conservan su nombre para no tocar cada call site,
+     pero ahora apuntan a la plata. */
+  --ink: #07090C;
+  --graphite: #15181E;
+  --line: #2A2E36;
+  --white: #FFFFFF;
+  --text: #D5D9DF;
+  --silver-deep: #8B929C;
+  --silver: #C7CCD3;
+  --danger: #F2A09A;
+
+  /* Accent (plata) */
+  --accent-mute: var(--silver-deep);
+  --accent: var(--silver);
+  --accent-bright: var(--white);
 
   /* Text Hierarchy */
-  --text-pure: #FFFFFF;
-  --text-primary: #EDEDED;
-  --text-secondary: #9BA3AE;
-  --text-muted: #828D9A;
+  --text-pure: var(--white);
+  --text-primary: var(--text);
+  --text-secondary: var(--silver-deep);
+  --text-muted: var(--silver-deep);
 
   /* Borders & Dividers */
   --border-dim: rgba(255, 255, 255, 0.04);
   --border-subtle: rgba(255, 255, 255, 0.08);
   --border-strong: rgba(255, 255, 255, 0.16);
-  --border-accent: rgba(212, 175, 55, 0.3);
+  --border-accent: rgba(199, 204, 211, 0.3);
 
   /* FX */
   --shadow-float: 0 20px 40px -10px rgba(0, 0, 0, 0.5);
-  --shadow-glow: 0 0 40px -10px rgba(212, 175, 55, 0.15);
+  --shadow-glow: 0 0 40px -10px rgba(199, 204, 211, 0.15);
 
   /* ─── Brand tokens (manual de marca — redesign) ───
      Structural Black / White ya coinciden con --bg-main / --text-pure,
@@ -62,6 +74,8 @@
    no generaba ninguna clase real — Tailwind la ignoraba en silencio. */
 @theme {
   --font-heading: var(--font-body);
+  /* Serif editorial de titulares: utilidad `font-display`. */
+  --font-display: var(--font-serif), Georgia, 'Times New Roman', serif;
 }
 
 /* ─── Premium Base Styles ─── */
@@ -69,6 +83,8 @@ html {
   overflow-x: hidden;
   scroll-behavior: smooth;
   font-size: 16px;
+  /* Barras de scroll y controles nativos en su variante oscura. */
+  color-scheme: dark;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -96,15 +112,24 @@ i {
 }
 
 /* ─── Jerarquía de headings ───
-   Peso base Lato Black. Vive en @layer base a propósito: las clases
-   Tailwind por componente (font-extrabold, tracking-*, etc.) tienen
-   que seguir ganando la cascada sin !important. */
+   Serif editorial (Newsreader) en h1–h3. Vive en @layer base a propósito:
+   las clases Tailwind por componente (font-*, tracking-*, etc.) tienen
+   que seguir ganando la cascada sin !important. Newsreader llega hasta
+   800: un font-black (900) de un componente se dibuja a 800. */
 @layer base {
   h1,
   h2,
   h3 {
-    font-weight: 900;
+    font-family: var(--font-display);
+    font-weight: 600;
   }
+}
+
+/* Los componentes piden font-black/font-extrabold pensando en Lato Black.
+   En la serif ese peso se ve tosco y ensancha el titular: se limita a 600.
+   Va fuera de @layer para ganarle a las utilidades de Tailwind. */
+:is(h1, h2, h3):is(.font-black, .font-extrabold) {
+  font-weight: 600;
 }
 
 /* ─── Selection ─── */
@@ -177,7 +202,7 @@ i {
     border-radius: inherit;
     padding: 1px;
     pointer-events: none;
-    background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 0%), rgba(229,193,88,0.55), rgba(255,255,255,0.0) 70%);
+    background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 0%), rgba(232,236,241,0.6), rgba(255,255,255,0.0) 70%);
     -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
     -webkit-mask-composite: xor;
     mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
@@ -241,13 +266,13 @@ i {
       0 2px 6px rgba(0,0,0,0.35);
   }
   .glass-btn-primary::before {
-    background: radial-gradient(160px circle at var(--mx, 50%) var(--my, 50%), rgba(229,193,88,0.55), transparent 70%);
+    background: radial-gradient(160px circle at var(--mx, 50%) var(--my, 50%), rgba(255,255,255,0.9), transparent 70%);
   }
   .glass-btn-primary:hover {
     box-shadow:
       inset 0 2px 1px rgba(255,255,255,1),
       inset 0 -6px 14px rgba(120,132,160,0.3),
-      0 18px 44px -10px rgba(229,193,88,0.38),
+      0 18px 44px -10px rgba(199,204,211,0.42),
       0 2px 6px rgba(0,0,0,0.35);
   }
   .glass-btn-secondary {
@@ -258,7 +283,7 @@ i {
       inset 0 -8px 16px rgba(120,140,190,0.10),
       0 12px 28px -14px rgba(0,0,0,0.8);
   }
-  .glass-btn-secondary:hover { border-color: rgba(229,193,88,0.5); }
+  .glass-btn-secondary:hover { border-color: rgba(199,204,211,0.55); }
 
   .glass-chip {
     display: inline-flex;
@@ -296,9 +321,9 @@ i {
   will-change: transform;
   animation: orb-drift 28s ease-in-out infinite alternate;
 }
-.aurora-orb.o1 { width: 62vmax; height: 62vmax; left: -18vmax; top: -22vmax; background: radial-gradient(circle at 40% 40%, rgba(139,155,200,0.34), rgba(70,82,120,0.12) 45%, transparent 68%); }
-.aurora-orb.o2 { width: 52vmax; height: 52vmax; right: -16vmax; top: 12vh; background: radial-gradient(circle at 50% 50%, rgba(110,125,175,0.26), rgba(40,48,80,0.10) 50%, transparent 70%); animation-duration: 34s; animation-delay: -9s; }
-.aurora-orb.o3 { width: 40vmax; height: 40vmax; left: 12vw; bottom: -20vmax; background: radial-gradient(circle at 50% 50%, rgba(212,175,55,0.15), rgba(212,175,55,0.04) 45%, transparent 68%); animation-duration: 40s; animation-delay: -17s; }
+.aurora-orb.o1 { width: 62vmax; height: 62vmax; left: -18vmax; top: -22vmax; background: radial-gradient(circle at 40% 40%, rgba(150,160,178,0.32), rgba(72,80,96,0.12) 45%, transparent 68%); }
+.aurora-orb.o2 { width: 52vmax; height: 52vmax; right: -16vmax; top: 12vh; background: radial-gradient(circle at 50% 50%, rgba(120,130,150,0.24), rgba(42,46,54,0.12) 50%, transparent 70%); animation-duration: 34s; animation-delay: -9s; }
+.aurora-orb.o3 { width: 40vmax; height: 40vmax; left: 12vw; bottom: -20vmax; background: radial-gradient(circle at 50% 50%, rgba(213,217,223,0.10), rgba(139,146,156,0.04) 45%, transparent 68%); animation-duration: 40s; animation-delay: -17s; }
 .aurora-orb.o4 { width: 30vmax; height: 30vmax; right: 8vw; bottom: 8vh; background: radial-gradient(circle at 50% 50%, rgba(199,204,211,0.14), transparent 65%); animation-duration: 31s; animation-delay: -5s; }
 @keyframes orb-drift {
   0%   { transform: translate3d(0, 0, 0) scale(1); }
@@ -390,7 +415,7 @@ i {
 .vindex-resumen {
   border-radius: 16px;
   border: 1px solid var(--border-accent);
-  background: linear-gradient(160deg, rgba(212, 175, 55, 0.07), rgba(212, 175, 55, 0.015) 60%);
+  background: linear-gradient(160deg, rgba(199, 204, 211, 0.07), rgba(199, 204, 211, 0.015) 60%);
   padding: 1.5rem 1.5rem 1.6rem;
 }
 
@@ -478,9 +503,11 @@ i {
 .vindex-blockquote {
   margin: 1.75rem 0;
   padding: 1.1rem 1.35rem;
-  border-left: 2px solid var(--accent);
-  border-radius: 0 12px 12px 0;
+  /* Cita (texto de ley o de fallo): filete completo y serif, sin franja lateral. */
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
   background: linear-gradient(145deg, rgba(255,255,255,0.08), rgba(255,255,255,0.025));
+  font-family: var(--font-display);
   -webkit-backdrop-filter: blur(16px);
   backdrop-filter: blur(16px);
   font-style: normal;
@@ -506,7 +533,7 @@ i {
   padding: 1.1rem 1.3rem;
   border-radius: 12px;
   border: 1px solid var(--border-accent);
-  background: linear-gradient(135deg, rgba(212, 175, 55, 0.09), rgba(212, 175, 55, 0.02));
+  background: linear-gradient(135deg, rgba(199, 204, 211, 0.08), rgba(199, 204, 211, 0.02));
 }
 
 .vindex-callout svg {
@@ -615,3 +642,53 @@ i {
   font-size: 13.5px;
   color: var(--text-secondary);
 }
+
+/* ═══════════════════════════════════════════════════════════════
+   TEMA CLARO — notas del blog y tips (papel blanco, aprobado 12/2026)
+   Solo redefine tokens: los componentes no cambian. El vidrio pasa a
+   esmerilado oscuro sobre blanco y conserva el reflejo del puntero.
+   ═══════════════════════════════════════════════════════════════ */
+.tema-claro {
+  --text-pure: var(--ink);
+  --text-primary: var(--graphite);
+  --text-secondary: rgba(21, 24, 30, 0.8);
+  --text-muted: rgba(21, 24, 30, 0.66);
+  --accent: var(--graphite);
+  --accent-bright: var(--ink);
+  --accent-mute: var(--silver-deep);
+  --vindex-silver: rgba(21, 24, 30, 0.66);
+  --vindex-silver-deep: rgba(21, 24, 30, 0.4);
+  --border-dim: rgba(21, 24, 30, 0.05);
+  --border-subtle: rgba(21, 24, 30, 0.1);
+  --border-strong: rgba(21, 24, 30, 0.18);
+  --border-accent: rgba(21, 24, 30, 0.16);
+  --bg-elevated: rgba(21, 24, 30, 0.04);
+  --glass-fill: linear-gradient(145deg, rgba(21, 24, 30, 0.045) 0%, rgba(21, 24, 30, 0.02) 45%, rgba(21, 24, 30, 0.035) 100%);
+  --glass-fill-strong: linear-gradient(145deg, rgba(21, 24, 30, 0.07) 0%, rgba(21, 24, 30, 0.03) 50%, rgba(21, 24, 30, 0.05) 100%);
+  --glass-edge: rgba(21, 24, 30, 0.12);
+  --glass-edge-hi: rgba(255, 255, 255, 0.9);
+  --glass-shadow: 0 24px 48px -30px rgba(7, 9, 12, 0.35), 0 6px 18px -12px rgba(7, 9, 12, 0.18);
+  background: var(--white);
+  color: var(--text-primary);
+  color-scheme: light;
+}
+/* Reflejo del puntero: sobre blanco, la luz se lee como sombra plateada. */
+.tema-claro .glass::before {
+  background:
+    radial-gradient(420px circle at var(--mx, 50%) var(--my, 0%), rgba(139, 146, 156, 0.16), transparent 55%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.6), transparent 38%);
+}
+.tema-claro .glass::after {
+  background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 0%), rgba(139, 146, 156, 0.7), transparent 70%);
+}
+.tema-claro .vindex-blockquote,
+.tema-claro .vindex-toc-mobile {
+  background: rgba(21, 24, 30, 0.035);
+}
+/* Lo que flota sobre el papel (encabezado y WhatsApp) mantiene un vidrio oscuro legible. */
+body:has(.tema-claro) [data-sobre-claro] {
+  --glass-fill: linear-gradient(145deg, rgba(7, 9, 12, 0.86), rgba(21, 24, 30, 0.8));
+  --glass-fill-strong: linear-gradient(145deg, rgba(7, 9, 12, 0.9), rgba(21, 24, 30, 0.84));
+}
+/* Números del índice: el plata profundo no llega a 4.5:1 sobre blanco. */
+.tema-claro .vindex-toc-num { color: var(--text-muted); }

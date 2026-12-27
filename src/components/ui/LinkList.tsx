@@ -12,7 +12,7 @@ export function LinkList({ items, className }: { items: LinkListItem[]; classNam
         <li key={item.href}>
           <Link
             href={item.href}
-            className="text-[15px] font-medium text-[var(--text-primary)] underline decoration-white/20 underline-offset-4 transition-colors hover:text-white hover:decoration-white/60"
+            className="text-[15px] font-medium text-[var(--text-primary)] underline decoration-[var(--border-strong)] underline-offset-4 transition-colors hover:text-[var(--text-pure)] hover:decoration-[var(--text-muted)]"
           >
             {item.texto}
           </Link>

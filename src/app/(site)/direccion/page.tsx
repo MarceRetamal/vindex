@@ -129,7 +129,7 @@ export default function DireccionPage() {
                 <p className="text-[14px] text-[var(--text-secondary)]">
                   Av. 13 N° 821, La Plata, Provincia de Buenos Aires.
                 </p>
-                <a href="https://www.google.com/maps/search/?api=1&query=Av.+13+821,+La+Plata,+Buenos+Aires,+Argentina" target="_blank" rel="noopener noreferrer" className="text-[13px] font-semibold text-[var(--accent)] transition-colors hover:text-[var(--accent-bright)]">Cómo llegar →</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Av.+13+821,+La+Plata,+Buenos+Aires,+Argentina" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center md:min-h-0 text-[13px] font-semibold text-[var(--accent)] transition-colors hover:text-[var(--accent-bright)]">Cómo llegar →</a>
               </div>
             </div>
           </FadeIn>

@@ -2,11 +2,10 @@ import type { Metadata } from 'next'
 import { buildMetadata } from '@/lib/metadata'
 import { EvaluationForm } from '@/components/forms/EvaluationForm'
 import { FadeIn } from '@/components/motion/FadeIn'
-import { StaggerFadeIn } from '@/components/motion/StaggerFadeIn'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
-import { Card } from '@/components/ui/Card'
 import { PageIntro } from '@/components/ui/PageIntro'
 import { PageShell } from '@/components/ui/PageShell'
+import { RowList } from '@/components/ui/RowList'
 import { SectionTitle } from '@/components/ui/SectionTitle'
 
 export const metadata: Metadata = buildMetadata({
@@ -18,17 +17,14 @@ export const metadata: Metadata = buildMetadata({
 
 const steps = [
   {
-    eyebrow: '01',
     title: 'Nos contás tu caso',
     description: 'Con tus palabras, sin tecnicismos. Alcanza con lo básico.',
   },
   {
-    eyebrow: '02',
     title: 'Lo revisamos',
     description: 'Vemos qué opciones tenés, qué plazos corren y qué documentación conviene reunir.',
   },
   {
-    eyebrow: '03',
     title: 'Te llamamos',
     description: 'En un plazo máximo de 24 horas hábiles te explicamos cómo seguir.',
   },
@@ -40,44 +36,34 @@ export default function EvaluacionPage() {
       <Breadcrumbs items={[{ name: 'Contanos tu caso' }]} />
 
       <PageIntro
-        eyebrow="Consulta jurídica"
         title="Contanos qué pasó. Te decimos qué podés hacer."
         description="Tu consulta es confidencial. Respondemos en un plazo máximo de 24 horas hábiles."
       />
 
-      <div className="mt-10 md:mt-14 grid gap-10 lg:grid-cols-[0.8fr_1.2fr] items-start">
-        <StaggerFadeIn>
-          <div className="grid gap-6">
-            <SectionTitle className="mb-2">
-              Cómo sigue
-            </SectionTitle>
-            {steps.map((step) => (
-              <Card
-                as="h3"
-                key={step.title}
-                eyebrow={step.eyebrow}
-                title={step.title}
-                description={step.description}
-              />
-            ))}
-          </div>
-        </StaggerFadeIn>
-
+      {/* El formulario va primero en el DOM (y en el celular); en escritorio los pasos quedan a la izquierda. */}
+      <div className="mt-10 grid items-start gap-10 md:mt-14 lg:grid-cols-[0.8fr_1.2fr]">
         <FadeIn delay={0.1}>
           <div className="space-y-5">
-            <div className="rounded-[20px] border border-[var(--accent)]/10 bg-[var(--accent)]/5 p-6 mb-6">
-              <p className="text-[12px] font-semibold uppercase tracking-[0.1em] text-[var(--accent-bright)] mb-3 flex items-center gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-[var(--accent)]"></span>
+            <div className="rounded-[20px] border border-[var(--border-accent)] bg-white/[0.03] p-6">
+              <p className="mb-3 text-[12px] font-semibold uppercase tracking-[0.1em] text-[var(--accent-bright)]">
                 Confidencialidad
               </p>
               <p className="text-[14px] leading-relaxed text-[var(--text-secondary)]">
                 Lo que contás está protegido por el secreto profesional. Cuanto más claro sea lo que pasó, mejor
                 podemos orientarte.
               </p>
+              <p className="mt-3 text-[14px] leading-relaxed text-[var(--text-secondary)]">
+                El plazo de 24 horas hábiles no corre en feriados ni durante la feria judicial de enero.
+              </p>
             </div>
             <EvaluationForm />
           </div>
         </FadeIn>
+
+        <div className="lg:order-first">
+          <SectionTitle className="mb-6">Cómo sigue</SectionTitle>
+          <RowList items={steps} pasos />
+        </div>
       </div>
     </PageShell>
   )

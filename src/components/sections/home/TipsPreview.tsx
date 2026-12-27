@@ -50,7 +50,7 @@ export function TipsPreview() {
                 footer={
                   <Link
                     href={`/tips/${t.slug}`}
-                    className="text-[14px] font-semibold text-(--accent) underline-offset-4 hover:underline"
+                    className="inline-flex min-h-11 items-center md:min-h-0 text-[14px] font-semibold text-(--accent) underline-offset-4 hover:underline"
                   >
                     Leer el tip
                   </Link>

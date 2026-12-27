@@ -24,7 +24,7 @@ export function EmptyState({
   return (
     <div data-glass className="glass rounded-[24px] p-6 md:p-10" role="status">
       {overline ? <Overline className="mb-3 md:text-xs">{overline}</Overline> : null}
-      <p className="text-xl font-bold leading-tight text-white md:text-2xl">{title}</p>
+      <p className="text-xl font-bold leading-tight text-[var(--text-pure)] md:text-2xl">{title}</p>
       {description ? (
         <p className="mt-3 max-w-[60ch] text-[15px] leading-7 text-[var(--text-secondary)] md:text-base">{description}</p>
       ) : null}

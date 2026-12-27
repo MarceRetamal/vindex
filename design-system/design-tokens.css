@@ -9,11 +9,10 @@
   --primitive-color-black-surface: #12161D;
   --primitive-color-black-float: #1A1E26;
   --primitive-color-black-graphite: #15181E;
-  --primitive-color-gold-500: #D4AF37;
-  --primitive-color-gold-mute: #6B583E;
-  --primitive-color-gold-bright: #E5C158;
   --primitive-color-silver-300: #C7CCD3;
   --primitive-color-silver-500: #8B929C;
+  --primitive-color-silver-mute: #8B929C;
+  --primitive-color-silver-bright: #FFFFFF;
   --primitive-color-white-pure: #FFFFFF;
   --primitive-color-white-primary: #EDEDED;
   --primitive-color-white-secondary: #9BA3AE;
@@ -21,7 +20,7 @@
   --primitive-color-alpha-white-04: rgba(255, 255, 255, 0.04);
   --primitive-color-alpha-white-08: rgba(255, 255, 255, 0.08);
   --primitive-color-alpha-white-16: rgba(255, 255, 255, 0.16);
-  --primitive-color-alpha-gold-30: rgba(212, 175, 55, 0.30);
+  --primitive-color-alpha-silver-30: rgba(199, 204, 211, 0.30);
   --primitive-spacing-0: 0;
   --primitive-spacing-1: 0.25rem;
   --primitive-spacing-2: 0.5rem;
@@ -54,9 +53,9 @@
   --primitive-radius-xl: 16px;
   --primitive-radius-full: 9999px;
   --primitive-shadow-float: 0 20px 40px -10px rgba(0, 0, 0, 0.5);
-  --primitive-shadow-glow: 0 0 40px -10px rgba(212, 175, 55, 0.15);
+  --primitive-shadow-glow: 0 0 40px -10px rgba(199, 204, 211, 0.15);
   --primitive-shadow-card-hover: 0 20px 40px -20px rgba(0, 0, 0, 0.6);
-  --primitive-shadow-cta-hover: 0 10px 30px rgba(212, 175, 55, 0.22);
+  --primitive-shadow-cta-hover: 0 10px 30px rgba(199, 204, 211, 0.22);
   --primitive-duration-fast: 150ms;
   --primitive-duration-normal: 300ms;
 }
@@ -68,10 +67,10 @@
   --color-bg-elevated: #0C0F14;
   --color-bg-surface: #12161D;
   --color-bg-float: #1A1E26;
-  --color-accent-mute: #6B583E;
-  --color-accent: #D4AF37;
-  --color-accent-bright: #E5C158;
-  --color-accent-hover: #E5C158;
+  --color-accent-mute: #8B929C;
+  --color-accent: #C7CCD3;
+  --color-accent-bright: #FFFFFF;
+  --color-accent-hover: #FFFFFF;
   --color-text-pure: #FFFFFF;
   --color-text-primary: #EDEDED;
   --color-text-secondary: #9BA3AE;
@@ -79,7 +78,7 @@
   --color-border-dim: rgba(255, 255, 255, 0.04);
   --color-border-subtle: rgba(255, 255, 255, 0.08);
   --color-border-strong: rgba(255, 255, 255, 0.16);
-  --color-border-accent: rgba(212, 175, 55, 0.30);
+  --color-border-accent: rgba(199, 204, 211, 0.30);
   --color-structure-graphite: #15181E;
   --color-structure-silver: #C7CCD3;
   --color-structure-silver-deep: #8B929C;
@@ -103,7 +102,7 @@
   --radius-control: 8px;
   --radius-field: 10px;
   --radius-panel: 16px;
-  --focus-ring-color: #D4AF37;
+  --focus-ring-color: #C7CCD3;
   --focus-ring-offset: #07090C;
 }
 
@@ -116,10 +115,10 @@
   --button-font-weight: 700;
   --button-primary-rest-bg: #C7CCD3;
   --button-primary-rest-fg: #020305;
-  --button-primary-bg: #D4AF37;
+  --button-primary-bg: #C7CCD3;
   --button-primary-fg: #020305;
-  --button-primary-hover-bg: #E5C158;
-  --button-primary-hover-shadow: 0 10px 30px rgba(212, 175, 55, 0.22);
+  --button-primary-hover-bg: #FFFFFF;
+  --button-primary-hover-shadow: 0 10px 30px rgba(199, 204, 211, 0.22);
   --button-secondary-border: #C7CCD3;
   --button-secondary-fg: #EDEDED;
   --button-secondary-hover-bg: rgba(255,255,255,0.03);
@@ -134,11 +133,11 @@
   --card-eyebrow-color: #C7CCD3;
   --card-title-color: #FFFFFF;
   --card-body-color: #9BA3AE;
-  --card-accent-line-hover: #D4AF37;
+  --card-accent-line-hover: #C7CCD3;
   --input-bg: #0C0F14;
   --input-border: rgba(255, 255, 255, 0.16);
   --input-border-hover: rgba(255,255,255,0.20);
-  --input-border-focus: #D4AF37;
+  --input-border-focus: #C7CCD3;
   --input-radius: 10px;
   --input-height: 3rem;
   --input-padding-x: 1rem;
@@ -152,11 +151,11 @@
   --section-bg-default: transparent;
   --section-bg-soft: #0C0F14;
   --section-bg-surface: #12161D;
-  --callout-bg: linear-gradient(135deg, rgba(212,175,55,0.09), rgba(212,175,55,0.02));
-  --callout-border: rgba(212, 175, 55, 0.30);
+  --callout-bg: linear-gradient(135deg, rgba(199,204,211,0.09), rgba(199,204,211,0.02));
+  --callout-border: rgba(199, 204, 211, 0.30);
   --callout-radius: 10px;
-  --callout-icon-color: #D4AF37;
+  --callout-icon-color: #C7CCD3;
   --blockquote-bg: #0C0F14;
-  --blockquote-border-left: #D4AF37;
+  --blockquote-border-left: #C7CCD3;
   --blockquote-radius-right: 10px;
 }

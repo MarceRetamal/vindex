@@ -3,41 +3,43 @@ import Link from 'next/link'
 import { buildMetadata } from '@/lib/metadata'
 import { FadeIn } from '@/components/motion/FadeIn'
 import { StaggerFadeIn } from '@/components/motion/StaggerFadeIn'
-import { Card } from '@/components/ui/Card'
+import { RowList } from '@/components/ui/RowList'
+import { JsonLd } from '@/components/seo/JsonLd'
+import { serviceSchema } from '@/lib/schema'
+import { SITE_URL } from '@/data/site'
 import { PageCta } from '@/components/ui/PageCta'
 import { PageIntro } from '@/components/ui/PageIntro'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { PageShell } from '@/components/ui/PageShell'
 import { SectionTitle } from '@/components/ui/SectionTitle'
 
+const metaTitulo = 'Abogado Penal Urgente en La Plata'
+const metaDescripcion =
+  'Defensa penal ante denuncias, medidas cautelares y citaciones urgentes en la Provincia de Buenos Aires. Evaluación confidencial en menos de 24 hs hábiles.'
+
 export const metadata: Metadata = buildMetadata({
-  title: 'Abogado Penal Urgente en La Plata',
-  description:
-    'Defensa penal ante denuncias, medidas cautelares y citaciones urgentes en la Provincia de Buenos Aires. Evaluación confidencial en menos de 24 hs hábiles.',
+  title: metaTitulo,
+  description: metaDescripcion,
   path: '/penal-urgente',
 })
 
 const scenarios = [
   {
-    eyebrow: '01',
     title: 'Recibió una notificación o citación',
     description:
       'IPP iniciada, citación a prestar declaración, medida cautelar notificada. El primer movimiento después de enterarse define la posición de todo lo que sigue.',
   },
   {
-    eyebrow: '02',
     title: 'Lo denunciaron y considera que es infundado',
     description:
       'Una denuncia falsa o exagerada no se resuelve sola ni se resuelve rápido. Se resuelve con encuadre técnico del expediente desde el primer escrito.',
   },
   {
-    eyebrow: '03',
     title: 'Está en el marco de un proceso de violencia de género',
     description:
       'Asistencia técnica en la instancia penal y en las medidas de protección conexas, con el mismo estándar de rigor procesal que cualquier otra causa.',
   },
   {
-    eyebrow: '04',
     title: 'Lo denunciaron por estafa o incumplimiento',
     description:
       'La frontera entre un conflicto civil y una imputación penal no siempre es clara para quien la recibe. Definirla primero cambia toda la estrategia.',
@@ -68,6 +70,14 @@ const faqs = [
 export default function PenalUrgentePage() {
   return (
     <PageShell>
+      <JsonLd
+        data={serviceSchema({
+          nombre: metaTitulo,
+          tipo: 'Defensa penal',
+          descripcion: metaDescripcion,
+          url: `${SITE_URL}/penal-urgente`,
+        })}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -86,7 +96,6 @@ export default function PenalUrgentePage() {
       <Breadcrumbs items={[{ name: 'Áreas', href: '/areas' }, { name: 'Defensa penal urgente' }]} />
 
       <PageIntro
-        eyebrow="Defensa Penal — Denuncias y Medidas Urgentes"
         title="Abogado penal urgente en La Plata"
         description="Lo urgente no es explicar lo que pasó: es ordenar lo que sigue. VINDEX LEGAL interviene en causas penales en toda la Provincia de Buenos Aires, con base en La Plata. Evaluación confidencial del expediente, sin costo, en menos de 24 hs hábiles."
       />
@@ -95,13 +104,7 @@ export default function PenalUrgentePage() {
         <SectionTitle className="mb-6">
           Situaciones que atendemos
         </SectionTitle>
-        <StaggerFadeIn stagger={0.1}>
-          <div className="grid gap-6 sm:grid-cols-2">
-            {scenarios.map((s) => (
-              <Card key={s.title} eyebrow={s.eyebrow} title={s.title} description={s.description} />
-            ))}
-          </div>
-        </StaggerFadeIn>
+        <RowList items={scenarios} />
       </div>
 
       <FadeIn>

@@ -1,45 +1,22 @@
 import Link from 'next/link'
+import { ArrowRight } from 'lucide-react'
 import { AREAS } from '@/data/areas'
 import { FadeIn } from '@/components/motion/FadeIn'
 import { StaggerFadeIn } from '@/components/motion/StaggerFadeIn'
 import { Button } from '@/components/ui/Button'
-import { Card } from '@/components/ui/Card'
-import { Eyebrow } from '@/components/ui/Eyebrow'
 import { Section } from '@/components/ui/Section'
 
-// Las cuatro áreas principales (la quinta, amparos, está en Situaciones y en /areas).
-const principales = ['derecho-de-familia', 'accidentes-de-transito', 'derecho-laboral', 'accidentes-laborales-art']
-const areas = principales
-  .map((slug) => AREAS.find((a) => a.slug === slug))
-  .filter((a): a is (typeof AREAS)[number] => Boolean(a))
-
-function AreaCard({ slug, title, description }: { slug: string; title: string; description: string }) {
-  return (
-    <Link href={`/${slug}`} className="block h-full">
-      <Card
-        title={title}
-        description={description}
-        footer={<span className="text-[13px] font-semibold text-[var(--accent-bright)]">Ver más →</span>}
-      />
-    </Link>
-  )
-}
-
+// Índice editorial de las cinco áreas (filas en un solo panel de vidrio, no una grilla de tarjetas).
+// Penal urgente y sucesiones siguen en /areas y en el pie.
 export function AreasPreview() {
-  if (areas.length < 4) return null
-
   return (
     <Section id="areas">
-      <div className="space-y-5 md:space-y-6">
+      <div className="space-y-6 md:space-y-8">
         <FadeIn>
           <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between md:gap-6">
-            <div className="max-w-3xl space-y-3 md:space-y-4">
-              <Eyebrow>Áreas de trabajo</Eyebrow>
-
-              <h2 className="text-2xl font-extrabold leading-tight sm:text-3xl md:text-5xl">
-                Casos que resolvemos todos los días.
-              </h2>
-            </div>
+            <h2 className="max-w-3xl text-3xl leading-tight sm:text-4xl md:text-5xl">
+              Casos que resolvemos todos los días.
+            </h2>
 
             <div>
               <Button href="/areas" variant="secondary">
@@ -49,13 +26,31 @@ export function AreasPreview() {
           </div>
         </FadeIn>
 
-        <StaggerFadeIn delay={0.12}>
-          <div className="grid gap-4 md:grid-cols-2 md:gap-5">
-            {areas.map((a) => (
-              <AreaCard key={a.slug} slug={a.slug} title={a.cardTitle} description={a.cardText} />
-            ))}
-          </div>
-        </StaggerFadeIn>
+        <div data-glass className="glass rounded-[28px] px-5 md:rounded-[36px] md:px-10">
+          <StaggerFadeIn delay={0.08}>
+            <ul className="divide-y divide-[var(--border-subtle)]">
+              {AREAS.map((a) => (
+                <li key={a.slug}>
+                  <Link
+                    href={`/${a.slug}`}
+                    className="group grid grid-cols-[1fr_auto] items-center gap-x-4 gap-y-2 py-6 md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)_auto] md:gap-x-10 md:py-8"
+                  >
+                    <h3 className="text-2xl leading-tight text-white transition-colors md:text-[2rem]">{a.cardTitle}</h3>
+                    <p className="col-start-1 text-[15px] leading-7 text-[var(--text-secondary)] transition-colors group-hover:text-[var(--text-primary)] md:col-start-auto md:text-base">
+                      {a.cardText}
+                    </p>
+                    <span
+                      aria-hidden
+                      className="col-start-2 row-span-2 row-start-1 grid h-11 w-11 place-items-center rounded-full border border-[var(--border-strong)] text-[var(--vindex-silver)] transition-all duration-300 group-hover:translate-x-1 group-hover:border-[var(--accent)] group-hover:text-white md:col-start-3 md:row-span-1"
+                    >
+                      <ArrowRight className="h-4 w-4" />
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </StaggerFadeIn>
+        </div>
       </div>
     </Section>
   )

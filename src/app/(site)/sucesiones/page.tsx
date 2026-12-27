@@ -3,41 +3,43 @@ import Link from 'next/link'
 import { buildMetadata } from '@/lib/metadata'
 import { FadeIn } from '@/components/motion/FadeIn'
 import { StaggerFadeIn } from '@/components/motion/StaggerFadeIn'
-import { Card } from '@/components/ui/Card'
+import { RowList } from '@/components/ui/RowList'
+import { JsonLd } from '@/components/seo/JsonLd'
+import { serviceSchema } from '@/lib/schema'
+import { SITE_URL } from '@/data/site'
 import { PageCta } from '@/components/ui/PageCta'
 import { PageIntro } from '@/components/ui/PageIntro'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { PageShell } from '@/components/ui/PageShell'
 import { SectionTitle } from '@/components/ui/SectionTitle'
 
+const metaTitulo = 'Abogado en Sucesiones en La Plata'
+const metaDescripcion =
+  'Sucesiones simples y particiones con herederos en desacuerdo en La Plata y provincia de Buenos Aires. Relevamiento patrimonial y partición ordenada.'
+
 export const metadata: Metadata = buildMetadata({
-  title: 'Abogado en Sucesiones en La Plata',
-  description:
-    'Sucesiones simples y particiones con herederos en desacuerdo en La Plata y provincia de Buenos Aires. Relevamiento patrimonial y partición ordenada.',
+  title: metaTitulo,
+  description: metaDescripcion,
   path: '/sucesiones',
 })
 
 const situations = [
   {
-    eyebrow: '01',
     title: 'Sucesión sin conflicto entre herederos',
     description:
       'Hay acuerdo entre las partes pero el trámite no arranca. Ordenamos el relevamiento de bienes y llevamos el expediente de punta a punta.',
   },
   {
-    eyebrow: '02',
     title: 'Un heredero no colabora o dilata',
     description:
       'Alcanza con que uno de los herederos no responda o no firme para que el proceso quede trabado indefinidamente. Hay herramientas procesales para destrabarlo.',
   },
   {
-    eyebrow: '03',
     title: 'Desacuerdo sobre cómo dividir los bienes',
     description:
       'La partición es el momento donde más conflictos innecesarios aparecen. Un criterio técnico sobre la masa hereditaria evita que la disputa se alargue por percepciones, no por derecho.',
   },
   {
-    eyebrow: '04',
     title: 'Bienes sin escriturar o con administración informal',
     description:
       'Inmuebles no escriturados a nombre del causante, cuentas sin rendir, bienes usados por un solo heredero sin acuerdo. Se regulariza antes de que se vuelva litigioso.',
@@ -66,6 +68,14 @@ const faqs = [
 export default function SucesionesPage() {
   return (
     <PageShell>
+      <JsonLd
+        data={serviceSchema({
+          nombre: metaTitulo,
+          tipo: 'Sucesiones',
+          descripcion: metaDescripcion,
+          url: `${SITE_URL}/sucesiones`,
+        })}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -84,7 +94,6 @@ export default function SucesionesPage() {
       <Breadcrumbs items={[{ name: 'Áreas', href: '/areas' }, { name: 'Sucesiones' }]} />
 
       <PageIntro
-        eyebrow="Sucesiones — La Plata y Provincia de Buenos Aires"
         title="Abogado de sucesiones en La Plata"
         description="El patrimonio parado no se cuida solo: se devalúa, o se disputa. VINDEX LEGAL lleva sucesiones simples de punta a punta y particiones donde los herederos no logran un acuerdo. Relevamiento patrimonial y evaluación confidencial del caso."
       />
@@ -93,13 +102,7 @@ export default function SucesionesPage() {
         <SectionTitle className="mb-6">
           Situaciones que atendemos
         </SectionTitle>
-        <StaggerFadeIn stagger={0.1}>
-          <div className="grid gap-6 sm:grid-cols-2">
-            {situations.map((s) => (
-              <Card key={s.title} eyebrow={s.eyebrow} title={s.title} description={s.description} />
-            ))}
-          </div>
-        </StaggerFadeIn>
+        <RowList items={situations} />
       </div>
 
       <div className="mt-12 md:mt-16">

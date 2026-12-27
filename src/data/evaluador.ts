@@ -195,6 +195,37 @@ export const AREAS_EVALUADOR: AreaEvaluador[] = [
       },
     ],
   },
+  {
+    id: 'amparos',
+    titulo: 'Amparos de Salud y Discapacidad',
+    subtitulo: 'Obras sociales, prepagas, IOMA y prestaciones por discapacidad',
+    principal: false,
+    preguntas: [
+      {
+        id: 'contraparte',
+        pregunta: '¿Contra quién es el reclamo?',
+        etiqueta: 'Reclamo contra',
+        opciones: ['Obra social', 'Prepaga', 'IOMA', 'Estado (ANDIS, pensión u otro organismo)'],
+      },
+      {
+        id: 'negativa',
+        pregunta: '¿Qué te niegan o demoran?',
+        etiqueta: 'Qué te niegan',
+        opciones: [
+          'Medicamento o tratamiento',
+          'Cirugía o internación',
+          'Prestaciones por discapacidad (CUD)',
+          'Pensión o cobertura no contributiva',
+        ],
+      },
+      {
+        id: 'escrito',
+        pregunta: '¿Tenés la negativa por escrito?',
+        etiqueta: 'Negativa escrita',
+        opciones: ['Sí, tengo respuesta escrita', 'Me lo dijeron de palabra', 'No me responden'],
+      },
+    ],
+  },
 ]
 
 // Líneas de destino (formato wa.me, sin "+" ni espacios).
