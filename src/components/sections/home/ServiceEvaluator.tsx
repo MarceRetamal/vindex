@@ -48,14 +48,16 @@ function TarjetaArea({
         destacada ? 'p-6 md:p-8' : 'p-5 md:p-6'
       )}
     >
-      <h3
+      <span
+        role="heading"
+        aria-level={3}
         className={cn(
           'mt-0 font-bold leading-tight text-white',
           destacada ? 'text-xl md:text-2xl' : 'text-lg md:text-xl'
         )}
       >
         {area.titulo}
-      </h3>
+      </span>
       <p className="mt-2 text-[15px] leading-7 text-[var(--text-secondary)]">{area.subtitulo}</p>
       <span className="mt-auto inline-flex items-center gap-1.5 pt-5 text-[13px] font-semibold text-[var(--accent-bright)] transition-transform group-hover:translate-x-1">
         Evaluar mi caso →
