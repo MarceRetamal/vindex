@@ -81,8 +81,8 @@
    no generaba ninguna clase real — Tailwind la ignoraba en silencio. */
 @theme {
   --font-heading: var(--font-body);
-  /* Titulares: Lato, única familia de marca (manual 2026). */
   --font-display: var(--font-body);
+  --font-editorial: Georgia, 'Times New Roman', serif;
 }
 
 /* ─── Premium Base Styles ─── */
@@ -203,6 +203,41 @@ i {
     letter-spacing: 0.18em;
     font-variant-numeric: tabular-nums;
     color: var(--silver-deep);
+  }
+
+  /* Jerarquía editorial VINDEX: serif sobria en los titulares principales, Lato en interfaz y lectura. */
+  .vindex-display {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(2.8rem, 4.8vw, 4.95rem);
+    font-weight: 500;
+    line-height: 1.035;
+    letter-spacing: -0.045em;
+    text-wrap: balance;
+  }
+  .vindex-display-accent {
+    color: var(--silver);
+    font-style: italic;
+    font-weight: 400;
+  }
+  .vindex-section-title {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(2rem, 3.1vw, 3.25rem);
+    font-weight: 500;
+    line-height: 1.1;
+    letter-spacing: -0.032em;
+    text-wrap: balance;
+    color: var(--text-pure);
+  }
+  @media (max-width: 639px) {
+    .vindex-display {
+      font-size: clamp(2.55rem, 10.5vw, 3.15rem);
+      line-height: 1.06;
+      letter-spacing: -0.04em;
+    }
+    .vindex-section-title {
+      font-size: clamp(1.9rem, 8vw, 2.45rem);
+      line-height: 1.12;
+    }
   }
 }
 

@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react'
 import { ArrowLeft, Check, Copy } from 'lucide-react'
-import { SectionHeading } from '@/components/ui/SectionHeading'
+import { Eyebrow } from '@/components/ui/Eyebrow'
 import { Section } from '@/components/ui/Section'
 import {
   AREAS_EVALUADOR,
@@ -31,12 +31,10 @@ const PASO_RESUMEN = 4
 
 function TarjetaArea({
   area,
-  numero,
   destacada,
   onElegir,
 }: {
   area: AreaEvaluador
-  numero: number
   destacada: boolean
   onElegir: (a: AreaEvaluador) => void
 }) {
@@ -50,12 +48,9 @@ function TarjetaArea({
         destacada ? 'p-6 md:p-8' : 'p-5 md:p-6'
       )}
     >
-      <span className="text-[12px] font-bold tracking-[0.22em] text-[var(--accent)]">
-        {String(numero).padStart(2, '0')}
-      </span>
-      <h3
+<h3
         className={cn(
-          'mt-3 font-bold leading-tight text-white',
+          'mt-0 font-bold leading-tight text-white',
           destacada ? 'text-xl md:text-2xl' : 'text-lg md:text-xl'
         )}
       >
@@ -154,12 +149,14 @@ export function ServiceEvaluator() {
   return (
     <Section id="evaluador">
       <div ref={contenedorRef} className="scroll-mt-28 space-y-8 md:space-y-10">
-        <SectionHeading
-          index="04"
-          label="Evaluación preliminar"
-          title="Elegí el área y contanos tu caso en tres respuestas."
-          lead="Lectura técnica del caso, evaluación de viabilidad y estrategia definida antes de actuar. Atención en toda la Provincia de Buenos Aires."
-        />
+        <div className="max-w-3xl space-y-3 md:space-y-4">
+          <Eyebrow>Evaluación del caso · La Plata</Eyebrow>
+          <h2 className="vindex-section-title">Contanos qué está pasando y evaluamos cómo ayudarte.</h2>
+          <p className="max-w-2xl text-[15px] leading-7 text-[var(--text-secondary)] md:text-base">
+            Una primera lectura del conflicto para identificar alternativas y definir los próximos pasos. Atención en
+            La Plata y en toda la Provincia de Buenos Aires.
+          </p>
+        </div>
 
         {paso === 0 || !area ? (
           <div className="space-y-4 md:space-y-5">
@@ -167,19 +164,13 @@ export function ServiceEvaluator() {
               Elegí el área de tu consulta
             </h3>
             <div className="grid gap-4 md:grid-cols-2 md:gap-5">
-              {principales.map((a, i) => (
-                <TarjetaArea key={a.id} area={a} numero={i + 1} destacada onElegir={elegirArea} />
+              {principales.map((a) => (
+                <TarjetaArea key={a.id} area={a} destacada onElegir={elegirArea} />
               ))}
             </div>
             <div className="grid gap-4 md:grid-cols-2 md:gap-5">
-              {secundarias.map((a, i) => (
-                <TarjetaArea
-                  key={a.id}
-                  area={a}
-                  numero={principales.length + i + 1}
-                  destacada={false}
-                  onElegir={elegirArea}
-                />
+              {secundarias.map((a) => (
+                <TarjetaArea key={a.id} area={a} destacada={false} onElegir={elegirArea} />
               ))}
             </div>
           </div>

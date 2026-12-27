@@ -2,8 +2,8 @@ import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
 import { FadeIn } from '@/components/motion/FadeIn'
 import { StaggerFadeIn } from '@/components/motion/StaggerFadeIn'
+import { Eyebrow } from '@/components/ui/Eyebrow'
 import { Section } from '@/components/ui/Section'
-import { SectionHeading } from '@/components/ui/SectionHeading'
 
 const situations = [
   {
@@ -19,52 +19,65 @@ const situations = [
   {
     href: '/tips/me-despidieron-que-hacer-primero',
     title: 'Me despidieron',
-    description: 'Lo primero que conviene hacer, y qué no firmar.',
+    description: 'Lo primero que conviene hacer y qué no firmar.',
   },
   {
     href: '/tips/choque-con-lesiones-primeras-48-horas',
     title: 'Tuve un choque con lesiones',
-    description: 'Qué guardar y qué hacer en las primeras 48 horas.',
+    description: 'Qué guardar y qué hacer durante las primeras 48 horas.',
   },
   {
     href: '/tips/accidente-de-trabajo-art-que-hacer-primero',
     title: 'Me accidenté trabajando',
-    description: 'Pasos con la ART y documentación que conviene reunir.',
+    description: 'Los pasos con la ART y la documentación que conviene reunir.',
   },
   {
     href: '/tips/obra-social-o-prepaga-niega-tratamiento-amparo',
     title: 'Mi obra social, prepaga o IOMA me niega un tratamiento',
-    description: 'Cómo reclamar y cuándo conviene un amparo.',
+    description: 'Cómo reclamar y cuándo puede corresponder un amparo.',
   },
 ]
 
-// Índice editorial: filas numeradas con filete, sin tarjetas. El vidrio queda para lo que se toca (botones, evaluador).
 export function FrequentSituations() {
   return (
-    <Section id="situaciones">
-      <FadeIn>
-        <SectionHeading index="01" label="Por dónde empezar" title="Situaciones frecuentes, con un primer paso claro." />
-      </FadeIn>
+    <Section variant="surface" id="situaciones">
+      <div className="space-y-8 md:space-y-10">
+        <FadeIn>
+          <div className="max-w-3xl space-y-3 md:space-y-4">
+            <Eyebrow>Situaciones frecuentes</Eyebrow>
+            <h2 className="vindex-section-title">Si te pasó algo de esto, empezá por acá.</h2>
+            <p className="max-w-2xl text-[15px] leading-7 text-[var(--text-secondary)] md:text-base">
+              Orientación inicial para reconocer el problema y entender cuál puede ser el próximo paso.
+            </p>
+          </div>
+        </FadeIn>
 
-      <StaggerFadeIn stagger={0.06}>
-        <ul className="mt-12 grid border-b border-[var(--line)] md:mt-16 md:grid-cols-2 md:gap-x-16">
-          {situations.map((s, i) => (
-            <li key={s.href} className="border-t border-[var(--line)]">
-              <Link href={s.href} className="group grid grid-cols-[2.5rem_1fr_auto] items-start gap-x-4 py-7 md:py-8">
-                <span className="t-index pt-1.5">{String(i + 1).padStart(2, '0')}</span>
-                <span>
-                  <span className="t-h3 block text-white">{s.title}</span>
-                  <span className="t-body mt-2 block">{s.description}</span>
-                </span>
-                <ArrowUpRight
-                  aria-hidden
-                  className="mt-1 h-5 w-5 text-[var(--silver-deep)] transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-white"
-                />
+        <StaggerFadeIn stagger={0.07}>
+          <div className="grid gap-4 md:grid-cols-2 md:gap-5 lg:grid-cols-3">
+            {situations.map((s) => (
+              <Link
+                data-glass
+                key={s.href}
+                href={s.href}
+                className="glass glass-lift group flex min-h-[220px] flex-col rounded-[24px] p-6 transition-colors hover:border-[var(--border-accent)] md:min-h-[238px] md:p-7"
+              >
+                <div className="flex items-start justify-between gap-4">
+                  <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[var(--silver-deep)]">
+                    VINDEX · ORIENTACIÓN
+                  </span>
+                  <ArrowUpRight
+                    aria-hidden
+                    className="h-5 w-5 shrink-0 text-[var(--silver)] transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1"
+                  />
+                </div>
+                <h3 className="mt-7 text-xl font-bold leading-tight text-white md:text-[1.35rem]">{s.title}</h3>
+                <p className="mt-3 text-[14px] leading-6 text-[var(--text-secondary)] md:text-[15px]">{s.description}</p>
+                <span className="mt-auto pt-5 text-[13px] font-semibold text-[var(--silver)]">Leer orientación</span>
               </Link>
-            </li>
-          ))}
-        </ul>
-      </StaggerFadeIn>
+            ))}
+          </div>
+        </StaggerFadeIn>
+      </div>
     </Section>
   )
 }
