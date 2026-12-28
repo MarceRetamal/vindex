@@ -181,6 +181,7 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
           buttonHref="/evaluacion"
           buttonLabel="Contar mi caso"
           reveal={false}
+          variant="editorial"
         />
       </div>
     </PageShell>
