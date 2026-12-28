@@ -43,7 +43,7 @@ const sections = [
     num: '04',
     title: 'Formulario, correo y WhatsApp',
     content: [
-      'Los datos enviados mediante el formulario se remiten al correo electrónico configurado para recibir consultas del estudio. Si el envío de ese correo falla, el sistema conserva temporalmente la consulta en infraestructura de Cloudflare para reintentar su entrega. Esos registros pendientes se eliminan cuando el correo se envía correctamente o, como máximo, al cumplirse treinta días desde su almacenamiento.',
+      'Los datos enviados mediante el formulario se remiten al correo electrónico configurado para recibir consultas del estudio. Si el envío de ese correo falla, el sistema conserva temporalmente en Cloudflare el contenido de la consulta junto con un identificador de referencia, la fecha de recepción y metadatos técnicos del reintento (cantidad de intentos y una descripción acotada del error de entrega). El sistema reintenta el envío periódicamente y elimina el registro cuando el correo se envía correctamente o, como máximo, al cumplirse treinta días desde su almacenamiento.',
       'Después del envío del formulario, el sistema puede utilizar la API de WhatsApp de Meta para remitir mensajes de notificación al número indicado. La plantilla utilizada incluye el nombre de la persona y una referencia de consulta; el texto libre de la consulta no se incorpora a esos mensajes automáticos.',
       'Los botones de WhatsApp del sitio abren una conversación con el número configurado. El tratamiento posterior de los mensajes también queda sujeto a las condiciones y políticas del servicio de WhatsApp.',
     ],
@@ -52,8 +52,8 @@ const sections = [
     num: '05',
     title: 'Estadísticas y seguridad',
     content: [
-      'El sitio utiliza Google Analytics 4 para medir visitas y determinadas interacciones, como el uso de enlaces, el inicio del formulario y el envío de una consulta. La configuración de eventos del sitio no envía a Google Analytics el nombre, el teléfono ni el texto libre escrito en el formulario; sí puede incluir datos generales de la interacción, como el área seleccionada y la categoría de urgencia.',
-      'Cloudflare presta servicios de alojamiento, seguridad y verificación antiabuso. La dirección IP puede utilizarse para limitar intentos automatizados y verificar solicitudes. Los navegadores y proveedores pueden utilizar cookies o tecnologías similares conforme a sus propias configuraciones y políticas.',
+      'El sitio utiliza Google Analytics 4 para medir visitas y determinadas interacciones, como clics en enlaces de contacto, el inicio del formulario y el envío de una consulta. Los eventos personalizados pueden incluir el tipo de formulario, el área seleccionada y la categoría de urgencia. La implementación revisada no agrega a esos eventos el nombre, el teléfono, el correo electrónico, la localidad ni el texto libre escrito en el formulario. Google Analytics puede procesar identificadores en línea y datos técnicos conforme a su configuración y políticas.',
+      'Cloudflare presta servicios de alojamiento, seguridad y verificación antiabuso. La dirección IP puede utilizarse para limitar intentos automatizados y verificar solicitudes. Google Analytics puede utilizar cookies y tecnologías similares para distinguir visitas y medir interacciones. El script se carga de forma diferida después de la carga inicial de la página; esta configuración no equivale a un mecanismo de consentimiento previo. La persona puede limitar cookies y tecnologías de seguimiento desde la configuración de su navegador y las opciones que ofrezca Google.',
     ],
   },
   {
@@ -134,7 +134,7 @@ export default function PoliticaPrivacidadPage() {
               </span>
             </span>
             <span>
-              Versión <span className="text-[var(--text-secondary)]">2.2</span>
+              Versión <span className="text-[var(--text-secondary)]">2.3</span>
             </span>
           </div>
         </div>
