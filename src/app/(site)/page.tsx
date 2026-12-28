@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   ...buildMetadata({
     title: 'Abogados en La Plata | VINDEX LEGAL',
     description:
-      'Estudio jurídico en La Plata: familia, accidentes de tránsito, laboral, ART y amparos de salud. Consulta confidencial con respuesta en 24 hs hábiles.',
+      'Estudio jurídico en La Plata: familia, accidentes de tránsito, laboral, ART, amparos de salud y sucesiones. Consultas en La Plata y Provincia de Buenos Aires.',
   }),
   title: {
     absolute: 'Abogados en La Plata | VINDEX LEGAL',
