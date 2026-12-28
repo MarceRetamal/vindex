@@ -216,7 +216,7 @@ export async function POST(request: Request) {
     // Tope de consultas por teléfono: evita usar el sitio para escribirle a un tercero.
     if (await telefonoExcedido(normalizarTelefonoWhatsApp(payload.phone))) {
       return NextResponse.json(
-        { ok: false, error: 'Ya recibimos varias consultas con este teléfono. Te vamos a contactar a la brevedad.' },
+        { ok: false, error: 'Ya recibimos varias consultas con este teléfono. Esperá un momento antes de volver a intentar.' },
         { status: 429 }
       )
     }
