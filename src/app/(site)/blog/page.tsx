@@ -12,7 +12,7 @@ export const dynamic = 'force-static'
 export const metadata: Metadata = buildMetadata({
   title: 'Blog Jurídico | VINDEX LEGAL',
   description:
-    'Guías prácticas, análisis y explicaciones jurídicas sobre familia, trabajo, sucesiones, discapacidad, tránsito y defensa penal en La Plata y la Provincia de Buenos Aires.',
+    'Guías prácticas y análisis jurídico sobre derecho de familia, derecho laboral, accidentes de tránsito, sucesiones, discapacidad y defensa penal en La Plata y la Provincia de Buenos Aires.',
   path: '/blog',
 })
 
