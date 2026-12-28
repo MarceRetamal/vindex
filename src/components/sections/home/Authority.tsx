@@ -2,14 +2,10 @@ import { FadeIn } from '@/components/motion/FadeIn'
 import { Button } from '@/components/ui/Button'
 import { Eyebrow } from '@/components/ui/Eyebrow'
 import { Section } from '@/components/ui/Section'
-import { HORARIO } from '@/data/evaluador'
-
-const horario = HORARIO.texto.charAt(0).toUpperCase() + HORARIO.texto.slice(1)
 
 const datos = [
   { termino: 'Formación', valor: 'Abogado · Universidad Nacional de La Plata (UNLP)' },
-  { termino: 'Ámbito de actuación', valor: 'La Plata y toda la Provincia de Buenos Aires' },
-  { termino: 'Atención', valor: horario },
+  { termino: 'Ámbito de actuación', valor: 'Consultas de La Plata y de la Provincia de Buenos Aires' },
 ]
 
 export function Authority() {
@@ -19,10 +15,9 @@ export function Authority() {
         <FadeIn>
           <div className="max-w-3xl space-y-3 md:space-y-4">
             <Eyebrow>Dirección del estudio</Eyebrow>
-            <h2 className="vindex-section-title">Un abogado a cargo de cada caso.</h2>
+            <h2 className="vindex-section-title">Un abogado al frente del estudio.</h2>
             <p className="max-w-2xl text-[15px] leading-7 text-[var(--text-secondary)] md:text-base">
-              La consulta se evalúa y dirige personalmente. Sabés quién analiza tu situación y quién responde por la
-              estrategia jurídica.
+              El Dr. Marcelo F. Retamal dirige VINDEX LEGAL. El alcance de su intervención y la estrategia aplicable se definen según la materia y las circunstancias de cada asunto.
             </p>
           </div>
         </FadeIn>
