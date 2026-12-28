@@ -91,9 +91,9 @@ Un ejemplo de suma de los valores estadísticos publicados para cada tramo:
 
 - Hijo de 8 años (tramo de 6 a 12 años): $765.721.
 
-- Piso de referencia para los dos: $1.374.710 por mes.
+- Suma de los dos valores estadísticos publicados: $1.374.710 por mes.
 
-Son valores de noviembre de 2026, según el informe del INDEC publicado el 17 de diciembre de 2026. Si uno de los hijos tiene 13 años o más, la canasta no tiene un valor para su edad: se parte del tramo de 6 a 12 años y se ajusta según sus necesidades, como explicamos en la sección anterior.
+Son valores de noviembre de 2026, según el informe del INDEC publicado el 17 de diciembre de 2026. Si uno de los hijos tiene 13 años o más, el INDEC no publica un valor específico para esa edad. No corresponde extrapolar automáticamente el tramo de 6 a 12 años: deben acreditarse sus necesidades y gastos concretos.
 
 Sobre esa referencia estadística deben analizarse los gastos propios de cada hijo, como el colegio, la salud o las actividades, y se descuenta lo que ya aporta el progenitor que convive con ellos, porque las tareas cotidianas de cuidado también cuentan como aporte (art. 660 del Código Civil y Comercial).
 
