@@ -24,7 +24,7 @@ Te indicaron un tratamiento, un medicamento o una cirugía y la cobertura te dic
 
 ## Cuándo conviene un amparo
 
-Cuando hay riesgo para tu salud o la demora te perjudica. El amparo es un trámite rápido ante la justicia y puede pedirse una medida urgente para que la cobertura empiece mientras se resuelve.
+Cuando hay riesgo para tu salud o la demora puede causar un perjuicio, puede evaluarse una acción judicial y, si se cumplen sus requisitos, solicitar una medida cautelar. El juez decide si corresponde y el plazo depende de la causa y del tribunal.
 
 ## Si la sentencia no se cumple
 
