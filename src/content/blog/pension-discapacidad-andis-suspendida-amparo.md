@@ -6,6 +6,7 @@ copete: "Entre auditorías, suspensiones masivas y una ley de emergencia, miles 
 materia: "Discapacidad"
 fecha: "2026-07-31"
 actualizado: "2026-10-15"
+borrador: "si"
 resumen:
   - El amparo colectivo que ordenaba restituir las pensiones a nivel nacional fue revocado y espera revisión de la Corte Suprema.
   - Mientras tanto, los amparos individuales siguen ganando en distintos juzgados federales del país.
