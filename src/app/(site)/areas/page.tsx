@@ -84,7 +84,7 @@ export default function AreasPage() {
         <PageCta
           eyebrow="Evaluación confidencial"
           title="¿No sabés en qué área entra tu caso?"
-          description="Contanos qué pasó y te decimos qué podés hacer. Te respondemos en un plazo máximo de 24 horas hábiles."
+          description="Contanos qué pasó y compartí la información necesaria para una primera revisión de tu situación."
           buttonHref="/evaluacion"
           buttonLabel="Contar mi caso"
         />
