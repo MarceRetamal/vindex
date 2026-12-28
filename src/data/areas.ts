@@ -297,7 +297,7 @@ export const AREAS: Area[] = [
       'Amparos contra obras sociales, prepagas e IOMA, y por pensiones y prestaciones de discapacidad. También cuando la sentencia no se cumple.',
     h1: 'Amparos de salud, discapacidad e IOMA',
     intro:
-      'Cuando una obra social, una prepaga, IOMA o el Estado niega o demora una prestación de salud o de discapacidad, el amparo es la vía rápida. También actuamos cuando hay sentencia y no se cumple.',
+      'Cuando una obra social, una prepaga, IOMA o un organismo estatal niega o demora una prestación de salud o discapacidad, puede ser necesario evaluar un reclamo administrativo o judicial. La vía adecuada depende de la prestación, la documentación, los plazos y la urgencia. También pueden existir medidas para procurar el cumplimiento de una sentencia.',
     cardTitle: 'Amparos de salud y discapacidad',
     cardText: 'Obras sociales, prepagas, IOMA, pensiones y prestaciones por discapacidad.',
     tags: ['Amparo de salud', 'IOMA', 'Discapacidad', 'Sentencia incumplida'],
