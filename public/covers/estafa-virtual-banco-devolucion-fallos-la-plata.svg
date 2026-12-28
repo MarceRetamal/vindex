@@ -1,18 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Estafa virtual y devolución del banco">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Estafa virtual: teléfono, tarjeta y seguridad bancaria">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101622"/><stop offset="1" stop-color="#07090C"/></linearGradient>
-<radialGradient id="glow" cx="75%" cy="25%" r="60%"><stop offset="0" stop-color="#C7CCD3" stop-opacity="0.25"/><stop offset="1" stop-color="#C7CCD3" stop-opacity="0"/></radialGradient>
-<pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#C9CED6" stroke-opacity="0.06"/></pattern>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#202A33"/><stop offset=".48" stop-color="#111820"/><stop offset="1" stop-color="#080B10"/></linearGradient>
+<linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#303A43"/><stop offset="1" stop-color="#090D12"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#72552E"/><stop offset=".3" stop-color="#D5B779"/><stop offset=".52" stop-color="#F1DDAA"/><stop offset=".78" stop-color="#9A7440"/><stop offset="1" stop-color="#E1C58A"/></linearGradient>
+<linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#52616E"/><stop offset=".5" stop-color="#D6D9D6"/><stop offset="1" stop-color="#67747F"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0ECE2"/><stop offset="1" stop-color="#BFC0BA"/></linearGradient>
+<radialGradient id="light" cx="72%" cy="28%" r="70%"><stop offset="0" stop-color="#B08D57" stop-opacity=".32"/><stop offset=".5" stop-color="#74828D" stop-opacity=".11"/><stop offset="1" stop-color="#080B10" stop-opacity="0"/></radialGradient>
+<radialGradient id="vignette" cx="50%" cy="45%" r="78%"><stop offset=".55" stop-color="#020508" stop-opacity="0"/><stop offset="1" stop-color="#020508" stop-opacity=".62"/></radialGradient>
+<pattern id="grain" width="70" height="70" patternUnits="userSpaceOnUse"><circle cx="8" cy="13" r="1" fill="#FFF" opacity=".11"/><circle cx="55" cy="42" r="1" fill="#FFF" opacity=".08"/><circle cx="27" cy="61" r="1" fill="#FFF" opacity=".07"/></pattern>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="12"/><feOffset dy="13" dx="2" result="o"/><feComponentTransfer><feFuncA type="linear" slope=".45"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <rect width="1200" height="630" fill="url(#bg)"/>
-<rect width="1200" height="630" fill="url(#grid)"/>
-<rect width="1200" height="630" fill="url(#glow)"/>
-<g fill="none" stroke="#C9CED6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-<rect x="430" y="130" width="200" height="360" rx="32"/>
-<path d="M500 165h60"/>
-<circle cx="530" cy="455" r="10"/>
-<path d="M770 190l115 40v88c0 82-50 128-115 150-65-22-115-68-115-150v-88z" stroke="#C7CCD3"/>
-<path d="M715 330l38 38 76-86" stroke="#C7CCD3"/>
-</g>
-<text x="64" y="574" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="8" fill="#C9CED6" fill-opacity="0.55">VINDEX LEGAL</text>
+<rect width="1200" height="630" fill="url(#light)"/>
+<g opacity=".28"><ellipse cx="865" cy="210" rx="250" ry="120" fill="#B08D57"/><ellipse cx="220" cy="190" rx="180" ry="105" fill="#8293A0"/></g>
+
+<path d="M0 500Q420 475 1200 500V630H0Z" fill="url(#desk)"/>
+<g fill="none" stroke="#8DABC0" stroke-opacity=".33" stroke-width="3"><path d="M80 180L250 110L400 180L520 100M720 120L900 185L1100 90M120 260L300 220L450 275M740 255L900 300L1080 235"/><circle cx="250" cy="110" r="8" fill="#B08D57"/><circle cx="900" cy="185" r="8" fill="#B08D57"/></g>
+<g filter="url(#shadow)" transform="rotate(-8 600 340)"><rect x="470" y="100" width="280" height="430" rx="40" fill="#0D1218" stroke="#A5ADB3" stroke-width="8"/><rect x="492" y="135" width="236" height="350" rx="24" fill="#202A34"/><rect x="570" y="114" width="82" height="8" rx="4" fill="#747D84"/><path d="M530 220H690M530 255H675" stroke="#B9C0C1" stroke-width="7" stroke-linecap="round" opacity=".75"/><rect x="535" y="300" width="150" height="90" rx="12" fill="#151B22" stroke="#B08D57" stroke-width="4"/><path d="M555 330H665M555 355H630" stroke="#B08D57" stroke-width="6" stroke-linecap="round"/></g>
+<g filter="url(#shadow)" transform="rotate(13 875 400)"><rect x="805" y="365" width="260" height="155" rx="18" fill="url(#silver)" stroke="#E6E9E9" stroke-width="3"/><path d="M805 405H1065" stroke="#737E86" stroke-width="26" opacity=".75"/><rect x="840" y="455" width="50" height="34" rx="6" fill="#B08D57"/></g>
+<g transform="translate(250 365)" filter="url(#shadow)"><rect x="0" y="70" width="120" height="105" rx="18" fill="url(#gold)"/><path d="M25 72V40Q25 0 60 0Q95 0 95 40V72" fill="none" stroke="#D9C69E" stroke-width="15"/><circle cx="60" cy="115" r="12" fill="#20262D"/><path d="M60 126V148" stroke="#20262D" stroke-width="9"/></g>
+<rect width="1200" height="630" fill="url(#grain)" opacity=".38"/>
+<rect width="1200" height="630" fill="url(#vignette)"/>
+<path d="M64 570H190" stroke="url(#gold)" stroke-width="3" opacity=".85"/>
+<text x="64" y="602" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="6" fill="#D5C7A7" fill-opacity=".78">VINDEX LEGAL</text>
 </svg>
