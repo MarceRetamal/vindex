@@ -52,7 +52,7 @@ export default function DireccionPage() {
       <PageIntro
         eyebrow="Dirección del Estudio"
         title="Quién responde por cada caso."
-        description="VINDEX LEGAL no es una firma anónima: cada caso es evaluado y dirigido por el Dr. Marcelo F. Retamal, abogado egresado de la Universidad Nacional de La Plata."
+        description="VINDEX LEGAL es dirigido por el Dr. Marcelo F. Retamal, abogado egresado de la Universidad Nacional de La Plata."
       />
 
       <div className="mt-10 md:mt-14">
@@ -77,9 +77,7 @@ export default function DireccionPage() {
             <dl className="border-b border-[var(--line)]">
               {[
                 ['Formación', `Abogado, ${credentials.university}`],
-                ['Matrícula', 'Colegio de Abogados de La Plata, T° LXVI F° 263'],
-                ['Fuero federal', 'Matrícula habilitante'],
-                ['Cobertura', 'Toda la Provincia de Buenos Aires'],
+                ['Ámbito de actuación', 'La Plata y la Provincia de Buenos Aires'],
               ].map(([t, v]) => (
                 <div key={t} className="grid gap-1 border-t border-[var(--line)] py-5 first:border-t-0 first:pt-0 sm:grid-cols-[11rem_1fr] sm:gap-8">
                   <dt className="t-index uppercase sm:pt-1">{t}</dt>
@@ -94,9 +92,9 @@ export default function DireccionPage() {
           <SectionTitle className="mb-5">Cómo trabaja</SectionTitle>
           <FadeIn delay={0.05}>
             <p className={parrafo}>
-              Cada consulta la lee y la evalúa personalmente el Dr. Retamal, sin intermediarios. Antes de proponer
-              cualquier medida, se reconstruye qué pasó, qué documentación existe y qué plazos están corriendo. Recién
-              entonces se define la vía: negociación, reclamo administrativo o juicio. El método está explicado en{' '}
+              La intervención comienza con la revisión de los hechos, la documentación disponible, los plazos y la
+              competencia. Con esa información se analizan las alternativas posibles — negociación, reclamo
+              administrativo o proceso judicial — y se explica qué alcance puede tener cada una. El método está explicado en{' '}
               <Link href="/criterio" className={enlace}>
                 Criterio
               </Link>{' '}
@@ -113,12 +111,13 @@ export default function DireccionPage() {
           <SectionTitle className="mb-5">Dónde actúa</SectionTitle>
           <FadeIn delay={0.05}>
             <p className={parrafo}>
-              El estudio actúa ante los tribunales de toda la Provincia de Buenos Aires. Las
-              consultas se reciben por el{' '}
+              El estudio recibe consultas de La Plata y de otras localidades de la Provincia de Buenos Aires.
+              La posibilidad de intervenir se determina según la materia, la competencia y las condiciones del caso.
+              Las consultas se reciben por el{' '}
               <Link href="/evaluacion" className={enlace}>
                 formulario de evaluación
               </Link>{' '}
-              o por WhatsApp, con respuesta dentro de las 24 horas hábiles.
+              o por WhatsApp.
             </p>
           </FadeIn>
         </div>
@@ -155,7 +154,7 @@ export default function DireccionPage() {
                 tips
               </Link>{' '}
               explican situaciones concretas de familia, trabajo, salud y discapacidad, accidentes, sucesiones y
-              defensa penal, con las normas vigentes y la fecha de su última actualización.
+              defensa penal, con referencias normativas y la fecha de actualización disponible.
             </p>
             <LinkList items={notasDestacadas} className="mt-6 space-y-3" />
           </FadeIn>
@@ -164,8 +163,8 @@ export default function DireccionPage() {
 
       <div className="mt-12 md:mt-16">
         <PageCta
-          title="Un caso mal dirigido no se corrige con una mejor estrategia después."
-          description="Se decide ahora, con quién lo confía."
+          title="Antes de avanzar, conviene entender el caso."
+          description="Compartí la información inicial para que podamos revisar el tema y sus próximos pasos."
           buttonHref="/evaluacion"
           buttonLabel="Solicitar Evaluación del Caso"
         />
