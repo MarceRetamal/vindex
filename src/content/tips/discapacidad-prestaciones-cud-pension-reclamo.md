@@ -5,7 +5,6 @@ descripcion: "Qué reunir y qué reclamar cuando te niegan o demoran prestacione
 categoria: "Amparos"
 fecha: "2026-10-07"
 actualizado: "2026-10-07"
-nota_pilar: "pension-discapacidad-andis-suspendida-amparo"
 borrador: "no"
 resumen:
   - Juntá el CUD, los informes médicos y el número y la fecha de cada trámite.
@@ -32,4 +31,4 @@ Cuando hay una negativa, una demora excesiva o una suspensión que afecta tu sal
 
 Si ya hay sentencia a tu favor y no se cumple, se puede pedir al juzgado que intime y fije multas por cada día de demora. Los pasos están en [qué hacer cuando la sentencia de amparo no se cumple](/tips/sentencia-de-amparo-no-se-cumple).
 
-Para el caso de pensiones suspendidas, leé también [esta guía](/blog/pension-discapacidad-andis-suspendida-amparo). Si querés que analicemos tu situación, [contanos tu caso](/evaluacion).
+Si se trata de una pensión ya otorgada que fue suspendida, hay que revisar el acto, su notificación y los motivos de la medida: no es el mismo supuesto que una solicitud nueva demorada. [Contanos tu caso](/evaluacion).
