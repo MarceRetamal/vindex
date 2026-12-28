@@ -3,9 +3,7 @@ import { Button } from '@/components/ui/Button'
 import { Eyebrow } from '@/components/ui/Eyebrow'
 import { Section } from '@/components/ui/Section'
 import { HORARIO } from '@/data/evaluador'
-import { redesSociales } from '@/data/site'
 
-const perfilGoogle = redesSociales.find((red) => red.red === 'google')?.href
 const horario = HORARIO.texto.charAt(0).toUpperCase() + HORARIO.texto.slice(1)
 
 const datos = [
@@ -75,11 +73,6 @@ export function Authority() {
                 <Button href="/direccion" variant="secondary">
                   Conocer al director
                 </Button>
-                {perfilGoogle ? (
-                  <Button href={perfilGoogle} variant="secondary" external>
-                    Ver reseñas en Google
-                  </Button>
-                ) : null}
               </div>
             </div>
           </div>
