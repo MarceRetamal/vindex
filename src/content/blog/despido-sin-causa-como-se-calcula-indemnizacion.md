@@ -1,63 +1,87 @@
 ---
-titulo: "Despido sin causa: cómo se calcula la indemnización (guía actualizada)"
+titulo: "Despido sin causa: cómo se calcula la indemnización"
 titulo_seo: "Indemnización por despido sin causa: cálculo"
-descripcion: "Rubros de la indemnización por despido sin causa tras la reforma laboral: antigüedad, preaviso, integración, SAC y vacaciones."
-copete: "La reforma laboral de 2024 eliminó varias multas, pero la indemnización por antigüedad sigue plenamente vigente. Cómo se calcula cada rubro y qué pasos dar antes de reclamar."
+descripcion: "Qué rubros pueden integrar la liquidación por despido sin causa y cómo inciden las reformas laborales de 2024 y 2026."
+copete: "La indemnización por antigüedad sigue prevista en la LCT, pero la Ley 27.802 modificó la base de cálculo y el preaviso. Qué revisar antes de aceptar una liquidación."
 materia: "Laboral"
 fecha: "2026-07-31"
-actualizado: "2026-07-31"
+actualizado: "2026-12-27"
+borrador: "no"
 resumen:
-  - La reforma laboral no eliminó la indemnización por antigüedad: sigue plenamente vigente en el artículo 245 de la LCT.
-  - Lo que desapareció fueron las multas agravadas por trabajo no registrado, no el derecho a la indemnización de base.
-  - Los créditos laborales prescriben a los dos años: reclamar tarde puede significar perder el derecho.
+  - La Ley 27.802 modificó en 2026 el artículo 245 de la LCT: definió qué conceptos integran la base salarial y estableció un tope legal vinculado al convenio colectivo.
+  - El preaviso a cargo del empleador es de un mes hasta cinco años de antigüedad y de dos meses cuando la supera; durante el período de prueba no es exigible.
+  - La liquidación depende de la fecha de extinción, la modalidad contractual, el convenio aplicable y los conceptos adeudados.
 ---
 
-Desde la reforma laboral de 2024 circula mucha confusión: hay quien cree que "ya no hay más indemnización" y quien sigue calculando multas que ya no existen. Ninguna de las dos cosas es cierta. Esta guía explica qué rubros integran hoy la indemnización por despido sin causa de un trabajador registrado, cómo se calcula cada uno, qué cambió efectivamente con la reforma y qué pasos dar antes de reclamar.
+Un despido sin causa no se calcula aplicando una fórmula aislada. Hay que revisar la fecha de ingreso y de extinción, la remuneración, el convenio colectivo, el período de prueba y todos los conceptos pendientes. Además, la normativa cambió: la Ley 27.742 modificó distintos aspectos del régimen en 2024 y la Ley 27.802 volvió a modificar, entre otros, los artículos 231 y 245 de la Ley de Contrato de Trabajo en marzo de 2026.
 
-!! La doctrina "Vizzoti" de la Corte Suprema impide que el tope convencional reduzca la base de cálculo en más de un tercio.
+!! No uses una calculadora o una liquidación anterior sin comprobar qué texto legal corresponde a la fecha en que terminó la relación laboral.
 
-## Lo primero: la indemnización por despido sigue plenamente vigente
+## Indemnización por antigüedad: artículo 245 de la LCT
 
-La reforma (Ley 27.742, "Ley Bases") **no eliminó la indemnización por antigüedad** del artículo 245 de la Ley de Contrato de Trabajo. Lo que sí eliminó, principalmente, fueron las **multas e indemnizaciones agravadas** vinculadas al empleo no registrado o mal registrado y a la falta de entrega de certificados, que en la práctica anterior podían duplicar o triplicar un reclamo. También habilitó que los convenios colectivos reemplacen el régimen indemnizatorio por un **fondo de cese laboral** — pero eso solo aplica si el convenio de su actividad efectivamente lo adoptó; si no, rige el régimen general que explicamos acá.
+Cuando el empleador despide sin justa causa y ya transcurrió el período de prueba, el artículo 245 establece una indemnización equivalente a un mes de sueldo por cada año de servicio o fracción mayor de tres meses.
 
-## Los rubros, uno por uno
+La Ley 27.802, publicada el 6 de marzo de 2026, precisó la base de cálculo. Se toma la mejor remuneración mensual, normal y habitual devengada durante el último año o durante el tiempo trabajado si fue menor. Para este cálculo:
 
-- **Indemnización por antigüedad (art. 245 LCT).** Es el rubro central: un mes de sueldo por cada año de servicio o fracción mayor a tres meses. La base de cálculo es la *mejor remuneración mensual, normal y habitual* del último año (o del tiempo trabajado, si es menor). Existe un tope según el convenio colectivo aplicable, pero la Corte Suprema fijó hace años un piso de protección: la base no puede reducirse por el tope en más de un tercio (doctrina del caso "Vizzoti"). Si su sueldo supera holgadamente los promedios de convenio, este punto puede cambiar mucho el número final y requiere cálculo fino.
+- Se consideran los conceptos remuneratorios devengados y pagados en cada mes calendario. El texto excluye conceptos no mensuales, como el sueldo anual complementario, las vacaciones y los premios que no se pagan mensualmente.
+- Se considera habitual el concepto que se devengó al menos seis meses durante el último año calendario.
+- Para conceptos variables —por ejemplo, comisiones u horas extras— se utiliza el promedio de los últimos seis meses o el del último año, si resulta más favorable al trabajador.
+- La base no puede exceder el equivalente a tres veces el salario mensual promedio del convenio colectivo aplicable, calculado para la jornada legal o convencional y sin incluir antigüedad.
 
-- **Indemnización sustitutiva de preaviso.** Si el empleador despide sin avisar con la antelación legal (un mes con antigüedad de hasta cinco años, dos meses si es mayor; quince días durante el período de prueba), debe pagar los sueldos equivalentes a ese plazo no otorgado.
+La aplicación del tope y la discusión sobre su constitucionalidad pueden depender de las circunstancias del caso. No corresponde presentar la doctrina judicial anterior como una garantía automática de que el tope nunca puede reducir la base en más de un tercio: ese análisis requiere revisar la norma vigente, el convenio aplicable y los hechos.
 
-- **Integración del mes de despido.** Si el despido no coincide con el último día del mes, corresponden además los días que faltan para completarlo.
+## Preaviso: artículo 231
 
-- **Aguinaldo (SAC) proporcional**, por la parte del semestre trabajada, más su incidencia sobre el preaviso y la integración.
+Según el texto vigente del artículo 231, cuando el empleador decide extinguir el contrato debe dar:
 
-- **Vacaciones proporcionales no gozadas**, calculadas según los días que correspondan por antigüedad y la fracción del año trabajada.
+- Un mes de preaviso si la antigüedad no supera los cinco años.
+- Dos meses si la antigüedad es mayor a cinco años.
 
-- **Salarios adeudados**: días trabajados del último mes, horas extras impagas, y todo concepto pendiente.
+La Ley 27.802 eliminó la obligación de preavisar cuando la extinción ocurre durante el período de prueba. Si el preaviso era exigible y no se otorgó —o se otorgó por un plazo insuficiente—, el artículo 232 prevé la indemnización sustitutiva correspondiente.
 
-## Un ejemplo simple del esqueleto del cálculo
+Por eso es incorrecto seguir calculando automáticamente quince días de preaviso durante el período de prueba: esa regla dejó de estar en el artículo 231 con la reforma de 2026.
 
-Un trabajador con 4 años y 6 meses de antigüedad, despedido sin causa y sin preaviso a mitad de mes: le corresponden 5 períodos de antigüedad (los 4 años más la fracción que supera los 3 meses), un mes de preaviso con su SAC, la integración del mes con su SAC, el aguinaldo proporcional del semestre y las vacaciones proporcionales. El número exacto depende de cuál fue su mejor remuneración normal y habitual y del convenio aplicable — por eso dos casos con el mismo sueldo de bolsillo pueden arrojar indemnizaciones distintas.
+## Período de prueba: artículo 92 bis
 
-## Qué cambió (y qué no) con la reforma
+La Ley 27.742 estableció un período de prueba de seis meses para los contratos por tiempo indeterminado y permitió que los convenios colectivos lo amplíen:
 
-- **Ya no rigen** las indemnizaciones agravadas por empleo no registrado de la Ley 24.013, ni los incrementos de la Ley 25.323, ni la multa por falta de entrega del certificado de trabajo. Los reclamos iniciados hoy no pueden apoyarse en esos rubros.
+- Hasta ocho meses en empresas que tengan entre seis y cien trabajadores.
+- Hasta un año en empresas de hasta cinco trabajadores.
 
-- **El período de prueba se amplió** (seis meses como regla, con posibilidad de extensión por convenio según el tamaño de la empresa). Durante ese período, el despido no genera indemnización por antigüedad, aunque sí preaviso de quince días.
+Durante el período de prueba cualquiera de las partes puede extinguir la relación sin expresión de causa y, en los términos del artículo 92 bis, sin indemnización por esa extinción. El empleador debe haber registrado correctamente la relación desde el inicio; el uso abusivo o la contratación sucesiva de personas para cubrir el mismo puesto puede hacer perder la posibilidad de invocar el período de prueba.
 
-- **Siguen intactos**: la indemnización por antigüedad, el preaviso, la integración, el SAC, las vacaciones proporcionales, y las protecciones agravadas por despidos discriminatorios o durante embarazo y matrimonio.
+La fecha de ingreso, el tamaño de la empresa, el convenio colectivo y la eventual existencia de un uso abusivo deben verificarse antes de concluir que el período de prueba era válido.
 
-- **El trabajo no registrado sigue generando derechos.** Que hayan desaparecido las multas no significa que el empleo "en negro" quede sin consecuencias: la relación puede probarse por otros medios y la indemnización se calcula sobre la remuneración real, no sobre la declarada.
+## Otros conceptos que deben revisarse
 
-## Los pasos correctos antes de reclamar
+Según las circunstancias pueden corresponder, además de la indemnización por antigüedad y el preaviso cuando sea exigible:
 
-1. **No firme nada que no entienda**, en especial acuerdos de desvinculación o recibos "por saldo total". Pida llevarse copia y consultarla: es su derecho.
+- Salarios devengados y no pagados.
+- Aguinaldo proporcional.
+- Vacaciones no gozadas y su liquidación proporcional.
+- Integración del mes de despido, cuando corresponda conforme al artículo 233.
+- Diferencias salariales, horas extras u otros rubros pendientes.
 
-2. **Guarde todo**: recibos de sueldo, telegramas, mensajes con superiores, registros horarios. La prueba del vínculo y del salario real es la mitad del caso.
+No todos los conceptos se aplican en todos los casos. La liquidación debe distinguir la indemnización por extinción de los créditos que ya se habían devengado durante la relación laboral.
 
-3. **Intime por telegrama laboral.** El trabajador cuenta con el telegrama gratuito (Ley 23.789) para intimar el pago de la liquidación o aclarar la situación laboral. Su redacción no es un detalle: un telegrama mal planteado puede debilitar el reclamo posterior, por eso conviene redactarlo con asesoramiento.
+## Trabajo no registrado o mal registrado
 
-4. **No deje pasar el tiempo.** Los créditos laborales prescriben a los dos años. Parece mucho; entre intentos de arreglo y esperas, se va rápido.
+La falta de registración no elimina los derechos derivados de una relación laboral. El vínculo, la fecha de ingreso, las tareas y la remuneración real pueden acreditarse por distintos medios: transferencias, mensajes, correos, registros de horarios, documentación de la empresa y testigos.
+
+Las reformas de 2024 modificaron el régimen de multas e incrementos que se utilizaba para ciertos incumplimientos registrales. No debe copiarse sin revisión una liquidación armada con normas anteriores ni concluir que todos los reclamos por trabajo no registrado quedaron extinguidos. La fecha de los hechos, las normas transitorias y los rubros reclamados son determinantes.
+
+## Qué documentación conviene reunir
+
+1. Recibos de sueldo y comprobantes de pagos, incluidos los conceptos cobrados fuera de recibo.
+2. Telegramas, cartas documento, comunicaciones de despido y acuerdos que se hayan presentado para firmar.
+3. Fecha real de ingreso, fecha de extinción, tareas, categoría y jornada.
+4. Datos del convenio colectivo aplicable y, si corresponde, información sobre el tamaño de la empresa.
+5. Comprobantes de vacaciones, aguinaldo, horas extras y otros pagos pendientes.
+
+No firmes una renuncia, un acuerdo o un recibo por liquidación final sin comprender su alcance. La redacción y el momento de una comunicación laboral pueden afectar el reclamo posterior.
 
 ## En resumen
 
-El despido sin causa sigue teniendo un costo legal claro y calculable; lo que cambió es el mapa de rubros, y calcular con el mapa viejo lleva a reclamar mal — por exceso o por defecto. Si lo despidieron o le proponen firmar una desvinculación en La Plata o en la Provincia de Buenos Aires, puede solicitar una [evaluación confidencial del caso](/evaluacion) con su documentación para conocer el cálculo concreto de su liquidación antes de tomar cualquier decisión.
+La indemnización por despido sin causa continúa prevista en el artículo 245 de la LCT, pero su cálculo y el preaviso deben revisarse con las reformas vigentes. La Ley 27.802 modificó la base de cálculo del artículo 245 y el régimen de preaviso del artículo 231. La fecha de extinción y las características del vínculo determinan qué reglas corresponden.
+
+Podés contarnos tu situación y adjuntar la información inicial mediante la [evaluación del caso](/evaluacion). La revisión debe considerar la documentación y las circunstancias concretas; este artículo es informativo y no reemplaza el análisis profesional.
