@@ -26,7 +26,7 @@ export function Footer() {
             </div>
 
             <p className="max-w-md text-[15px] leading-7 text-[var(--text-secondary)] md:text-base">
-              Estudio jurídico. Intervenimos en toda la Provincia de Buenos Aires.
+              Estudio jurídico en La Plata. Recibimos consultas de toda la Provincia de Buenos Aires.
             </p>
 
             <address className="space-y-1 text-[13px] not-italic leading-6 text-[var(--text-muted)]">
