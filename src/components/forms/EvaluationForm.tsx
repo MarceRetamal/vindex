@@ -37,7 +37,7 @@ const formSchema = z.object({
   name: z.string().min(LIMITES.nombreMin, 'Escribí tu nombre.').max(LIMITES.nombreMax, 'Es demasiado largo.'),
   phone: z
     .string()
-    .min(LIMITES.telefonoMin, 'Dejanos un teléfono para poder llamarte.')
+    .min(LIMITES.telefonoMin, 'Dejanos un teléfono de contacto.')
     .max(LIMITES.telefonoMax, 'Es demasiado largo.'),
   email: z.union([z.literal(''), z.string().email('El email no es válido.').max(LIMITES.emailMax, 'Es demasiado largo.')]),
   localidad: z.string().max(LIMITES.localidadMax, 'Es demasiado largo.').optional(),
@@ -46,7 +46,7 @@ const formSchema = z.object({
   message: z
     .string()
     .min(LIMITES.mensajeMin, 'Contanos un poco más para poder orientarte.')
-    .max(LIMITES.mensajeMax, `Máximo ${LIMITES.mensajeMax} caracteres. Podés darnos más detalle cuando te llamemos.`),
+    .max(LIMITES.mensajeMax, `Máximo ${LIMITES.mensajeMax} caracteres. Podés ampliar el detalle antes de enviar.`),
   website: z.string().optional(),
 })
 
@@ -346,7 +346,7 @@ export function EvaluationForm() {
               <Link href="/politica-de-privacidad" className="underline underline-offset-4 hover:text-white">
                 Política de Privacidad
               </Link>
-              ). Respuesta en un plazo máximo de 24 horas hábiles.
+              ). La información se utiliza para recibir y revisar la consulta y, si hace falta, ampliar los datos de contacto.
             </p>
           </div>
 
