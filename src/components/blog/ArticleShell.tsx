@@ -115,8 +115,7 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
         <TableOfContentsDesktop headings={nota.headings} />
       </div>
 
-      <FadeIn>
-        <div className="mt-8 flex w-full max-w-[840px] flex-wrap items-center gap-x-6 gap-y-3">
+      <div className="mt-8 flex w-full max-w-[840px] flex-wrap items-center gap-x-6 gap-y-3">
           <TrackedLink
             href={`https://wa.me/?text=${encodeURIComponent(`${nota.titulo} ${urlNota}`)}`}
             evento="share"
@@ -126,11 +125,9 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
           >
             Compartir por WhatsApp
           </TrackedLink>
-        </div>
-      </FadeIn>
+      </div>
 
       {servicio || tips.length > 0 || relacionadas.length > 0 ? (
-        <FadeIn>
           <aside className="mt-10 w-full max-w-[840px] space-y-8" aria-label="Contenido relacionado">
             {servicio ? (
               <div>
@@ -167,17 +164,14 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
               </div>
             ) : null}
           </aside>
-        </FadeIn>
       ) : null}
 
-      <FadeIn>
-        <p className="mt-8 w-full max-w-[840px] text-[12.5px] leading-relaxed text-[var(--text-muted)]">
+      <p className="mt-8 w-full max-w-[840px] text-[12.5px] leading-relaxed text-[var(--text-muted)]">
           Este artículo tiene fines exclusivamente informativos y de divulgación general. No constituye asesoramiento
           jurídico ni genera relación profesional. La normativa, la jurisprudencia y los valores mencionados
           corresponden a la fecha de última actualización y pueden variar. Ante un caso concreto, consulte con un
           abogado matriculado.
-        </p>
-      </FadeIn>
+      </p>
 
       <div className="mt-10 md:mt-14">
         <PageCta
@@ -186,6 +180,7 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
           description="Contanos qué pasó y te indicamos qué alternativas podés considerar para tu situación."
           buttonHref="/evaluacion"
           buttonLabel="Contar mi caso"
+          reveal={false}
         />
       </div>
     </PageShell>
