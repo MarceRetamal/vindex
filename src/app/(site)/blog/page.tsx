@@ -37,7 +37,7 @@ export default function BlogPage() {
         {notas.length === 0 ? (
           <EmptyState
             title="Estamos preparando las primeras guías."
-            description="Mientras tanto, podés contarnos tu caso y te respondemos en un plazo máximo de 24 horas hábiles."
+            description="Mientras tanto, podés compartir información inicial mediante el formulario de consulta."
           />
         ) : (
           <StaggerFadeIn stagger={0.1}>
