@@ -16,97 +16,96 @@ export const metadata: Metadata = buildMetadata({
 const sections = [
   {
     num: '01',
-    title: 'Introducción y Responsable del Tratamiento',
+    title: 'Responsable y alcance',
     content: [
-      'VINDEX LEGAL | Estrategia Jurídica (en adelante, "VINDEX LEGAL", "nosotros" o "el Estudio") es un estudio jurídico con sede en La Plata, Provincia de Buenos Aires, República Argentina, que presta servicios de asesoramiento, representación y estrategia legal.',
-      'La presente Política de Privacidad describe cómo recopilamos, utilizamos, almacenamos, protegemos y compartimos la información personal de quienes interactúan con nuestros canales de comunicación, incluyendo el sitio web vindexlegal.com.ar, el canal de WhatsApp Business y cualquier otro medio digital habilitado por el Estudio.',
-      'VINDEX LEGAL actúa como Responsable del Tratamiento de los datos personales en los términos de la Ley N° 25.326 de Protección de los Datos Personales de la República Argentina y la normativa complementaria aplicable.',
+      'Esta política describe el tratamiento de datos personales realizado a través del sitio vindexlegal.com.ar y de los canales de contacto que allí se ofrecen. El responsable del tratamiento de los datos recibidos por este sitio es el Dr. Marcelo F. Retamal, abogado y director de VINDEX LEGAL, estudio jurídico con actividad en La Plata, Provincia de Buenos Aires, Argentina.',
+      'La información se trata conforme a la Ley 25.326 de Protección de los Datos Personales y las normas que resulten aplicables. Para consultas sobre privacidad o para ejercer derechos, el canal de contacto es info@vindexlegal.com.ar.',
     ],
   },
   {
     num: '02',
-    title: 'Datos que Recopilamos',
+    title: 'Datos que pueden recopilarse',
     content: [
-      'En función del canal de comunicación utilizado y la naturaleza de la consulta, podemos recopilar las siguientes categorías de datos personales: datos de identificación (nombre completo, DNI/CUIT), datos de contacto (teléfono, correo electrónico, domicilio), registros de comunicaciones (mensajes de WhatsApp, correos), datos jurídicos vinculados a la situación legal del consultante, y datos técnicos (IP, dispositivo, navegador, cookies).',
-      'Nadie está obligado a proporcionar datos sensibles (art. 7, Ley N° 25.326). En consultas sobre salud, discapacidad o cobertura médica, el consultante puede incluir voluntariamente información de salud necesaria para evaluar su caso. Esa información se trata con reserva, amparada por el secreto profesional, y se usa con el único fin de analizar y atender la consulta.',
+      'Cuando se utiliza el formulario del sitio, se solicitan nombre y teléfono como datos obligatorios. También pueden proporcionarse, de manera opcional, correo electrónico y localidad. El formulario registra el área de consulta, la urgencia indicada y una descripción escrita por quien consulta.',
+      'El sitio y sus proveedores de infraestructura pueden procesar datos técnicos necesarios para prestar y proteger el servicio, como dirección IP, información del navegador y dispositivo, identificadores de seguridad y datos vinculados a la verificación antiabuso de Cloudflare Turnstile.',
+      'Si una persona contacta directamente por teléfono, correo electrónico o WhatsApp, también pueden tratarse los datos y el contenido que decida compartir por ese canal. Se recomienda no enviar datos sensibles de terceros ni documentación que no sea necesaria para explicar la consulta inicial.',
     ],
   },
   {
     num: '03',
-    title: 'Finalidades del Tratamiento',
+    title: 'Finalidades',
     content: [
-      'Los datos personales recopilados son utilizados exclusivamente para las siguientes finalidades: gestionar y responder consultas jurídicas recibidas por cualquier canal habilitado; prestar los servicios legales contratados y administrar la relación cliente-estudio; enviar comunicaciones relacionadas con el estado de expedientes, plazos procesales y novedades del caso; atender consultas a través del canal de WhatsApp Business, incluidas respuestas automáticas de carácter orientativo e informativo; y cumplir obligaciones legales, reglamentarias y deontológicas aplicables al ejercicio de la abogacía en la Provincia de Buenos Aires (Ley N° 5.177 y normativa del CAJLP).',
+      'Los datos se utilizan para recibir, organizar y revisar consultas; contactar a la persona cuando sea necesario ampliar información; evaluar si el asunto se encuentra dentro de las áreas y posibilidades de intervención del estudio; y, cuando se encomienda un servicio, gestionar la relación profesional y las actuaciones correspondientes.',
+      'También pueden utilizarse datos técnicos para mantener el funcionamiento del sitio, prevenir envíos automatizados o abusivos, proteger los formularios y obtener estadísticas generales de uso.',
     ],
   },
   {
     num: '04',
-    title: 'Canal de WhatsApp Business',
+    title: 'Formulario, correo y WhatsApp',
     content: [
-      'VINDEX LEGAL utiliza WhatsApp Business API (Meta Platforms, Inc.) como canal oficial de comunicación. Las consultas recibidas por este canal pueden ser respondidas inicialmente por un sistema de respuestas automáticas programadas, que no utiliza inteligencia artificial, para brindar orientación general de carácter informativo y derivar la comunicación al profesional responsable.',
-      'Las respuestas automatizadas tienen carácter meramente orientativo e informativo. No constituyen asesoramiento jurídico, no crean relación abogado-cliente y no reemplazan la consulta profesional personalizada.',
-      'Los mensajes intercambiados a través de WhatsApp están sujetos adicionalmente a la Política de Privacidad de WhatsApp y las condiciones de Meta Platforms, Inc.',
+      'Los datos enviados mediante el formulario se remiten al correo electrónico configurado para recibir consultas del estudio. Si el envío de ese correo falla, el sistema conserva temporalmente en Cloudflare el contenido de la consulta junto con un identificador de referencia, la fecha de recepción y metadatos técnicos del reintento (cantidad de intentos y una descripción acotada del error de entrega). El sistema reintenta el envío periódicamente y elimina el registro cuando el correo se envía correctamente o, como máximo, al cumplirse treinta días desde su almacenamiento.',
+      'Después del envío del formulario, el sistema puede utilizar la API de WhatsApp de Meta para remitir mensajes de notificación al número indicado. La plantilla utilizada incluye el nombre de la persona y una referencia de consulta; el texto libre de la consulta no se incorpora a esos mensajes automáticos.',
+      'Los botones de WhatsApp del sitio abren una conversación con el número configurado. El tratamiento posterior de los mensajes también queda sujeto a las condiciones y políticas del servicio de WhatsApp.',
     ],
   },
   {
     num: '05',
-    title: 'Base Legal del Tratamiento',
+    title: 'Estadísticas y seguridad',
     content: [
-      'El tratamiento de datos personales por parte de VINDEX LEGAL se fundamenta en alguna de las siguientes bases legales: consentimiento del titular, otorgado de forma libre, expresa e informada al iniciar una comunicación; ejecución de un contrato, cuando el tratamiento es necesario para la prestación del servicio jurídico encomendado; obligación legal, cuando el tratamiento resulta exigido por el ordenamiento jurídico aplicable; e interés legítimo, para la gestión interna del Estudio y la mejora de los servicios.',
+      'El sitio utiliza Google Analytics 4 para medir visitas y determinadas interacciones, como clics en enlaces de contacto, el inicio del formulario y el envío de una consulta. Los eventos personalizados pueden incluir el tipo de formulario, el área seleccionada y la categoría de urgencia. La implementación revisada no agrega a esos eventos el nombre, el teléfono, el correo electrónico, la localidad ni el texto libre escrito en el formulario. Google Analytics puede procesar identificadores en línea y datos técnicos conforme a su configuración y políticas.',
+      'Cloudflare presta servicios de alojamiento, seguridad y verificación antiabuso. La dirección IP puede utilizarse para limitar intentos automatizados y verificar solicitudes. Google Analytics puede utilizar cookies y tecnologías similares para distinguir visitas y medir interacciones. El script se carga de forma diferida después de la carga inicial de la página; esta configuración no equivale a un mecanismo de consentimiento previo. La persona puede limitar cookies y tecnologías de seguimiento desde la configuración de su navegador y las opciones que ofrezca Google.',
     ],
   },
   {
     num: '06',
-    title: 'Conservación de los Datos',
+    title: 'Proveedores y destinatarios',
     content: [
-      'Los datos personales serán conservados durante el tiempo estrictamente necesario para cumplir con la finalidad para la que fueron recopilados y, en todo caso, durante los plazos de prescripción legalmente establecidos para las acciones derivadas de la relación jurídica.',
-      'Los datos vinculados a expedientes judiciales o extrajudiciales se conservarán conforme a los plazos previstos por la normativa procesal y las disposiciones deontológicas del Colegio de Abogados de la Provincia de Buenos Aires.',
-      'Las consultas enviadas por el formulario del sitio pueden quedar resguardadas temporalmente en la infraestructura de Cloudflare Inc. si falla su envío por correo electrónico, hasta concretarlo. En cualquier caso, ese resguardo se elimina automáticamente a los treinta días.',
+      'Para operar el sitio y sus canales se utilizan servicios de terceros, entre ellos Cloudflare (infraestructura, seguridad y Turnstile), Google (Analytics), Meta (WhatsApp Business Platform/API) y el proveedor de correo electrónico configurado para recibir consultas. Estos proveedores procesan la información necesaria para prestar sus servicios conforme a sus propias condiciones y políticas.',
+      'Los datos también podrán comunicarse a organismos judiciales o administrativos cuando exista una obligación legal, una orden válida o resulte necesario para una actuación profesional encomendada. No se comercializan datos personales para que terceros los utilicen con fines publicitarios propios.',
     ],
   },
   {
     num: '07',
-    title: 'Compartición con Terceros',
+    title: 'Conservación',
     content: [
-      'VINDEX LEGAL no comercializa ni cede datos personales a terceros con fines comerciales. Los datos podrán ser compartidos únicamente con proveedores tecnológicos que actúan como encargados del tratamiento (plataformas de gestión, servicios en la nube, herramientas de automatización), bajo acuerdos de confidencialidad y seguridad; con organismos judiciales o administrativos cuando sea requerido por mandato legal o resolución judicial; y con peritos, mediadores u otros profesionales intervinientes en el proceso, cuando resulte necesario para la defensa del cliente.',
-      'Los proveedores tecnológicos utilizados incluyen, entre otros: Meta Platforms Inc. (WhatsApp Business API); Google LLC (Google Analytics, medición estadística de visitas mediante cookies, sin el contenido de las consultas ni datos de contacto); Cloudflare Inc. (alojamiento del sitio, protección contra accesos automatizados mediante Turnstile, resguardo temporal de consultas y estadísticas de tráfico) y el proveedor de correo electrónico con el que el Estudio recibe las consultas. Todos ellos operan bajo marcos de protección de datos reconocidos internacionalmente.',
+      'Los correos que contienen consultas se conservan en la cuenta de correo receptora conforme a sus reglas de almacenamiento y a las necesidades de gestión profesional. La documentación de asuntos encomendados puede conservarse durante los plazos que correspondan según la naturaleza del servicio, las obligaciones legales y la defensa de derechos.',
+      'Como se indicó, los datos de consultas que quedan pendientes de entrega por una falla del correo se conservan en Cloudflare por el tiempo necesario para reintentar el envío y se eliminan al entregarse o al cumplirse treinta días, lo que ocurra primero.',
     ],
   },
   {
     num: '08',
-    title: 'Derechos del Titular de los Datos',
+    title: 'Transferencias y servicios internacionales',
     content: [
-      'De conformidad con la Ley N° 25.326 y demás normativa aplicable, el titular de los datos personales tiene derecho a: acceder a qué datos personales trata VINDEX LEGAL y con qué finalidad; rectificar datos inexactos o incompletos; solicitar la cancelación o supresión de datos cuando ya no resulten necesarios; y oponerse al tratamiento de sus datos en determinadas circunstancias. El acceso se responde dentro de los diez días corridos de la solicitud (art. 14, Ley N° 25.326), y la rectificación, actualización o supresión, dentro de los cinco días hábiles (art. 16).',
-      'Para ejercer cualquiera de estos derechos, el titular puede dirigirse a VINDEX LEGAL a través de los medios indicados en la sección de Contacto. La solicitud será atendida dentro de los plazos previstos por la normativa vigente.',
-      'El titular tiene derecho a presentar una reclamación ante la Agencia de Acceso a la Información Pública (AAIP), órgano de control de la Ley N° 25.326 (www.argentina.gob.ar/aaip) si considera que el tratamiento de sus datos vulnera la normativa aplicable.',
+      'Algunos proveedores tecnológicos pueden procesar o alojar información fuera de Argentina. En esos casos, el tratamiento se encuentra sujeto a las condiciones del proveedor y a las reglas aplicables a las transferencias internacionales de datos personales, incluido el artículo 12 de la Ley 25.326. Esta política no supone que todos los proveedores tengan la misma ubicación ni que exista una única modalidad de transferencia.',
     ],
   },
   {
     num: '09',
-    title: 'Seguridad de la Información',
+    title: 'Derechos de las personas',
     content: [
-      'VINDEX LEGAL implementa medidas técnicas y organizativas adecuadas para garantizar la seguridad de los datos personales y prevenir su pérdida, alteración, acceso no autorizado o divulgación indebida.',
-      'No obstante, ningún sistema de transmisión de datos por internet puede garantizar una seguridad absoluta. En caso de detectar una brecha de seguridad que pueda afectar sus datos, VINDEX LEGAL lo comunicará conforme a los procedimientos previstos por la normativa vigente.',
+      'La persona titular puede solicitar acceso a sus datos personales y, cuando corresponda, su rectificación, actualización o supresión, conforme a la Ley 25.326. El derecho de acceso debe responderse dentro de diez días corridos y los pedidos de rectificación, actualización o supresión dentro de cinco días hábiles, en los términos de los artículos 14 y 16 de la ley.',
+      'Para ejercer estos derechos, puede escribirse a info@vindexlegal.com.ar e indicar el pedido y un medio de contacto. La Agencia de Acceso a la Información Pública (AAIP) es el órgano de control de la Ley 25.326 y recibe denuncias y reclamos relacionados con su cumplimiento.',
     ],
   },
   {
     num: '10',
-    title: 'Transferencias Internacionales',
+    title: 'Seguridad',
     content: [
-      'Algunos de nuestros proveedores tecnológicos están ubicados fuera de Argentina. En tales casos, VINDEX LEGAL verifica que dichas transferencias se realicen hacia países o entidades que garanticen un nivel adecuado de protección, o bajo las garantías contractuales previstas por la normativa de protección de datos personales.',
+      'Se aplican medidas técnicas y organizativas destinadas a proteger la información y reducir el riesgo de acceso no autorizado, pérdida o alteración. Ningún medio de transmisión o almacenamiento conectado a internet puede garantizar seguridad absoluta.',
     ],
   },
   {
     num: '11',
-    title: 'Modificaciones a esta Política',
+    title: 'Cambios a esta política',
     content: [
-      'VINDEX LEGAL se reserva el derecho de actualizar la presente Política de Privacidad cuando resulte necesario por cambios normativos, tecnológicos o en los servicios prestados. La versión actualizada estará siempre disponible en esta página con indicación de la fecha de última modificación.',
+      'Esta política puede actualizarse cuando cambien los servicios, los canales de contacto, las prácticas de tratamiento o la normativa aplicable. La fecha y el número de versión que aparecen al comienzo identifican la revisión publicada.',
     ],
   },
   {
     num: '12',
     title: 'Contacto',
     content: [
-      'Para cualquier consulta, solicitud de ejercicio de derechos o comunicación relacionada con el tratamiento de datos personales, puede dirigirse a VINDEX LEGAL a través del formulario de evaluación jurídica disponible en el sitio web o mediante el canal de WhatsApp Business habilitado, o por correo electrónico a info@vindexlegal.com.ar.',
+      'Las consultas relacionadas con privacidad y el ejercicio de derechos pueden enviarse a info@vindexlegal.com.ar.',
     ],
   },
 ]
@@ -126,7 +125,7 @@ export default function PoliticaPrivacidadPage() {
           <div className="mt-6 flex flex-wrap gap-6 text-[13px] font-semibold uppercase tracking-[0.18em] text-[var(--text-muted)]">
             <span>
               Última actualización{' '}
-              <span className="text-[var(--text-secondary)]">Diciembre 2026</span>
+              <span className="text-[var(--text-secondary)]">27 de diciembre de 2026</span>
             </span>
             <span>
               Jurisdicción{' '}
@@ -135,7 +134,7 @@ export default function PoliticaPrivacidadPage() {
               </span>
             </span>
             <span>
-              Versión <span className="text-[var(--text-secondary)]">2.1</span>
+              Versión <span className="text-[var(--text-secondary)]">2.3</span>
             </span>
           </div>
         </div>

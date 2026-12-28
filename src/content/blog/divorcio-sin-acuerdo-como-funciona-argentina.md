@@ -5,7 +5,7 @@ descripcion: "Desde 2015 el divorcio es incausado: nadie puede oponerse. Qué ex
 copete: "La frase 'no te voy a dar el divorcio' sigue funcionando como amenaza — pero jurídicamente está vacía desde hace más de una década. Cómo funciona de verdad, qué se divide y qué no, y el derecho que caduca a los 6 meses."
 materia: "Familia"
 fecha: "2026-07-31"
-actualizado: "2026-07-31"
+actualizado: "2026-12-27"
 resumen:
   - El divorcio es incausado desde 2015: alcanza con la voluntad de uno solo de los cónyuges.
   - El desacuerdo sobre los bienes o los hijos no frena la sentencia de divorcio, que se dicta igual.
@@ -18,7 +18,7 @@ resumen:
 
 ## El divorcio es incausado: no hay culpables que probar
 
-Desde agosto de 2015 no existen las "causales" de divorcio. No hay que probar adulterio, abandono ni injurias; no hay juicio sobre quién arruinó el matrimonio. Basta la voluntad de **uno solo** de los cónyuges (arts. 437 y 438 del Código Civil y Comercial): puede pedirse de común acuerdo o unilateralmente, y el resultado es el mismo. Tampoco hay plazos de espera: no se exige un tiempo mínimo de matrimonio ni una separación previa. Casados hace tres meses o hace treinta años, el derecho a divorciarse es idéntico.
+Desde agosto de 2015 el sistema argentino es de divorcio incausado, conforme al Código Civil y Comercial de la Nación. No existen las antiguas "causales" de divorcio. No hay que probar adulterio, abandono ni injurias; no hay juicio sobre quién arruinó el matrimonio. Basta la voluntad de **uno solo** de los cónyuges (arts. 437 y 438 del [Código Civil y Comercial de la Nación](https://www.argentina.gob.ar/normativa/nacional/ley-26994-235975/actualizacion)): puede pedirse de común acuerdo o unilateralmente, y el resultado es el mismo. Tampoco hay plazos de espera: no se exige un tiempo mínimo de matrimonio ni una separación previa. Casados hace tres meses o hace treinta años, el derecho a divorciarse es idéntico.
 
 Esto tiene una consecuencia que sorprende a muchos consultantes: **la infidelidad no tiene efectos patrimoniales**. Quien fue engañado no recibe "más" en la división de bienes, y quien engañó no pierde nada por eso. El reproche moral quedó fuera del expediente; lo que se discute es solamente cómo se ordenan los efectos de la ruptura.
 
@@ -58,4 +58,4 @@ El divorcio tramita ante la justicia de familia, con patrocinio letrado obligato
 
 ## En resumen
 
-Nadie queda casado contra su voluntad en la Argentina. La discusión real de un divorcio no es "si" sino "cómo": cómo se divide lo ganancial, cómo se organiza la vida de los hijos, y si corresponde una compensación económica — con un reloj de seis meses corriendo desde la sentencia. Si está evaluando divorciarse, o le dijeron que "no le van a dar el divorcio", puede solicitar una [evaluación confidencial del caso](/evaluacion) para conocer su posición concreta antes de dar cualquier paso.
+Nadie queda casado contra su voluntad en la Argentina. La discusión real de un divorcio no es "si" sino "cómo": cómo se divide lo ganancial, cómo se organiza la vida de los hijos, y si corresponde una compensación económica — con un reloj de seis meses corriendo desde la sentencia. Si está evaluando divorciarse, o le dijeron que "no le van a dar el divorcio", puede solicitar una [consulta inicial](/evaluacion) para conocer su posición concreta antes de dar cualquier paso.

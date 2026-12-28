@@ -5,7 +5,7 @@ descripcion: "La ley no fija un porcentaje de cuota alimentaria: cómo la calcul
 copete: "Tres preguntas concentran casi todas las consultas: cuánto, hasta cuándo y qué pasa si no paga. Las tres tienen respuesta legal precisa — y varias desmienten lo que se repite en las charlas de WhatsApp."
 materia: "Familia"
 fecha: "2026-07-31"
-actualizado: "2026-12-25"
+actualizado: "2026-12-27"
 faq:
   - pregunta: "¿Qué porcentaje del sueldo es la cuota alimentaria?"
     respuesta: "Ninguno fijado por ley. Es la pregunta más repetida, y la respuesta honesta es que el Código Civil y Comercial no establece un porcentaje: ni el 20, ni el 30, ni ningún otro número de los que circulan. El juez fija la cuota mirando dos cosas, cuánto necesita el hijo y cuánto puede pagar el obligado, y recién después la expresa de alguna forma."
@@ -41,7 +41,7 @@ Ninguno fijado por ley. Es la pregunta más repetida, y la respuesta honesta es 
 
 Cuando el obligado tiene sueldo en blanco, esa forma suele ser un porcentaje de sus ingresos, porque así la cuota se actualiza sola con cada aumento y se puede descontar directamente del recibo. Pero ese porcentaje es el resultado del cálculo, no su punto de partida: cambia según cuántos hijos hay, sus edades, sus gastos reales y lo que aporta cada progenitor. Dos sueldos iguales pueden terminar en cuotas distintas.
 
-Cuando no hay recibo de sueldo, el porcentaje no sirve, y la cuota se fija como una suma con actualización o con referencia a la Canasta de Crianza del INDEC, como se explica a continuación.
+Cuando no hay recibo de sueldo, el porcentaje puede no ser una referencia adecuada. La cuota puede fijarse como una suma, con un mecanismo de actualización, y la Canasta de Crianza del INDEC puede aportar información estadística complementaria.
 
 ## Cuánto: lo que la ley dice (y lo que no dice)
 
@@ -49,15 +49,15 @@ La ley **no fija un porcentaje**. La cuota se determina en función de dos varia
 
 - **Porcentaje de ingresos.** Cuando el obligado tiene sueldo registrado, los tribunales suelen fijar la cuota como un porcentaje de sus ingresos — con franjas orientativas que varían según la cantidad de hijos y las circunstancias de cada caso; no hay una tabla legal, y quien le prometa un número exacto por teléfono está improvisando.
 
-- **La Canasta de Crianza del INDEC.** Desde 2023 el INDEC publica mensualmente cuánto cuesta criar un hijo según su edad, incluyendo bienes, servicios y el valor del tiempo de cuidado. Los juzgados la usan cada vez más como piso objetivo, especialmente cuando el obligado tiene ingresos informales o los oculta. Es, hoy, la herramienta más poderosa para discutir cuotas con base en datos y no en regateos.
+- **La Canasta de Crianza del INDEC.** Desde 2023 el INDEC publica mensualmente cuánto cuesta criar un hijo según su edad, incluyendo bienes, servicios y el valor del tiempo de cuidado. Puede ser considerada junto con los comprobantes de gastos, la capacidad económica de los progenitores y la distribución de las tareas de cuidado. No es un piso legal obligatorio, no determina por sí sola la cuota y no reemplaza la prueba de las circunstancias particulares.
 
 - **Trabajadores informales o que "no tienen nada".** La falta de recibo de sueldo no libera de la obligación: el nivel de vida visible, los movimientos bancarios y de billeteras virtuales, los vehículos y los viajes permiten presumir capacidad económica. La informalidad complica la prueba; no borra el derecho del hijo.
 
 Un punto de técnica que evita volver a tribunales cada seis meses: la cuota debe pactarse o pedirse **con mecanismo de actualización** (por índice), porque una suma fija en pesos se licúa con la inflación y condena a renegociar permanentemente.
 
-## Cuánto es la cuota alimentaria por hijo este año
+## Cómo usar la Canasta de Crianza como referencia
 
-No hay un monto fijo por hijo: cada cuota se calcula según lo que necesita ese hijo y lo que puede pagar quien la debe. La referencia que más usan los juzgados como piso es la Canasta de Crianza del INDEC, que se publica todos los meses. Para noviembre de 2026 marca estos valores mensuales por hijo, según la edad:
+No hay un monto fijo por hijo: cada cuota se calcula según lo que necesita ese hijo y lo que puede pagar quien la debe. Una referencia estadística útil es la Canasta de Crianza del INDEC, que se publica todos los meses, aunque no determina automáticamente el monto de la cuota. Para noviembre de 2026 marca estos valores mensuales por hijo, según la edad:
 
 - Menores de 1 año: $602.230.
 
@@ -67,41 +67,41 @@ No hay un monto fijo por hijo: cada cuota se calcula según lo que necesita ese 
 
 - De 6 a 12 años: $765.721.
 
-Son los valores del informe técnico que el INDEC publicó el 17 de diciembre de 2026. El próximo, con los valores de diciembre, sale el 18 de enero de 2027. Los informes y la serie completa desde 2020 están en la [página oficial de la canasta de crianza del INDEC](https://www.indec.gob.ar/indec/web/Nivel4-Tema-4-43-173).
+Son valores de referencia del informe técnico que el INDEC publicó el 17 de diciembre de 2026. El próximo, con los valores de diciembre, sale el 18 de enero de 2027. Los informes y la serie completa desde 2020 están en la [página oficial de la canasta de crianza del INDEC](https://www.indec.gob.ar/indec/web/Nivel4-Tema-4-43-173).
 
-La canasta llega hasta los 12 años. Para hijos de 13 años o más, el INDEC no publica un valor propio, porque considera que desde esa edad disminuyen las horas de cuidado. Las necesidades, en cambio, no bajan: los tribunales toman como base el tramo de 6 a 12 años y la ajustan hacia arriba según la edad y los gastos reales del adolescente. Por ejemplo, en junio de 2024 la Cámara de Apelaciones de Gualeguaychú fijó para dos adolescentes una cuota equivalente a una vez y media la canasta de 6 a 12 años.
+La serie oficial llega hasta los 12 años. Para adolescentes de 13 años o más, el INDEC no publica un valor equivalente: sus necesidades deben acreditarse con gastos concretos, edad, situación educativa, salud y demás circunstancias. No corresponde extrapolar automáticamente el valor de un tramo de edad a otro.
 
 Tres cosas para leer bien ese número:
 
-- **Es un piso, no un techo.** La canasta mide el costo de crianza promedio. Si el nivel de vida del obligado es mayor, la cuota puede estar muy por encima: en abril de 2026, la Cámara de Apelaciones de Bariloche confirmó una cuota equivalente a 2,6 veces la canasta.
+- **No es un piso ni un techo legal.** La canasta mide un costo promedio y puede ser una referencia para discutir necesidades y tareas de cuidado. En abril de 2026, la Cámara de Apelaciones de Bariloche confirmó una cuota equivalente a 2,6 canastas en un expediente con circunstancias probatorias específicas; ese resultado no es una tarifa general. [Ver el análisis de ese fallo y de la decisión de la Suprema Corte de Jujuy](/blog/canasta-crianza-cuota-alimentaria-fallos).
 
 - **Incluye el valor del cuidado.** Además de comida, salud, educación y vivienda, la canasta suma el valor del tiempo que dedica quien cría. Por eso sirve también para mostrar cuánto aporta el progenitor que convive.
 
 - **Los montos de años anteriores no sirven.** Si encontró una cifra de 2023 o de 2024, ya no refleja lo que cuesta hoy criar a un hijo. Por la misma razón, una cuota fijada en pesos sin actualización pierde valor mes a mes.
 
-Cuando quien debe la cuota tiene sueldo registrado, el juez suele fijarla como un porcentaje de sus ingresos, y la canasta funciona como control de que ese porcentaje alcance. Los fallos más recientes sobre cómo se usa están en [la canasta de crianza y lo que están fallando los jueces](/blog/canasta-crianza-cuota-alimentaria-fallos).
+Cuando quien debe la cuota tiene sueldo registrado, el juez puede fijarla como un porcentaje de sus ingresos. La canasta puede servir como elemento de comparación con los gastos, pero no funciona como una tabla de conversión ni como un control legal obligatorio. Los fallos más recientes sobre cómo se usa están en [la canasta de crianza y lo que están fallando los jueces](/blog/canasta-crianza-cuota-alimentaria-fallos).
 
-## Cuánto es la cuota alimentaria por dos hijos
+## Ejemplo de lectura de la canasta para dos hijos
 
 Tampoco hay un número fijo para dos hijos. Se miran las necesidades de cada uno por separado, según su edad, sus gastos y su nivel de vida, y se las pone frente a la capacidad económica de quien debe la cuota. La Canasta de Crianza del INDEC ayuda porque da un valor distinto para cada tramo de edad.
 
-Un ejemplo de cómo se arma el piso con la canasta:
+Un ejemplo de suma de los valores estadísticos publicados para cada tramo:
 
 - Hijo de 4 años (tramo de 4 a 5 años): $608.989.
 
 - Hijo de 8 años (tramo de 6 a 12 años): $765.721.
 
-- Piso de referencia para los dos: $1.374.710 por mes.
+- Suma de los dos valores estadísticos publicados: $1.374.710 por mes.
 
-Son valores de noviembre de 2026, según el informe del INDEC publicado el 17 de diciembre de 2026. Si uno de los hijos tiene 13 años o más, la canasta no tiene un valor para su edad: se parte del tramo de 6 a 12 años y se ajusta según sus necesidades, como explicamos en la sección anterior.
+Son valores de noviembre de 2026, según el informe del INDEC publicado el 17 de diciembre de 2026. Si uno de los hijos tiene 13 años o más, el INDEC no publica un valor específico para esa edad. No corresponde extrapolar automáticamente el tramo de 6 a 12 años: deben acreditarse sus necesidades y gastos concretos.
 
-Sobre ese piso se agregan los gastos propios de cada uno, como el colegio, la salud o las actividades, y se descuenta lo que ya aporta el progenitor que convive con ellos, porque las tareas cotidianas de cuidado también cuentan como aporte (art. 660 del Código Civil y Comercial).
+Sobre esa referencia estadística deben analizarse los gastos propios de cada hijo, como el colegio, la salud o las actividades, y se descuenta lo que ya aporta el progenitor que convive con ellos, porque las tareas cotidianas de cuidado también cuentan como aporte (art. 660 del Código Civil y Comercial).
 
 Cuando la cuota se fija como porcentaje del sueldo, ese porcentaje cambia según cuántos hijos haya, pero no hay una tabla legal que diga cuánto corresponde para uno, dos o tres. Cada juez lo define según las necesidades de los chicos y la capacidad del obligado.
 
 Un detalle que conviene prever: la obligación con cada hijo corre según su propia edad, hasta los 21 años o hasta los 25 si estudia. Si la cuota se fija como un monto único para los dos, conviene que el acuerdo diga qué parte le corresponde a cada uno. Así, cuando el mayor llegue a ese límite, queda claro qué se mantiene para el menor y se evita otra discusión.
 
-Si necesita calcular la cuota de sus hijos con números reales, puede enviarnos la información por la [evaluación confidencial](/evaluacion).
+Si necesita estimar la cuota de sus hijos con documentación y gastos concretos, puede compartir la información inicial mediante la [consulta jurídica](/evaluacion).
 
 ## Desde cuándo se debe: el detalle que vale meses de cuota
 
@@ -111,9 +111,9 @@ Los alimentos se deben **desde el día de la demanda — o desde la interpelaci�
 
 Contra el incumplimiento hay un arsenal concreto, escalable según la gravedad:
 
-- **Ejecución de lo adeudado**, con intereses: si la cuota está fijada por sentencia o por acuerdo homologado, es un título que permite embargar sueldo, cuentas y bienes. De ahí la regla de oro: los arreglos "de palabra" no protegen a nadie — el acuerdo se homologa judicialmente, siempre.
+- **Ejecución de lo adeudado**, con intereses: si la cuota fue fijada judicialmente o existe un acuerdo homologado, puede reclamarse su cumplimiento y solicitarse embargo de sueldo, cuentas o bienes, según corresponda. Los arreglos de palabra son más difíciles de probar y no tienen por sí solos la misma fuerza ejecutoria; conviene documentar el acuerdo y evaluar su homologación.
 
-- **Registro de Deudores Alimentarios Morosos.** En la Provincia de Buenos Aires (Ley 13.074), la inscripción del deudor le bloquea en la práctica trámites cotidianos: licencia de conducir, habilitaciones, contrataciones con el Estado, entre otros. Es una presión silenciosa y muy efectiva.
+- **Registro de Deudores Alimentarios Morosos.** En la Provincia de Buenos Aires, la Ley 13.074 —modificada por la Ley 15.520— dispone la inscripción por orden judicial cuando la persona obligada incumple una cuota provisoria o definitiva, luego de ser intimada y si no acredita el pago. La inscripción afecta distintos trámites: operaciones bancarias y financieras, habilitaciones comerciales, concesiones y licitaciones, y la obtención o renovación de la licencia de conducir. La ley prevé permisos provisionales por 120 días para determinadas habilitaciones comerciales y por 60 días para la licencia, con obligación de regularizar la situación. [Consultar el texto actualizado de la Ley 13.074](https://normas.gba.gob.ar/documentos/B1758s40.html).
 
 - **Medidas conminatorias.** Los juzgados de familia han convalidado medidas creativas para forzar el cumplimiento, desde intereses agravados hasta restricciones específicas adaptadas al caso.
 
@@ -125,4 +125,4 @@ El reclamo tramita ante la justicia de familia, con una instancia inicial orient
 
 ## En resumen
 
-La cuota alimentaria no es un favor ni una negociación entre adultos: es un derecho del hijo, con reglas precisas — hasta los 21 o 25 años, con parámetros objetivos de cálculo, retroactividad desde el reclamo y herramientas reales de cobro. Si necesita fijar una cuota, actualizarla o ejecutar lo adeudado, puede solicitar una [evaluación confidencial del caso](/evaluacion) con la documentación disponible para conocer el camino concreto en su situación.
+La cuota alimentaria no es un favor ni una negociación entre adultos: es un derecho del hijo, con reglas precisas — hasta los 21 o 25 años, con parámetros objetivos de cálculo, retroactividad desde el reclamo y herramientas reales de cobro. Si necesita fijar una cuota, actualizarla o ejecutar lo adeudado, puede solicitar una [consulta inicial](/evaluacion) con la documentación disponible para conocer el camino concreto en su situación.

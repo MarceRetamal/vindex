@@ -9,7 +9,6 @@ import { SITE_URL, contacto, redesSociales } from '@/data/site'
 import { HORARIO } from '@/data/evaluador'
 
 const ID_ESTUDIO = `${SITE_URL}/#estudio`
-const URL_GOOGLE_MAPS = redesSociales.find((r) => r.red === 'google')?.href
 
 // Áreas en las que trabaja el estudio (y su abogado), iguales en todo el schema.
 const AREAS_DE_TRABAJO = [
@@ -70,11 +69,8 @@ export const legalServiceSchema = {
     knowsAbout: AREAS_DE_TRABAJO,
   },
   knowsAbout: AREAS_DE_TRABAJO,
-  // Perfiles oficiales del estudio fuera de este sitio. Le confirman a Google
-  // y a los modelos de IA que "VINDEX LEGAL — Marcelo F. Retamal" es una sola
-  // entidad (y no otra con nombre parecido). Se cargan en src/data/site.ts.
+  // Solo perfiles que se mantienen identificados como canales del estudio.
   sameAs: redesSociales.map((r) => r.href) as string[],
-  hasMap: URL_GOOGLE_MAPS,
 }
 
 /** Referencia corta al estudio, para usar dentro de otros esquemas. */

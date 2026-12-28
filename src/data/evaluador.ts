@@ -229,10 +229,11 @@ export const AREAS_EVALUADOR: AreaEvaluador[] = [
 ]
 
 // Líneas de destino (formato wa.me, sin "+" ni espacios).
-// - profesional: atención directa del estudio, dentro del horario.
-// - automatizada: la misma de src/data/site.ts (botón flotante), fuera de horario.
+// - profesional: canal de atención del estudio durante el horario configurado.
+// - general: WhatsApp general publicado en el sitio, utilizado fuera de ese horario.
+// No se afirma que el canal general utilice respuestas automatizadas.
 export const LINEA_PROFESIONAL = { numero: '5491125826179', visible: '11 2582-6179' }
-export const LINEA_AUTOMATIZADA = { numero: '5491141743745', visible: '11 4174-3745' }
+export const LINEA_GENERAL = { numero: '5491141743745', visible: '11 4174-3745' }
 
 // Horario de atención de la línea profesional, hora de Argentina.
 export const HORARIO = { dias: [1, 2, 3, 4, 5], desde: 9, hasta: 18, texto: 'lunes a viernes de 9 a 18 hs, excepto feriados y feria judicial de enero' }
@@ -298,7 +299,7 @@ export const DETALLE_MAX = 140
 export function armarMensaje(area: AreaEvaluador, respuestas: string[], detalle: string): string {
   const limpio = detalle.replace(/\s+/g, ' ').trim().slice(0, DETALLE_MAX)
   const lineas = [
-    'Hola VINDEX LEGAL, solicito una evaluación preliminar confidencial:',
+    'Hola VINDEX LEGAL, quiero realizar una consulta jurídica inicial:',
     `• Área: ${area.titulo}`,
     ...area.preguntas.map((p, i) => `• ${p.etiqueta}: ${respuestas[i] ?? ''}`),
     `• Detalle adicional: ${limpio || 'Sin detalle adicional'}`,

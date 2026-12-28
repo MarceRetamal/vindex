@@ -5,7 +5,7 @@ descripcion: "Si no le dejan ver a sus hijos o lo bloquean, hay tres vías: pedi
 copete: "El teléfono que no contesta, los fines de semana que se cancelan a último momento, las excusas que se acumulan. La ley tiene nombre para eso, y también tiene herramientas. Ninguna de las tres empieza por pelearse."
 materia: "Familia"
 fecha: "2026-07-31"
-actualizado: "2026-12-25"
+actualizado: "2026-12-27"
 resumen:
   - El régimen de comunicación es un derecho de los hijos, no una decisión discrecional de los adultos.
   - Existen tres vías: las medidas del artículo 557 del Código Civil, la denuncia penal y el reclamo de daños y perjuicios.
@@ -36,13 +36,12 @@ La ley protege igual a la madre que al padre: lo que cuenta es quién convive co
 
 Dónde presentarla:
 
-- **Oficina de Denuncias del Ministerio Público Fiscal de La Plata:** calle 7 entre 56 y 57 N° 1155, teléfonos (221) 416-5308 y (221) 416-5309. Las oficinas de denuncias atienden de 8 a 14.
+- **Presencialmente:** en la Oficina de Denuncias del Ministerio Público Fiscal de La Plata (calle 7 N.º 1155), en la fiscalía de turno o en la comisaría más cercana. El MPBA informa que sus oficinas de denuncias funcionan de 8 a 14; conviene verificar la sede y el horario antes de concurrir.
+- **En línea:** mediante el sistema Mi Seguridad de la Provincia de Buenos Aires.
 
-- **Fuera de ese horario,** en la fiscalía de turno o en la comisaría más cercana, que comunica la denuncia a la fiscalía.
+La dirección, los horarios y los canales habilitados pueden cambiar. Consultá la [guía oficial del Ministerio Público para realizar una denuncia](https://www.mpba.gov.ar/denuncia) antes de trasladarte.
 
-- **En línea,** por el sistema Mi Seguridad del Ministerio de Seguridad de la Provincia.
-
-La denuncia es gratuita y no exige abogado, aunque conviene llevarla preparada. Las vías y los horarios vigentes figuran en la [página de denuncias del Ministerio Público](https://www.mpba.gov.ar/denuncia).
+La denuncia ante el Ministerio Público es gratuita. La persona puede aportar la información y la prueba disponible; el patrocinio jurídico puede ser útil para ordenar el reclamo familiar y penal, según el caso.
 
 Un dato que cambia la estrategia: es un delito de instancia privada (art. 72 del Código Penal). Por regla, la causa arranca con su denuncia, no de oficio. La ley prevé excepciones, pero no conviene esperar que la fiscalía actúe por su cuenta.
 
@@ -64,7 +63,7 @@ Qué pasa después: la ley obliga al tribunal a disponer, en un plazo no mayor d
 
 La ley castiga a quien impide el contacto ilegalmente. Si una medida judicial lo restringe, como una prohibición de acercamiento, cumplirla no es delito: lo que corresponde es pedir su revisión ante el juzgado que la dictó.
 
-La denuncia funciona mejor como respaldo de un reclamo ordenado en el juzgado de familia que como primer paso. Si quiere saber cuál de las dos vías le conviene empezar en su caso, puede contarnos su situación por la [evaluación confidencial](/evaluacion).
+La denuncia funciona mejor como respaldo de un reclamo ordenado en el juzgado de familia que como primer paso. Si quiere saber cuál de las dos vías le conviene empezar en su caso, puede contarnos su situación por la [consulta inicial](/evaluacion).
 
 ## Tercera vía: los daños y perjuicios
 
@@ -76,4 +75,4 @@ Documente sin escándalo. Los mensajes proponiendo retirar a los chicos y las re
 
 Corresponde también la advertencia honesta inversa: no todo pedido de contacto prospera. Cuando existen situaciones de violencia o riesgo acreditadas, o cuando los propios chicos, escuchados con la intervención que la ley les garantiza, resisten fundadamente el vínculo, los jueces priorizan su interés superior por encima del deseo de cualquier adulto. Un buen abogado no le promete el resultado: le dice con franqueza dónde está parado su caso.
 
-Si le están cortando el contacto con sus hijos en La Plata o en la Provincia de Buenos Aires, o lo acusan de hacerlo, puede plantearnos su situación por la [evaluación confidencial](/evaluacion). Con la secuencia de hechos y los mensajes a la vista, se puede diseñar el camino que restablezca el vínculo sin incendiar lo que queda, que es, al final, lo que a sus hijos les sirve.
+Si le están cortando el contacto con sus hijos en La Plata o en la Provincia de Buenos Aires, o lo acusan de hacerlo, puede plantearnos su situación por la [consulta inicial](/evaluacion). Con la secuencia de hechos y los mensajes a la vista, se puede diseñar el camino que restablezca el vínculo sin incendiar lo que queda, que es, al final, lo que a sus hijos les sirve.

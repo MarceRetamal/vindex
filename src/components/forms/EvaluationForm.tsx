@@ -37,7 +37,7 @@ const formSchema = z.object({
   name: z.string().min(LIMITES.nombreMin, 'Escribí tu nombre.').max(LIMITES.nombreMax, 'Es demasiado largo.'),
   phone: z
     .string()
-    .min(LIMITES.telefonoMin, 'Dejanos un teléfono para poder llamarte.')
+    .min(LIMITES.telefonoMin, 'Dejanos un teléfono de contacto.')
     .max(LIMITES.telefonoMax, 'Es demasiado largo.'),
   email: z.union([z.literal(''), z.string().email('El email no es válido.').max(LIMITES.emailMax, 'Es demasiado largo.')]),
   localidad: z.string().max(LIMITES.localidadMax, 'Es demasiado largo.').optional(),
@@ -46,7 +46,7 @@ const formSchema = z.object({
   message: z
     .string()
     .min(LIMITES.mensajeMin, 'Contanos un poco más para poder orientarte.')
-    .max(LIMITES.mensajeMax, `Máximo ${LIMITES.mensajeMax} caracteres. Podés darnos más detalle cuando te llamemos.`),
+    .max(LIMITES.mensajeMax, `Máximo ${LIMITES.mensajeMax} caracteres. Podés ampliar el detalle antes de enviar.`),
   website: z.string().optional(),
 })
 
@@ -197,8 +197,8 @@ export function EvaluationForm() {
             Consulta recibida.
           </h3>
           <p className="text-[14px] leading-relaxed text-zinc-400 font-light md:text-[15px] text-justify md:text-center">
-            Te vamos a llamar al teléfono que dejaste dentro de las próximas 24 horas hábiles. Mientras tanto, guardá
-            los mensajes, documentos y notificaciones relacionados con tu caso.
+            Recibimos el envío. Si necesitamos ampliar la información, nos comunicaremos utilizando los datos que
+            dejaste. Mientras tanto, conservá los mensajes, documentos y notificaciones relacionados con tu caso.
           </p>
           {wa ? (
             <TrackedLink
@@ -346,7 +346,7 @@ export function EvaluationForm() {
               <Link href="/politica-de-privacidad" className="underline underline-offset-4 hover:text-white">
                 Política de Privacidad
               </Link>
-              ). Respuesta en un plazo máximo de 24 horas hábiles.
+              ). La información se utiliza para recibir y revisar la consulta y, si hace falta, ampliar los datos de contacto.
             </p>
           </div>
 

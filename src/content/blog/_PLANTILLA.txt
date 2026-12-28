@@ -76,7 +76,7 @@ Y cuando quieras una lista numerada:
 ## Cierre
 
 Último párrafo con la invitación a consultar, enlazando a la
-[evaluación confidencial](/evaluacion).
+[consulta inicial](/evaluacion).
 
 -------------------------------------------------------------------
 AYUDAS

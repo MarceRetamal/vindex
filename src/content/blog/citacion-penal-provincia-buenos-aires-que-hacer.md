@@ -52,4 +52,4 @@ Si la causa penal coexiste con medidas de protección dictadas en el fuero de fa
 
 ## En resumen
 
-Una citación penal no se resuelve con explicaciones voluntariosas ni se cae sola con el tiempo: se resuelve con lectura técnica del expediente y una decisión estratégica sobre cada paso, empezando por el primero. Si recibió una notificación en La Plata o en cualquier punto de la Provincia de Buenos Aires, en [la página de defensa penal urgente](/penal-urgente) explicamos cómo intervenimos, y puede solicitar una [evaluación confidencial del caso](/evaluacion) antes de la audiencia.
+Una citación penal no se resuelve con explicaciones voluntariosas ni se cae sola con el tiempo: se resuelve con lectura técnica del expediente y una decisión estratégica sobre cada paso, empezando por el primero. Si recibió una notificación en La Plata o en cualquier punto de la Provincia de Buenos Aires, en [la página de defensa penal urgente](/penal-urgente) explicamos cómo intervenimos, y puede solicitar una [consulta inicial](/evaluacion) antes de la audiencia.

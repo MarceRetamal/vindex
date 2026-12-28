@@ -27,22 +27,22 @@ const situations = [
   {
     title: 'Sucesión sin conflicto entre herederos',
     description:
-      'Hay acuerdo entre las partes pero el trámite no arranca. Ordenamos el relevamiento de bienes y llevamos el expediente de punta a punta.',
+      'Cuando existe acuerdo, se revisan los bienes, la documentación y los requisitos para iniciar la sucesión y avanzar en sus distintas etapas.',
   },
   {
     title: 'Un heredero no colabora o dilata',
     description:
-      'Alcanza con que uno de los herederos no responda o no firme para que el proceso quede trabado indefinidamente. Hay herramientas procesales para destrabarlo.',
+      'La falta de acuerdo puede requerir actuaciones judiciales adicionales. La vía para avanzar depende de la etapa, de los bienes y de la situación de cada heredero.',
   },
   {
     title: 'Desacuerdo sobre cómo dividir los bienes',
     description:
-      'La partición es el momento donde más conflictos innecesarios aparecen. Un criterio técnico sobre la masa hereditaria evita que la disputa se alargue por percepciones, no por derecho.',
+      'La partición exige identificar los bienes, las deudas, los derechos de cada heredero y las alternativas de adjudicación o venta. Si hay diferencias, deben evaluarse con la documentación del caso.',
   },
   {
     title: 'Bienes sin escriturar o con administración informal',
     description:
-      'Inmuebles no escriturados a nombre del causante, cuentas sin rendir, bienes usados por un solo heredero sin acuerdo. Se regulariza antes de que se vuelva litigioso.',
+      'Inmuebles con títulos pendientes, cuentas sin rendición o bienes utilizados por un solo heredero requieren revisar la titularidad y las medidas necesarias para documentar y ordenar la situación.',
   },
 ]
 
@@ -53,7 +53,7 @@ const faqs = [
   },
   {
     q: '¿Se puede vender un bien antes de terminar la sucesión?',
-    a: 'En general no, hasta tanto se inscriba la declaratoria de herederos y se defina la titularidad. Vender antes de tiempo suele generar los conflictos más difíciles de resolver después.',
+    a: 'Depende del bien, de la etapa y de los requisitos registrales. La declaratoria de herederos o la aprobación del testamento suele ser necesaria, pero ciertas operaciones pueden instrumentarse con intervención judicial o notarial conforme a las reglas aplicables. No conviene firmar una venta sin revisar previamente el título y la documentación.',
   },
   {
     q: '¿Qué pasa si un heredero no quiere firmar ni presentarse?',
@@ -61,7 +61,7 @@ const faqs = [
   },
   {
     q: '¿Una sucesión sin conflicto es más barata o más rápida con un estudio grande o uno chico?',
-    a: 'No depende del tamaño del estudio, depende de que alguien lleve el expediente activamente. La demora habitual en sucesiones simples no es judicial, es de gestión.',
+    a: 'Depende de la documentación, del juzgado, de los informes y registros, de la existencia de desacuerdos y de las gestiones pendientes. Un seguimiento ordenado ayuda a evitar demoras atribuibles a documentación incompleta o trámites sin impulsar, pero no controla los tiempos de los organismos.',
   },
 ]
 
@@ -95,7 +95,7 @@ export default function SucesionesPage() {
 
       <PageIntro
         title="Abogado de sucesiones en La Plata"
-        description="El patrimonio parado no se cuida solo: se devalúa, o se disputa. VINDEX LEGAL lleva sucesiones simples de punta a punta y particiones donde los herederos no logran un acuerdo. Relevamiento patrimonial y evaluación confidencial del caso."
+        description="Revisamos la documentación, la composición del patrimonio y la situación de los herederos. Explicamos las etapas judiciales y, cuando se cumplen los requisitos legales, las actuaciones posteriores que pueden continuarse extrajudicialmente."
       />
 
       <div className="mt-10 md:mt-14">
@@ -131,16 +131,16 @@ export default function SucesionesPage() {
         <p className="mt-10 t-body">
           Guía relacionada:{' '}
           <Link href="/blog/cuanto-cuesta-tarda-sucesion-provincia-buenos-aires" className="font-medium text-[var(--accent)] underline-offset-4 hover:underline">
-            Cuánto cuesta y cuánto tarda una sucesión en la Provincia de Buenos Aires →
+            Cómo se tramita y cuánto cuesta una sucesión en la Provincia de Buenos Aires →
           </Link>
         </p>
       </FadeIn>
 
       <div className="mt-12 md:mt-16">
         <PageCta
-          eyebrow="Evaluación confidencial"
-          title="Cada mes que pasa sin resolver, el desacuerdo se vuelve más difícil de destrabar."
-          description="La consulta inicial es confidencial y no lo compromete a nada hasta contar con un dictamen de viabilidad."
+          eyebrow="Consulta inicial"
+          title="Ordenar la documentación es el primer paso para avanzar."
+          description="Compartí la información inicial y la documentación disponible para revisar el trámite, los bienes y los posibles próximos pasos."
           buttonHref="/evaluacion"
           buttonLabel="Solicitar Evaluación del Caso"
         />

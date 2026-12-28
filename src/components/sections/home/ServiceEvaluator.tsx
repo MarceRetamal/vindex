@@ -7,8 +7,7 @@ import { Section } from '@/components/ui/Section'
 import {
   AREAS_EVALUADOR,
   DETALLE_MAX,
-  HORARIO,
-  LINEA_AUTOMATIZADA,
+  LINEA_GENERAL,
   LINEA_PROFESIONAL,
   armarMensaje,
   enHorarioAtencion,
@@ -142,8 +141,8 @@ export function ServiceEvaluator() {
   // Solo se usa en el resumen, que nunca se renderiza en el servidor: no hay
   // desajuste de hidratación por la hora.
   const enHorario = paso === PASO_RESUMEN ? enHorarioAtencion() : true
-  const principal = enHorario ? LINEA_PROFESIONAL : LINEA_AUTOMATIZADA
-  const alternativa = enHorario ? LINEA_AUTOMATIZADA : LINEA_PROFESIONAL
+  const principal = enHorario ? LINEA_PROFESIONAL : LINEA_GENERAL
+  const alternativa = enHorario ? LINEA_GENERAL : LINEA_PROFESIONAL
 
   const progreso = area ? Math.round((paso / PASO_RESUMEN) * 100) : 0
   const etiquetaPaso = paso === PASO_RESUMEN ? 'Resumen' : `Pregunta ${paso} de 3`
@@ -295,12 +294,12 @@ export function ServiceEvaluator() {
                       onClick={() =>
                         track('contact_whatsapp', {
                           event_category: 'WhatsApp',
-                          event_label: `Evaluador: ${area.titulo} (${enHorario ? 'profesional' : 'automatizada'})`,
+                          event_label: `Evaluador: ${area.titulo} (${enHorario ? 'profesional' : 'general'})`,
                         })
                       }
                       className="glass-btn glass-btn-primary w-full sm:w-auto"
                     >
-                      Enviar evaluación por WhatsApp
+                      Enviar consulta por WhatsApp
                     </a>
                     <button
                       type="button"
@@ -315,13 +314,13 @@ export function ServiceEvaluator() {
                   <p className="text-[13px] leading-6 text-[var(--text-secondary)]">
                     {enHorario ? (
                       <>
-                        Se envía a la línea de atención del estudio ({LINEA_PROFESIONAL.visible}), {HORARIO.texto}. Fuera
-                        de ese horario, todos los mensajes deben dirigirse a la{' '}
+                        El mensaje se envía a la línea de atención del estudio ({LINEA_PROFESIONAL.visible}). Si preferís,
+                        también podés usar el WhatsApp general: 
                       </>
                     ) : (
                       <>
-                        Estás fuera del horario de atención ({HORARIO.texto}): el mensaje se envía a la línea
-                        automatizada ({LINEA_AUTOMATIZADA.visible}). Si preferís, podés enviarlo igual a la{' '}
+                        Estás fuera del horario habitual de atención. El mensaje se envía al WhatsApp general
+                        ({LINEA_GENERAL.visible}). Si preferís, también podés usar la línea de atención del estudio: 
                       </>
                     )}
                     <a
@@ -331,21 +330,21 @@ export function ServiceEvaluator() {
                       onClick={() =>
                         track('contact_whatsapp', {
                           event_category: 'WhatsApp',
-                          event_label: `Evaluador: ${area.titulo} (${enHorario ? 'automatizada' : 'profesional'})`,
+                          event_label: `Evaluador: ${area.titulo} (${enHorario ? 'general' : 'profesional'})`,
                         })
                       }
                       className="font-semibold text-[var(--accent-bright)] underline-offset-4 hover:underline"
                     >
                       {enHorario
-                        ? `línea automatizada (${LINEA_AUTOMATIZADA.visible})`
+                        ? `WhatsApp general (${LINEA_GENERAL.visible})`
                         : `línea de atención del estudio (${LINEA_PROFESIONAL.visible})`}
                     </a>
-                    {enHorario ? '.' : ', que responde en horario hábil.'}
+                    .
                   </p>
 
                   <p className="text-xs leading-5 text-[var(--text-muted)]">
-                    Evaluación preliminar confidencial. El envío de este mensaje no implica relación abogado-cliente ni
-                    asesoramiento definitivo.
+                    Resumen de consulta inicial. El envío de este mensaje no implica aceptación del asunto ni asesoramiento
+                    definitivo.
                   </p>
                 </div>
               )}

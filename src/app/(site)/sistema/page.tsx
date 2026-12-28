@@ -9,38 +9,38 @@ import { PageShell } from '@/components/ui/PageShell'
 export const metadata: Metadata = buildMetadata({
   title: 'Método de trabajo jurídico en 4 fases',
   description:
-    'Las cuatro fases del método VINDEX: lectura técnica, evaluación de riesgos, diseño de estrategia e intervención. Estudio jurídico en La Plata.',
+    'Las etapas de trabajo de VINDEX LEGAL: revisión de hechos, análisis jurídico, evaluación de alternativas y actuación. La Plata.',
   path: '/sistema',
 })
 
 const phases = [
   {
     num: '01',
-    title: 'Lectura Técnica (Desarme del Conflicto)',
+    title: 'Revisión de hechos y documentación',
     description:
-      'Revisión forense de hechos, documentación y encuadre normativo. Antes de cualquier movimiento jurídico, identificamos la estructura real del conflicto, las contingencias patrimoniales y procesales, y los factores críticos de riesgo de cada parte.',
-    mitigations: ['Control de contingencias procesales', 'Evitación de confesiones implícitas', 'Cuantificación real del pasivo'],
+      'Ordenamos la cronología del problema, identificamos a las personas y entidades involucradas y revisamos los documentos disponibles. También señalamos qué prueba o información falta para poder evaluar la situación.',
+    mitigations: ['Cronología de los hechos', 'Revisión de contratos y comunicaciones', 'Identificación de documentación pendiente'],
   },
   {
     num: '02',
-    title: 'Evaluación de Viabilidad y Riesgos',
+    title: 'Análisis jurídico y de competencia',
     description:
-      'Determinación técnica de líneas posibles de actuación. Mapeamos escenarios de negociación rápida, desgaste estructural o litigio frontal. Proyectamos costos, tiempos judiciales reales y la relación costo-beneficio de cada vía de acción.',
-    mitigations: ['Cálculo de probabilidad de éxito', 'Presupuesto integral del litigio', 'Proyección de medidas cautelares'],
+      'Determinamos qué normas pueden resultar aplicables, ante qué organismo o tribunal corresponde actuar y qué plazos deben atenderse. Distinguimos los puntos claros de aquellos que requieren prueba o interpretación.',
+    mitigations: ['Normativa aplicable', 'Competencia y jurisdicción', 'Plazos y requisitos del trámite'],
   },
   {
     num: '03',
-    title: 'Arquitectura de Intervención (Estrategia)',
+    title: 'Alternativas y alcance de la intervención',
     description:
-      'Construcción de la posición jurídica. No hacemos cartas documento o demandas aisladas: construimos muros de contención procesal y líneas de acción con fundamento sólido. Cada pieza documental responde a una lógica superior de conjunto.',
-    mitigations: ['Estructuración de prueba sólida', 'Definición estratégica del foro competente', 'Anticipación de los movimientos de la contraparte'],
+      'Comparamos las vías disponibles, como negociación, mediación, reclamo administrativo o proceso judicial. Explicamos sus requisitos, costos previsibles, riesgos y límites antes de acordar cómo avanzar.',
+    mitigations: ['Opciones de actuación', 'Costos y riesgos relevantes', 'Alcance y condiciones del servicio'],
   },
   {
     num: '04',
-    title: 'Ejecución Disciplinada Táctica',
+    title: 'Actuación y seguimiento',
     description:
-      'Acción jurídica sostenida con dirección, seguimiento y consistencia estructural, sin margen para la improvisación o la distracción procesal. Sostenemos una presión procesal legítima y focalizada, orientada a negociaciones favorables o a una resolución judicial expedita.',
-    mitigations: ['Presión extrajudicial documentada', 'Control estricto de plazos probatorios', 'Litigación activa en estrados'],
+      'Si se encomienda la intervención, preparamos y realizamos las gestiones acordadas, controlamos los plazos y comunicamos las novedades relevantes. La estrategia puede revisarse cuando aparecen hechos o pruebas nuevas.',
+    mitigations: ['Presentaciones y gestiones acordadas', 'Control de plazos', 'Información sobre avances relevantes'],
   },
 ]
 
@@ -50,9 +50,9 @@ export default function SistemaPage() {
       <Breadcrumbs items={[{ name: 'Sistema VINDEX' }]} />
 
       <PageIntro
-        eyebrow="Arquitectura del Sistema VINDEX"
-        title="Intervención Estratégica. Fases de ejecución crítica."
-        description="El método no busca impresionar. Busca comprender, evaluar y actuar con precisión quirúrgica donde el margen de error es mínimo. Los movimientos aislados pierden juicios; la planificación sistemática ordena escenarios."
+        eyebrow="Método de trabajo"
+        title="Cuatro etapas para ordenar una consulta jurídica."
+        description="El recorrido puede variar según el asunto, pero el criterio es constante: conocer los hechos, revisar el marco jurídico, explicar las alternativas y definir con claridad el alcance de la intervención."
       />
 
       <div className="mt-10 md:mt-14 relative">
@@ -89,8 +89,8 @@ export default function SistemaPage() {
 
       <div className="mt-14 md:mt-16">
         <PageCta
-          title="El sistema se adapta al conflicto, la contundencia permanece."
-          description="Una evaluación técnica preliminar permite determinar qué fase de estructuración requiere su caso específico antes de avanzar."
+          title="Cada asunto necesita una respuesta acorde a sus circunstancias."
+          description="Compartí la información inicial para que podamos revisar el tema, los plazos y las posibles vías de actuación."
         />
       </div>
     </PageShell>

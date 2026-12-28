@@ -62,8 +62,8 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
 
       {/* Título y portada sin FadeIn: son el primer pliegue y el elemento LCP; con data-reveal la portada
           se descargaba en ~0,5 s pero se pintaba recién a los ~7 s en móvil. El resto conserva su animación. */}
-      <div className="max-w-3xl">
-          <h1 className="text-[1.9rem] leading-[1.1] tracking-tight text-[var(--text-pure)] sm:text-4xl md:text-5xl text-balance">
+      <div className="w-full max-w-[840px] min-w-0 overflow-visible">
+          <h1 className="w-full max-w-none break-words text-[1.9rem] leading-[1.1] tracking-tight text-[var(--text-pure)] sm:text-4xl md:text-5xl text-balance">
             {nota.titulo}
           </h1>
 
@@ -73,22 +73,20 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
       </div>
 
       {nota.imagen ? (
-        <div className="mt-8 max-w-3xl overflow-hidden rounded-[24px] border border-[var(--border-subtle)]">
+        <div className="mt-7 w-full max-w-[840px] overflow-hidden rounded-[24px] border border-[var(--border-subtle)]">
           <Cover src={nota.imagen} prioritaria />
         </div>
       ) : null}
 
       {nota.resumen.length > 0 ? (
-        <FadeIn delay={0.05}>
-          <div className="vindex-resumen mt-8 max-w-3xl">
+        <div className="vindex-resumen mt-6 w-full max-w-[840px]">
             <p className="vindex-resumen-eyebrow">En síntesis</p>
             <ul>
               {nota.resumen.map((punto, i) => (
                 <li key={i}>{punto}</li>
               ))}
             </ul>
-          </div>
-        </FadeIn>
+        </div>
       ) : null}
 
       <FadeIn delay={0.08}>
@@ -97,27 +95,27 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
         </div>
       </FadeIn>
 
-      <div className="mt-10 grid grid-cols-1 gap-12 md:mt-14 lg:grid-cols-[1fr_220px] lg:gap-16">
-        <FadeIn delay={0.1}>
-          <div
-            className="vindex-article-body max-w-3xl
-              [&>p:first-child]:text-[18px] [&>p:first-child]:leading-[1.7] [&>p:first-child]:text-[var(--text-primary)] md:[&>p:first-child]:text-[20px]
-              [&_h2]:mt-14 [&_h2]:mb-5 [&_h2]:flex [&_h2]:items-center [&_h2]:text-[1.4rem] [&_h2]:tracking-tight [&_h2]:text-[var(--text-pure)] md:[&_h2]:mt-16 md:[&_h2]:text-[1.65rem]
-              [&_p]:mt-4 [&_p]:text-[15.5px] [&_p]:leading-relaxed [&_p]:text-[var(--text-secondary)] md:[&_p]:text-[17px]
-              [&_ul]:mt-4 [&_ul]:list-disc [&_ul]:space-y-2 [&_ul]:pl-6
-              [&_ol]:mt-4 [&_ol]:list-decimal [&_ol]:space-y-2 [&_ol]:pl-6
-              [&_li]:text-[15.5px] [&_li]:leading-relaxed [&_li]:text-[var(--text-secondary)] md:[&_li]:text-[17px]
-              [&_strong]:font-semibold [&_strong]:text-[var(--text-pure)]
-              [&_a]:font-medium [&_a]:text-[var(--accent)] [&_a]:underline-offset-4 hover:[&_a]:underline"
-            dangerouslySetInnerHTML={{ __html: nota.html }}
-          />
-        </FadeIn>
+      <div className="mt-8 grid grid-cols-1 gap-10 md:mt-10 lg:grid-cols-[minmax(0,840px)_220px] lg:justify-between lg:gap-10">
+        {/* El cuerpo completo puede superar varias pantallas: no envolverlo en FadeIn.
+            IntersectionObserver mide el porcentaje del contenedor entero y, al ser tan alto,
+            puede no alcanzar el umbral; eso deja el artículo invisible pero reserva su altura. */}
+        <div
+          className="vindex-article-body w-full max-w-[840px] min-w-0
+            [&>p:first-child]:text-[18px] [&>p:first-child]:leading-[1.7] [&>p:first-child]:text-[var(--text-primary)] md:[&>p:first-child]:text-[20px]
+            [&_h2]:mt-14 [&_h2]:mb-5 [&_h2]:flex [&_h2]:items-center [&_h2]:text-[1.4rem] [&_h2]:tracking-tight [&_h2]:text-[var(--text-pure)] md:[&_h2]:mt-16 md:[&_h2]:text-[1.65rem]
+            [&_p]:mt-4 [&_p]:text-[15.5px] [&_p]:leading-relaxed [&_p]:text-[var(--text-secondary)] md:[&_p]:text-[17px]
+            [&_ul]:mt-4 [&_ul]:list-disc [&_ul]:space-y-2 [&_ul]:pl-6
+            [&_ol]:mt-4 [&_ol]:list-decimal [&_ol]:space-y-2 [&_ol]:pl-6
+            [&_li]:text-[15.5px] [&_li]:leading-relaxed [&_li]:text-[var(--text-secondary)] md:[&_li]:text-[17px]
+            [&_strong]:font-semibold [&_strong]:text-[var(--text-pure)]
+            [&_a]:font-medium [&_a]:text-[var(--accent)] [&_a]:underline-offset-4 hover:[&_a]:underline"
+          dangerouslySetInnerHTML={{ __html: nota.html }}
+        />
 
         <TableOfContentsDesktop headings={nota.headings} />
       </div>
 
-      <FadeIn>
-        <div className="mt-10 flex max-w-3xl flex-wrap items-center gap-x-6 gap-y-3">
+      <div className="mt-8 flex w-full max-w-[840px] flex-wrap items-center gap-x-6 gap-y-3">
           <TrackedLink
             href={`https://wa.me/?text=${encodeURIComponent(`${nota.titulo} ${urlNota}`)}`}
             evento="share"
@@ -127,12 +125,10 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
           >
             Compartir por WhatsApp
           </TrackedLink>
-        </div>
-      </FadeIn>
+      </div>
 
       {servicio || tips.length > 0 || relacionadas.length > 0 ? (
-        <FadeIn>
-          <aside className="mt-10 max-w-3xl space-y-8" aria-label="Contenido relacionado">
+          <aside className="mt-10 w-full max-w-[840px] space-y-8" aria-label="Contenido relacionado">
             {servicio ? (
               <div>
                 <Overline>
@@ -168,25 +164,24 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
               </div>
             ) : null}
           </aside>
-        </FadeIn>
       ) : null}
 
-      <FadeIn>
-        <p className="mt-8 max-w-3xl text-[12.5px] leading-relaxed text-[var(--text-muted)]">
+      <p className="mt-8 w-full max-w-[840px] text-[12.5px] leading-relaxed text-[var(--text-muted)]">
           Este artículo tiene fines exclusivamente informativos y de divulgación general. No constituye asesoramiento
           jurídico ni genera relación profesional. La normativa, la jurisprudencia y los valores mencionados
           corresponden a la fecha de última actualización y pueden variar. Ante un caso concreto, consulte con un
           abogado matriculado.
-        </p>
-      </FadeIn>
+      </p>
 
       <div className="mt-10 md:mt-14">
         <PageCta
-          eyebrow="Evaluación confidencial"
+          eyebrow="Evaluación jurídica"
           title="¿Tu situación se parece a lo que acabás de leer?"
-          description="Contanos qué pasó y te decimos qué podés hacer. Te respondemos en un plazo máximo de 24 horas hábiles."
+          description="Contanos qué pasó y te indicamos qué alternativas podés considerar para tu situación."
           buttonHref="/evaluacion"
           buttonLabel="Contar mi caso"
+          reveal={false}
+          variant="editorial"
         />
       </div>
     </PageShell>
