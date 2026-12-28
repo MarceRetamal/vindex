@@ -49,7 +49,7 @@ export default function TipsPage() {
         <div className="mt-16">
           <EmptyState
             title="Todavía no hay tips publicados."
-            description="Mientras tanto, podés contarnos tu caso y te respondemos en un plazo máximo de 24 horas hábiles."
+            description="Mientras tanto, podés compartir información inicial mediante el formulario de consulta."
           />
         </div>
       ) : null}
@@ -95,9 +95,9 @@ export default function TipsPage() {
 
       <div className="mt-12 md:mt-16">
         <PageCta
-          eyebrow="Evaluación confidencial"
+          eyebrow="Consulta inicial"
           title="¿Tu situación es una de estas?"
-          description="Contanos qué pasó y te decimos qué podés hacer. Te respondemos en un plazo máximo de 24 horas hábiles."
+          description="Contanos qué pasó y compartí la información necesaria para una primera revisión."
           buttonHref="/evaluacion"
           buttonLabel="Contar mi caso"
         />
