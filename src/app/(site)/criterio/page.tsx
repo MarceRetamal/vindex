@@ -9,34 +9,34 @@ import { PageShell } from '@/components/ui/PageShell'
 export const metadata: Metadata = buildMetadata({
   title: 'Criterio jurídico del estudio en La Plata',
   description:
-    'Los principios con los que VINDEX LEGAL analiza cada conflicto: lectura técnica del caso, estrategia y decisiones sostenidas en derecho. La Plata.',
+    'Cómo VINDEX LEGAL revisa los hechos, identifica las opciones jurídicas y explica los riesgos antes de recomendar una actuación. La Plata.',
   path: '/criterio',
 })
 
 const principles = [
   {
     num: 'I.',
-    title: 'Lectura Pericial, No Emocional',
+    title: 'Comprender los hechos',
     description:
-      'La primera ventaja estructural en un conflicto judicializado no surge de la agresión escrita ni del volumen de actuaciones procesales, sino de una comprensión puramente técnica del encuadre legal. Despejamos el ruido emocional y destilamos el conflicto a contingencias, pasivos, probabilidades y tiempos judiciales medibles.',
+      'Antes de recomendar una medida, necesitamos reconstruir qué ocurrió, quiénes intervinieron y qué documentación existe. Separamos los hechos comprobables de las suposiciones y señalamos qué información todavía falta.',
   },
   {
     num: 'II.',
-    title: 'Ingeniería Inversa del Conflicto',
+    title: 'Identificar el marco jurídico',
     description:
-      'Comenzamos visualizando el peor escenario posible para el cliente y para la contraparte. A partir del resultado más probable según la jurisprudencia imperante, estructuramos paso a paso cada carta documento, notificación y demanda de forma inversa, para conducir el caso hacia ese desenlace desde el primer movimiento.',
+      'Analizamos las normas aplicables, la competencia de los organismos o tribunales, los plazos y los requisitos de cada vía. Cuando una cuestión depende de una interpretación discutida, lo explicamos en lugar de presentarla como una certeza.',
   },
   {
     num: 'III.',
-    title: 'Presión Táctica Controlada',
+    title: 'Comparar alternativas y riesgos',
     description:
-      'La presión no significa enviar la mayor cantidad de papeles al tribunal. Presionar, en nuestro criterio, significa cerrar las vías de escape argumentales de la contraparte con prueba sólida y fundamentos jurídicos precisos. Nunca amenazamos: notificamos consecuencias jurídicas previsibles.',
+      'Evaluamos las opciones disponibles — negociación, reclamo administrativo, mediación o proceso judicial — considerando sus requisitos, costos, tiempos posibles y consecuencias. No todos los conflictos requieren iniciar un juicio.',
   },
   {
     num: 'IV.',
-    title: 'Cero Improvisación',
+    title: 'Actuar con fundamento y seguimiento',
     description:
-      'Una carta documento enviada en un estado de nerviosismo compromete las defensas futuras de manera difícil de reparar. Cuando el escenario involucra patrimonio o reputación, una decisión errática al inicio del intercambio condiciona toda la estrategia probatoria posterior.',
+      'Una vez definido el alcance de la intervención, cada presentación o gestión debe responder a los hechos, la prueba y el objetivo acordado. Informamos los pasos relevantes y revisamos la estrategia si cambian las circunstancias.',
   },
 ]
 
@@ -46,9 +46,9 @@ export default function CriterioPage() {
       <Breadcrumbs items={[{ name: 'Criterio VINDEX' }]} />
 
       <PageIntro
-        eyebrow="Manifiesto Estratégico VINDEX"
-        title="La diferencia no está en reaccionar. Está en leer el conflicto."
-        description="Nuestro criterio operativo parte de un principio simple: cuando el patrimonio real está en riesgo, la improvisación cuesta tan caro como la desidia. Construimos la estrategia de presión procesal legítima con timing de precisión."
+        eyebrow="Criterio de trabajo"
+        title="Entender el problema antes de recomendar cómo actuar."
+        description="Cada situación se analiza según sus hechos, la documentación disponible, las normas aplicables y los plazos. Explicamos las alternativas posibles y las limitaciones de cada una."
       />
 
       <div className="mt-10 md:mt-14">
@@ -71,8 +71,8 @@ export default function CriterioPage() {
          <div className="absolute inset-0 bg-gradient-to-br from-white/[0.03] to-transparent pointer-events-none" />
          <div className="relative z-10 grid md:grid-cols-[1fr_auto] gap-8 items-center">
             <div>
-              <h3 className="text-2xl font-bold text-white tracking-tight mb-2">Un primer escrito improvisado no se corrige después.</h3>
-              <p className="text-[var(--text-secondary)] m-0">Se decide antes de escribir, no durante.</p>
+              <h3 className="text-2xl font-bold text-white tracking-tight mb-2">Una decisión informada empieza por conocer los hechos y las opciones.</h3>
+              <p className="text-[var(--text-secondary)] m-0">La actuación se define después de revisar la documentación y el marco jurídico.</p>
             </div>
             <Link href="/evaluacion" className="inline-flex items-center justify-center whitespace-nowrap rounded-lg bg-[var(--accent)] text-[var(--bg-deep)] px-8 py-3.5 font-bold transition-all hover:bg-[var(--accent-bright)] hover:scale-[1.02]">
                 Solicitar Evaluación del Caso
