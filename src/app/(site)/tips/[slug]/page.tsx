@@ -151,16 +151,15 @@ export default async function TipPage({ params }: Props) {
       <FadeIn>
         <p className="mt-8 max-w-3xl text-[12.5px] leading-relaxed text-[var(--text-muted)]">
           Este tip es informativo y no constituye asesoramiento jurídico ni genera relación profesional. La normativa
-          puede cambiar y cada caso depende de sus circunstancias. Ante una situación concreta, consultá con un
-          abogado matriculado.
+          puede cambiar y cada caso depende de sus circunstancias. Ante una situación concreta, consultá con un abogado habilitado para intervenir en la jurisdicción correspondiente.
         </p>
       </FadeIn>
 
       <div className="mt-10 md:mt-14">
         <PageCta
-          eyebrow="Evaluación confidencial"
+          eyebrow="Consulta inicial"
           title="¿Estás pasando por esto?"
-          description="Contanos qué pasó y te decimos qué podés hacer. Te respondemos en un plazo máximo de 24 horas hábiles."
+          description="Contanos qué pasó y compartí la información necesaria para una primera revisión."
           buttonHref="/evaluacion"
           buttonLabel="Contar mi caso"
         />
