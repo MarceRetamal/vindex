@@ -109,7 +109,7 @@ export function Footer() {
         <div className="mt-8 border-t border-[var(--border-strong)] pt-5 md:mt-10 md:pt-6">
           <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
             <p className="text-[11px] leading-6 text-[var(--text-muted)] md:text-xs">
-              Dr. Marcelo F. Retamal · Matrícula CALP T° LXVI F° 263 · Matrícula federal
+              Dr. Marcelo F. Retamal · Abogado (UNLP)
             </p>
             <Link
               href="/politica-de-privacidad"
