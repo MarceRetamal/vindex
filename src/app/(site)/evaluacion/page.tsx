@@ -46,7 +46,7 @@ export default function EvaluacionPage() {
           <div className="space-y-5">
             <div className="rounded-[20px] border border-[var(--border-accent)] bg-white/[0.03] p-6">
               <p className="mb-3 text-[12px] font-semibold uppercase tracking-[0.1em] text-[var(--accent-bright)]">
-                Confidencialidad
+                Tratamiento de la información
               </p>
               <p className="text-[14px] leading-relaxed text-[var(--text-secondary)]">
                 La información que compartís se trata con reserva. Evitá incluir datos sensibles de terceros que no
