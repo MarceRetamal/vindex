@@ -1,8 +1,8 @@
 ---
-titulo: "Pensión por invalidez demorada: cómo funciona el amparo por mora contra ANDIS"
-titulo_seo: "Amparo por mora contra ANDIS: pensión demorada"
+titulo: "Pensión por invalidez demorada: amparo por mora y autoridad responsable"
+titulo_seo: "Amparo por mora: pensión por invalidez demorada"
 descripcion: "Qué es el amparo por mora, qué cambió con la reorganización de ANDIS y qué documentación reunir si una solicitud de pensión por invalidez no se resuelve."
-copete: "La solicitud está presentada, los papeles están completos y la respuesta no llega nunca. Para ese silencio existe una herramienta pensada a medida: el amparo por mora. Qué puede lograr, qué no, y qué vienen resolviendo los jueces."
+copete: "La solicitud está presentada y la respuesta no llega. El amparo por mora permite pedir una orden judicial para que la autoridad resuelva, pero no concede por sí solo la prestación. Qué revisar antes de iniciar el reclamo."
 materia: "Discapacidad"
 fecha: "2026-10-15"
 actualizado: "2026-12-27"
@@ -11,16 +11,16 @@ faq:
   - pregunta: "¿Qué es el amparo por mora?"
     respuesta: "Es una acción judicial prevista en el artículo 28 de la Ley 19.549 de Procedimientos Administrativos, cuyo texto actual le dio la Ley 27.742 en julio de 2024. Su lógica es simple: cuando el Estado no contesta, el interesado puede pedirle a un juez que lo obligue a contestar."
   - pregunta: "ANDIS ya no existe: ¿quién responde hoy por su trámite?"
-    respuesta: "El Decreto de Necesidad y Urgencia 942/2025, publicado en el Boletín Oficial el 2 de enero de 2026, derogó la norma que había creado la Agencia Nacional de Discapacidad, incorporó una Secretaría Nacional de Discapacidad al Ministerio de Salud y le asignó a ese ministerio la conducción del otorgamiento, control, revisión y auditoría de las pensiones por invalidez. El propio decreto establece que el Ministerio de Salud actúa, a todos sus efectos, como continuador de ANDIS, y que los compromisos y obligaciones de la Agencia quedan a su cargo. En la práctica, eso significa que su solicitud no se perdió con el cambio de estructura: sigue pendiente, ahora en cabeza del Ministerio. Los precedentes judiciales anteriores a la reorganización identifican a ANDIS como demandada. Para una nueva presentación debe verificarse la autoridad administrativa actualmente responsable y el estado concreto del trámite."
+    respuesta: "El [Decreto de Necesidad y Urgencia 942/2025](https://www.argentina.gob.ar/normativa/nacional/decreto-942-2025-422010/texto), publicado en el Boletín Oficial el 2 de enero de 2026, derogó las normas de creación de ANDIS, incorporó una Secretaría Nacional de Discapacidad al Ministerio de Salud y le asignó a ese ministerio la conducción del otorgamiento, control, revisión y auditoría de las pensiones por invalidez. El propio decreto establece que el Ministerio de Salud actúa, a todos sus efectos, como continuador de ANDIS, y que los compromisos y obligaciones de la Agencia quedan a su cargo. El decreto asigna al Ministerio la continuidad de los compromisos y obligaciones de la Agencia; aun así, en cada caso deben verificarse el estado del expediente y la dependencia que actualmente lo tramita. Los precedentes judiciales anteriores a la reorganización identifican a ANDIS como demandada. Para una nueva presentación debe verificarse la autoridad administrativa actualmente responsable y el estado concreto del trámite."
   - pregunta: "¿Qué vienen resolviendo los jueces federales?"
     respuesta: "En fallos de la Cámara Federal de Paraná dictados en 2025 se revisaron órdenes para que la administración resolviera solicitudes de pensión dentro de diez días. Son decisiones de casos concretos: no existe un plazo judicial idéntico para todos los expedientes."
 resumen:
   - Si la pensión lleva meses o años sin resolverse, el amparo por mora permite que un juez le fije a la administración un plazo para expedirse.
-  - ANDIS fue absorbida por el Ministerio de Salud, que responde hoy por los trámites iniciados ante la Agencia.
+  - El Decreto 942/2025 asignó al Ministerio de Salud la continuidad de las obligaciones de ANDIS; la situación de cada trámite debe verificarse en el expediente.
   - En decisiones de 2025 de la Cámara Federal de Paraná se revisaron órdenes de pronto despacho con plazo de diez días; el plazo concreto depende del expediente.
 ---
 
-Presentó la solicitud de pensión no contributiva por invalidez, juntó cada certificado que le pidieron, entregó todo y esperó. Pasaron los meses y después los años. El expediente no se rechaza ni se otorga: simplemente no se mueve, o se mueve en un sistema interno que usted no puede ver. Esa situación tiene nombre jurídico, mora de la administración, y tiene también una herramienta específica para terminar con ella. Este artículo explica cómo funciona, qué cambió con el cierre de ANDIS y qué vienen resolviendo los jueces federales en casos idénticos al suyo.
+Presentó la solicitud de pensión no contributiva por invalidez, juntó cada certificado que le pidieron, entregó todo y esperó. Pasaron los meses y después los años. El expediente no se rechaza ni se otorga: simplemente no se mueve, o se mueve en un sistema interno que usted no puede ver. Esa situación tiene nombre jurídico, mora de la administración, y tiene también una herramienta específica para terminar con ella. Este artículo explica cómo funciona, qué cambió con la reorganización institucional y qué resolvieron tribunales federales en expedientes concretos.
 
 !! El amparo por mora busca obtener una decisión administrativa dentro de un plazo judicial. No equivale a una concesión automática de la pensión.
 
