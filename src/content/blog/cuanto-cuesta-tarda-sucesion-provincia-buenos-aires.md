@@ -1,24 +1,28 @@
 ---
-titulo: "Cuánto cuesta y cuánto tarda una sucesión en la Provincia de Buenos Aires"
+titulo: "Cuánto cuesta y cómo se tramita una sucesión en la Provincia de Buenos Aires"
 titulo_seo: "Cuánto tarda y cuánto cuesta una sucesión en Buenos Aires"
-descripcion: "Una sucesión en la Provincia puede tener declaratoria en pocos meses y cerrarse dentro del año. Etapas, plazos reales y todos los costos, uno por uno."
-copete: "La pregunta que todo heredero hace primero y que casi ningún estudio responde por escrito. Acá está el desglose completo de costos y tiempos, sin promesas irreales."
+descripcion: "Etapas judiciales y extrajudiciales, costos y documentación de una sucesión en la Provincia de Buenos Aires. Qué depende de cada caso."
+copete: "Una guía para entender las etapas de la sucesión, qué trámites pueden continuar fuera del juzgado y qué rubros integran el costo."
 materia: "Sucesiones"
 fecha: "2026-07-31"
-actualizado: "2026-11-14"
+actualizado: "2026-12-27"
 resumen:
-  - En la Provincia de Buenos Aires no existe la sucesión ante escribano: siempre es un proceso judicial.
-  - El costo total tiene cinco componentes: tasa de justicia, honorarios, aportes previsionales, impuesto a la herencia y gastos de trámite.
-  - Con documentación completa y herederos que colaboran, la declaratoria puede lograrse en pocos meses.
+  - La declaratoria de herederos o aprobación del testamento es la etapa central; luego, si se cumplen los requisitos del art. 733 del CPCCBA, ciertas actuaciones pueden continuar extrajudicialmente.
+  - El costo puede incluir tasa de justicia, honorarios, aportes previsionales, ITGB cuando corresponda y gastos de trámite.
+  - No existe un plazo único: los tiempos dependen de la documentación, los bienes, la conformidad de los herederos y los requisitos registrales.
 ---
 
 Es la primera pregunta que hace todo heredero, y la que casi ningún estudio responde por escrito: ¿cuánto me va a costar y cuánto va a tardar? La respuesta honesta es "depende de qué bienes haya y de si los herederos se ponen de acuerdo" — pero eso no le sirve a nadie como respuesta completa. Acá está el desglose real de una sucesión en la Provincia de Buenos Aires: qué se paga, a quién, en qué momento, y qué plazos son realistas.
 
-!! La Provincia de Buenos Aires es una de las pocas jurisdicciones del país que grava las herencias con el Impuesto a la Transmisión Gratuita de Bienes.
+!! La Provincia de Buenos Aires aplica el Impuesto a la Transmisión Gratuita de Bienes (ITGB) cuando se configuran sus requisitos legales. La obligación concreta depende del valor transmitido, los mínimos vigentes, las exenciones y el parentesco.
 
-## Primero, lo estructural: en la Provincia, la sucesión es siempre judicial
+## Cómo se inicia y qué puede continuar fuera del juzgado
 
-A diferencia de lo que muchos creen (o leen sobre otras jurisdicciones), en la Provincia de Buenos Aires la herencia se tramita mediante un **proceso judicial sucesorio**, con intervención de un juez y patrocinio letrado obligatorio. No existe la "sucesión ante escribano". Eso no significa que sea necesariamente lenta ni conflictiva: la enorme mayoría de las sucesiones son procesos voluntarios donde nadie pelea con nadie, y la diferencia entre una sucesión de meses y una de años suele estar en la gestión activa del expediente, no en el juzgado.
+La apertura del proceso sucesorio y la obtención de la declaratoria de herederos o la aprobación del testamento requieren revisar la competencia y los recaudos procesales aplicables. En la Provincia de Buenos Aires, el artículo 733 del Código Procesal Civil y Comercial dispone que, una vez aprobada la validez del testamento o dictada la declaratoria, si todos los herederos son capaces y existe conformidad entre ellos, los trámites posteriores pueden continuar extrajudicialmente a cargo de los profesionales intervinientes. Entre esas actuaciones pueden encontrarse inventario, avalúo, partición y adjudicación, con las intervenciones administrativas que correspondan.
+
+Además, la Disposición Técnico Registral 4/2026 del Registro de la Propiedad bonaerense prevé que ciertas registraciones —incluidas particiones, declaratorias, cesiones de derechos hereditarios y testamentos— puedan solicitarse con documentos judiciales o notariales, acompañados de certificado catastral y cumpliendo los recaudos aplicables. Esa regla registral no debe confundirse con una habilitación general para tramitar cualquier sucesión íntegramente ante escribano: el camino depende del origen y la naturaleza del documento, de la etapa del proceso y de la situación de los herederos.
+
+La regla práctica es distinguir la etapa necesaria para reconocer a los herederos de los actos posteriores que, cuando se cumplen los requisitos legales, pueden realizarse fuera del expediente judicial.
 
 ## Los costos, uno por uno
 
@@ -48,7 +52,7 @@ Un consejo práctico: desconfíe de cualquier número cerrado ofrecido antes de 
 
 5. **Liquidación de tasa e impuestos, e inscripción de los bienes** a nombre de los herederos. Recién con la inscripción los bienes quedan en condiciones plenas de venderse o dividirse.
 
-**Plazos realistas:** con la documentación completa y herederos que colaboran, la declaratoria puede obtenerse en pocos meses, y el trámite completo —con inscripción incluida— razonablemente dentro del año. Cuando hay bienes sin escriturar, herederos que no firman o desacuerdos sobre la partición, los tiempos se estiran a años. La variable que más acelera una sucesión no es el juzgado: es que alguien impulse el expediente cada semana en lugar de esperar que avance solo.
+**Tiempos:** no es responsable prometer una duración estándar ni asegurar que el trámite terminará dentro de un plazo fijo. Inciden la documentación, la cantidad y ubicación de los bienes, la publicación de edictos, los informes, la existencia de herederos incapaces o ausentes, los desacuerdos y los tiempos del juzgado y de los registros. Una gestión ordenada ayuda a evitar demoras prevenibles, pero no controla los tiempos de organismos y tribunales.
 
 ## Las tres situaciones que encarecen todo
 
@@ -60,4 +64,4 @@ Un consejo práctico: desconfíe de cualquier número cerrado ofrecido antes de 
 
 ## En resumen
 
-Una sucesión en la Provincia de Buenos Aires tiene costos previsibles si se los releva antes de empezar, y plazos razonables si el expediente se gestiona activamente. En [la página de sucesiones](/sucesiones) explicamos cómo trabajamos tanto las sucesiones simples como las particiones con herederos en desacuerdo, y puede solicitar una [evaluación confidencial](/evaluacion) con el detalle de su caso para recibir un panorama concreto de costos y tiempos.
+Una sucesión en la Provincia de Buenos Aires requiere distinguir la etapa de declaratoria de las actuaciones posteriores, que en ciertos supuestos pueden continuar extrajudicialmente. Los costos y tiempos dependen del patrimonio, la documentación y la situación de los herederos. En [la página de sucesiones](/sucesiones) explicamos cómo trabajamos tanto las sucesiones simples como las particiones con herederos en desacuerdo, y puede solicitar una [consulta inicial](/evaluacion) con el detalle de su caso para recibir un panorama concreto de costos y tiempos.
