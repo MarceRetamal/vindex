@@ -14,7 +14,7 @@ resumen:
 
 Un mes la pensión estaba depositada como siempre. Al siguiente, no. Sin carta, sin resolución, sin nadie que atienda el teléfono para explicar por qué una prestación de la que depende un tratamiento, un alquiler o la comida de una familia simplemente dejó de existir. Esa escena se repitió decenas de miles de veces en los últimos dos años, y generó una de las batallas judiciales más intensas que se recuerden contra un organismo del Estado. Si usted o un familiar están en esa situación, o llevan meses esperando que ANDIS resuelva una solicitud que no avanza, este artículo le cuenta el estado real de las cosas, sin promesas infladas y sin resignación anticipada. Porque el mapa judicial cambió varias veces en pocos meses, y conviene entenderlo antes de decidir qué hacer.
 
-!! Estos reclamos tramitan ante la justicia federal. Nuestro estudio cuenta con matrícula federal para llevarlos.
+!! Antes de iniciar una acción, debe verificarse la competencia del tribunal y la habilitación profesional necesaria para intervenir.
 
 ## Cómo se llegó hasta acá
 
@@ -38,6 +38,6 @@ Hay además una segunda situación, distinta de la suspensión, que tiene su pro
 
 Lo primero es ordenar los papeles, porque estos reclamos se ganan con documentación. El Certificado Único de Discapacidad vigente, la historia clínica y los estudios que acreditan la condición, toda notificación o constancia que tenga de ANDIS, los comprobantes de cuándo cobró por última vez, y si hizo presentaciones o reclamos, sus números de trámite. Segundo, dejar asentado el reclamo administrativo, que además de ser un paso a veces necesario, construye la prueba de la demora o de la arbitrariedad. Y tercero, con eso en la mano, evaluar la vía judicial que corresponde a su caso: no es lo mismo una suspensión sin notificación, una baja tras una auditoría a la que no pudo presentarse, o una solicitud nueva cajoneada. Cada escenario tiene su estrategia y sus plazos, y los plazos en materia de amparo son cortos, así que la consulta temprana no es un detalle.
 
-Una aclaración que corresponde hacer: estos reclamos tramitan ante la justicia federal, y nuestro estudio cuenta con matrícula federal para llevarlos, con base en La Plata y alcance en la región.
+La competencia y la vía procesal deben analizarse según el tipo de prestación, el acto cuestionado y la autoridad que intervino. La eventual actuación exige verificar también la habilitación profesional correspondiente.
 
-Este es el estado de situación a julio de 2026, en una materia que sigue moviéndose: lo que resuelva la Corte Suprema, y la forma en que se aplique el nuevo régimen de pensiones de la reglamentación de la ley de emergencia, pueden volver a cambiar el tablero. Si le suspendieron la pensión, se la denegaron o su trámite no avanza, puede contarnos su situación a través de la [evaluación confidencial](/evaluacion): revisamos su documentación y le decimos con franqueza qué vía tiene sentido en su caso y cuál no.
+Este artículo queda pendiente de actualización y verificación de los expedientes citados. El estado de la normativa y de las causas judiciales puede haber cambiado: lo que resuelva la Corte Suprema, y la forma en que se aplique el nuevo régimen de pensiones de la reglamentación de la ley de emergencia, pueden volver a cambiar el tablero. Si le suspendieron la pensión, se la denegaron o su trámite no avanza, puede contarnos su situación a través de la [evaluación confidencial](/evaluacion): revisamos su documentación y le decimos con franqueza qué vía tiene sentido en su caso y cuál no.
