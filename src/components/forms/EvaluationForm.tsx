@@ -197,8 +197,8 @@ export function EvaluationForm() {
             Consulta recibida.
           </h3>
           <p className="text-[14px] leading-relaxed text-zinc-400 font-light md:text-[15px] text-justify md:text-center">
-            Te vamos a llamar al teléfono que dejaste dentro de las próximas 24 horas hábiles. Mientras tanto, guardá
-            los mensajes, documentos y notificaciones relacionados con tu caso.
+            Recibimos el envío. Si necesitamos ampliar la información, nos comunicaremos utilizando los datos que
+            dejaste. Mientras tanto, conservá los mensajes, documentos y notificaciones relacionados con tu caso.
           </p>
           {wa ? (
             <TrackedLink
