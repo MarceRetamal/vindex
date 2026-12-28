@@ -10,7 +10,7 @@ borrador: "no"
 resumen:
   - Juntá el CUD, los informes médicos y el número y la fecha de cada trámite.
   - Las obras sociales y prepagas deben cubrir las prestaciones de la Ley 24.901.
-  - Si hay una negativa, una demora excesiva o una suspensión, el amparo es la vía rápida.
+  - Si hay una negativa, una demora excesiva o una suspensión, puede evaluarse un reclamo administrativo o judicial. La procedencia del amparo depende de la urgencia, la documentación y los requisitos del caso.
 ---
 
 Rehabilitación, transporte, apoyos escolares, un certificado o una pensión: cuando alguna de esas respuestas se demora o se niega, hay formas de reclamar.
