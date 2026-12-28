@@ -8,7 +8,7 @@ fecha: "2026-07-31"
 actualizado: "2026-07-31"
 resumen:
   - El cónyuge no hereda los bienes gananciales cuando concurre con hijos: solo retiene la mitad que ya era suya.
-  - El conviviente no hereda nunca por ley, aunque hayan compartido veinte años de vida en pareja.
+  - El conviviente no es heredero legítimo en la sucesión intestada por el solo hecho de convivir, aunque la ley reconoce otros derechos que deben analizarse según el caso.
   - Con que exista un solo pariente hasta el cuarto grado, la herencia no pasa al Estado.
 ---
 
@@ -58,4 +58,4 @@ En la Provincia de Buenos Aires, la herencia se materializa a través del **proc
 
 ## En resumen
 
-Sin testamento, hereda quien la ley dice — y la ley tiene reglas que sorprenden: el cónyuge no hereda los gananciales cuando hay hijos, el separado de hecho queda afuera, y el conviviente no hereda nunca. Si acaba de perder a un familiar y necesita ordenar la sucesión, o si quiere planificar en vida para que su patrimonio termine donde usted decide, en [la página de sucesiones](/sucesiones) explicamos cómo intervenimos, y puede solicitar una [evaluación confidencial del caso](/evaluacion).
+Sin testamento, hereda quien la ley dice — y la ley tiene reglas que sorprenden: el cónyuge no hereda los gananciales cuando hay hijos, el separado de hecho queda afuera, y el conviviente no es heredero en la sucesión intestada por el solo hecho de convivir. Si acaba de perder a un familiar y necesita ordenar la sucesión, o si quiere planificar en vida para que su patrimonio termine donde usted decide, en [la página de sucesiones](/sucesiones) explicamos cómo intervenimos, y puede solicitar una [evaluación confidencial del caso](/evaluacion).
