@@ -69,7 +69,7 @@ No hay un monto fijo por hijo: cada cuota se calcula según lo que necesita ese 
 
 Son valores de referencia del informe técnico que el INDEC publicó el 17 de diciembre de 2026. El próximo, con los valores de diciembre, sale el 18 de enero de 2027. Los informes y la serie completa desde 2020 están en la [página oficial de la canasta de crianza del INDEC](https://www.indec.gob.ar/indec/web/Nivel4-Tema-4-43-173).
 
-La canasta llega hasta los 12 años. Para hijos de 13 años o más, el INDEC no publica un valor propio, porque considera que desde esa edad disminuyen las horas de cuidado. Las necesidades, en cambio, no bajan: los tribunales toman como base el tramo de 6 a 12 años y la ajustan hacia arriba según la edad y los gastos reales del adolescente. Por ejemplo, en junio de 2024 la Cámara de Apelaciones de Gualeguaychú fijó para dos adolescentes una cuota equivalente a una vez y media la canasta de 6 a 12 años.
+La serie oficial llega hasta los 12 años. Para adolescentes de 13 años o más, el INDEC no publica un valor equivalente: sus necesidades deben acreditarse con gastos concretos, edad, situación educativa, salud y demás circunstancias. No corresponde extrapolar automáticamente el valor de un tramo de edad a otro.
 
 Tres cosas para leer bien ese número:
 
@@ -79,13 +79,13 @@ Tres cosas para leer bien ese número:
 
 - **Los montos de años anteriores no sirven.** Si encontró una cifra de 2023 o de 2024, ya no refleja lo que cuesta hoy criar a un hijo. Por la misma razón, una cuota fijada en pesos sin actualización pierde valor mes a mes.
 
-Cuando quien debe la cuota tiene sueldo registrado, el juez suele fijarla como un porcentaje de sus ingresos, y la canasta funciona como control de que ese porcentaje alcance. Los fallos más recientes sobre cómo se usa están en [la canasta de crianza y lo que están fallando los jueces](/blog/canasta-crianza-cuota-alimentaria-fallos).
+Cuando quien debe la cuota tiene sueldo registrado, el juez puede fijarla como un porcentaje de sus ingresos. La canasta puede servir como elemento de comparación con los gastos, pero no funciona como una tabla de conversión ni como un control legal obligatorio. Los fallos más recientes sobre cómo se usa están en [la canasta de crianza y lo que están fallando los jueces](/blog/canasta-crianza-cuota-alimentaria-fallos).
 
 ## Ejemplo de lectura de la canasta para dos hijos
 
 Tampoco hay un número fijo para dos hijos. Se miran las necesidades de cada uno por separado, según su edad, sus gastos y su nivel de vida, y se las pone frente a la capacidad económica de quien debe la cuota. La Canasta de Crianza del INDEC ayuda porque da un valor distinto para cada tramo de edad.
 
-Un ejemplo de cómo se arma el piso con la canasta:
+Un ejemplo de suma de los valores estadísticos publicados para cada tramo:
 
 - Hijo de 4 años (tramo de 4 a 5 años): $608.989.
 
@@ -95,7 +95,7 @@ Un ejemplo de cómo se arma el piso con la canasta:
 
 Son valores de noviembre de 2026, según el informe del INDEC publicado el 17 de diciembre de 2026. Si uno de los hijos tiene 13 años o más, la canasta no tiene un valor para su edad: se parte del tramo de 6 a 12 años y se ajusta según sus necesidades, como explicamos en la sección anterior.
 
-Sobre ese piso se agregan los gastos propios de cada uno, como el colegio, la salud o las actividades, y se descuenta lo que ya aporta el progenitor que convive con ellos, porque las tareas cotidianas de cuidado también cuentan como aporte (art. 660 del Código Civil y Comercial).
+Sobre esa referencia estadística deben analizarse los gastos propios de cada hijo, como el colegio, la salud o las actividades, y se descuenta lo que ya aporta el progenitor que convive con ellos, porque las tareas cotidianas de cuidado también cuentan como aporte (art. 660 del Código Civil y Comercial).
 
 Cuando la cuota se fija como porcentaje del sueldo, ese porcentaje cambia según cuántos hijos haya, pero no hay una tabla legal que diga cuánto corresponde para uno, dos o tres. Cada juez lo define según las necesidades de los chicos y la capacidad del obligado.
 
