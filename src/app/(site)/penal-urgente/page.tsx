@@ -27,17 +27,17 @@ const scenarios = [
   {
     title: 'Recibió una notificación o citación',
     description:
-      'IPP iniciada, citación a prestar declaración, medida cautelar notificada. El primer movimiento después de enterarse define la posición de todo lo que sigue.',
+      'Puede tratarse de una citación, una medida cautelar o una actuación dentro de una IPP. Primero hay que identificar la autoridad, el carácter de la citación y los plazos indicados.',
   },
   {
     title: 'Lo denunciaron y considera que es infundado',
     description:
-      'Una denuncia falsa o exagerada no se resuelve sola ni se resuelve rápido. Se resuelve con encuadre técnico del expediente desde el primer escrito.',
+      'La calificación de los hechos y la prueba deben revisarse a partir de la denuncia y de las actuaciones. La respuesta adecuada depende de la etapa procesal y de la situación concreta.',
   },
   {
     title: 'Está en el marco de un proceso de violencia de género',
     description:
-      'Asistencia técnica en la instancia penal y en las medidas de protección conexas, con el mismo estándar de rigor procesal que cualquier otra causa.',
+      'La intervención puede involucrar actuaciones penales y medidas de protección en otros fueros. Es importante respetar las medidas vigentes y revisar la competencia de cada actuación.',
   },
   {
     title: 'Lo denunciaron por estafa o incumplimiento',
@@ -51,7 +51,7 @@ const caseTags = ['Denuncias penales', 'Denuncias falsas', 'Violencia de género
 const faqs = [
   {
     q: '¿Qué hago si me llegó una notificación de una IPP?',
-    a: 'No responda ni se presente sin asesoramiento previo, incluso si considera que la situación es simple de explicar. El encuadre técnico del expediente en las primeras horas condiciona las etapas siguientes.',
+    a: 'Lea la notificación completa y verifique en qué carácter fue citado, qué autoridad interviene y cuál es la fecha indicada. Antes de declarar o presentar un escrito, conviene consultar el expediente y el alcance de la citación; no ignore una convocatoria ni deje vencer el plazo.',
   },
   {
     q: '¿Puedo hablar con la otra parte para resolverlo directamente?',
@@ -59,7 +59,7 @@ const faqs = [
   },
   {
     q: '¿Una denuncia falsa se cae sola con el tiempo?',
-    a: 'No necesariamente. Una denuncia sin fundamento puede avanzar igual si no se ataca su admisibilidad y su prueba de forma técnica y a tiempo.',
+    a: 'No necesariamente. Una denuncia no se archiva por el solo hecho de que la persona denunciada la considere infundada. La respuesta depende de la prueba, de la etapa procesal y de las decisiones del Ministerio Público y del juez.',
   },
   {
     q: '¿Atienden causas fuera de La Plata?',
@@ -153,8 +153,8 @@ export default function PenalUrgentePage() {
 
       <div className="mt-12 md:mt-16">
         <PageCta
-          eyebrow="Evaluación confidencial"
-          title="Cada hora que pasa sin encuadre técnico es una hora que juega para la otra parte."
+          eyebrow="Consulta inicial"
+          title="Una citación o medida judicial merece una revisión cuidadosa."
           description="Compartí los datos iniciales y la documentación disponible para revisar la situación y sus posibles próximos pasos."
           buttonHref="/evaluacion"
           buttonLabel="Solicitar Evaluación del Caso"
