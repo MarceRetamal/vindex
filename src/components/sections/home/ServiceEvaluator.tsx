@@ -7,7 +7,6 @@ import { Section } from '@/components/ui/Section'
 import {
   AREAS_EVALUADOR,
   DETALLE_MAX,
-  HORARIO,
   LINEA_GENERAL,
   LINEA_PROFESIONAL,
   armarMensaje,
