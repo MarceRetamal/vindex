@@ -7,7 +7,6 @@ materia: "Responsabilidad del Estado"
 fecha: "2026-10-13"
 actualizado: "2026-12-27"
 borrador: "si"
-borrador: "no"
 resumen:
   - La Municipalidad de La Plata no tiene una ordenanza propia que regule o prohíba el transporte por aplicaciones: aplica por analogía la normativa de remises.
   - Fundar un secuestro en una norma pensada para otra actividad vulnera el principio de legalidad y abre la puerta a reclamar la devolución del vehículo.
