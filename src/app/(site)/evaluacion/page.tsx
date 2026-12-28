@@ -9,9 +9,9 @@ import { RowList } from '@/components/ui/RowList'
 import { SectionTitle } from '@/components/ui/SectionTitle'
 
 export const metadata: Metadata = buildMetadata({
-  title: 'Consulta jurídica confidencial en La Plata',
+  title: 'Consulta jurídica en La Plata',
   description:
-    'Contanos qué pasó y te decimos qué podés hacer. Consulta confidencial con respuesta en un plazo máximo de 24 horas hábiles. La Plata y provincia.',
+    'Contanos qué pasó y compartí la información necesaria para una primera revisión. La Plata y Provincia de Buenos Aires.',
   path: '/evaluacion',
 })
 
@@ -25,8 +25,8 @@ const steps = [
     description: 'Vemos qué opciones tenés, qué plazos corren y qué documentación conviene reunir.',
   },
   {
-    title: 'Te llamamos',
-    description: 'En un plazo máximo de 24 horas hábiles te explicamos cómo seguir.',
+    title: 'Nos ponemos en contacto',
+    description: 'Si necesitamos ampliar la información, utilizaremos los datos de contacto que indiques.',
   },
 ]
 
@@ -37,7 +37,7 @@ export default function EvaluacionPage() {
 
       <PageIntro
         title="Contanos qué pasó. Te decimos qué podés hacer."
-        description="Tu consulta es confidencial. Respondemos en un plazo máximo de 24 horas hábiles."
+        description="La información se utiliza para revisar tu consulta y se trata con la reserva correspondiente. Enviá solo los datos necesarios para explicar la situación."
       />
 
       {/* El formulario va primero en el DOM (y en el celular); en escritorio los pasos quedan a la izquierda. */}
@@ -49,11 +49,8 @@ export default function EvaluacionPage() {
                 Confidencialidad
               </p>
               <p className="text-[14px] leading-relaxed text-[var(--text-secondary)]">
-                Lo que contás está protegido por el secreto profesional. Cuanto más claro sea lo que pasó, mejor
-                podemos orientarte.
-              </p>
-              <p className="mt-3 text-[14px] leading-relaxed text-[var(--text-secondary)]">
-                El plazo de 24 horas hábiles no corre en feriados ni durante la feria judicial de enero.
+                La información que compartís se trata con reserva. Evitá incluir datos sensibles de terceros que no
+                sean necesarios para explicar el problema.
               </p>
             </div>
             <EvaluationForm />
