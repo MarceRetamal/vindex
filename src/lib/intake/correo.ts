@@ -110,7 +110,7 @@ export async function sendCourtesyEmail(transporter: Transporter, payload: Intak
 
   const areaLabel = AREA_LABELS[payload.area]
   const subject = `Recibimos tu consulta — VINDEX LEGAL`
-  const text = `VINDEX LEGAL — Estudio jurídico en La Plata\n--------------------------------------------------\nReferencia: ${requestID}\n\nHola ${payload.name},\n\nRecibimos tu consulta sobre: ${areaLabel}.\n\nLa vamos a leer con atención y te llamamos dentro de las próximas 24 horas hábiles al ${payload.phone}.\n\nMientras tanto, guardá todo lo que tengas relacionado: mensajes, documentos, fotos, recibos y notificaciones.\n\nEsta confirmación no implica que aceptemos el caso ni genera una relación profesional hasta que lo conversemos.\n\nVINDEX LEGAL\nhttps://vindexlegal.com.ar`.trim()
+  const text = `VINDEX LEGAL — Estudio jurídico en La Plata\n--------------------------------------------------\nReferencia: ${requestID}\n\nHola ${payload.name},\n\nRecibimos tu consulta sobre: ${areaLabel}.\n\nLa vamos a revisar y, si necesitamos ampliar la información, nos comunicaremos al ${payload.phone}.\n\nMientras tanto, guardá todo lo que tengas relacionado: mensajes, documentos, fotos, recibos y notificaciones.\n\nEsta confirmación no implica que aceptemos el caso ni genera una relación profesional hasta que lo conversemos.\n\nVINDEX LEGAL\nhttps://vindexlegal.com.ar`.trim()
 
   const html = `
     <div style="background-color: #0B0F17; font-family: 'Helvetica Neue', Arial, sans-serif; padding: 40px 20px; text-align: center; color: #F3F4F6;">
@@ -125,7 +125,7 @@ export async function sendCourtesyEmail(transporter: Transporter, payload: Intak
         </div>
         <p style="font-size: 14px; color: #9CA3AF; font-family: monospace; margin-bottom: 25px; margin-top: 0;">REF: ${requestID}</p>
         <p style="font-size: 16px; line-height: 1.6; color: #E5E7EB; margin-bottom: 20px;">Hola <strong>${escapeHtml(payload.name)}</strong>,</p>
-        <p style="font-size: 15px; line-height: 1.7; color: #D1D5DB; margin-bottom: 18px;">Recibimos tu consulta sobre <strong>${escapeHtml(areaLabel)}</strong>. La vamos a leer con atención y te llamamos dentro de las próximas <strong>24 horas hábiles</strong> al <span style="color: #FFFFFF; font-weight: 600;">${escapeHtml(payload.phone)}</span>.</p>
+        <p style="font-size: 15px; line-height: 1.7; color: #D1D5DB; margin-bottom: 18px;">Recibimos tu consulta sobre <strong>${escapeHtml(areaLabel)}</strong>. Vamos a revisar la información y, si necesitamos ampliar algún dato, nos comunicaremos al <span style="color: #FFFFFF; font-weight: 600;">${escapeHtml(payload.phone)}</span>.</p>
         <p style="font-size: 15px; line-height: 1.7; color: #D1D5DB; margin-bottom: 18px;">Mientras tanto, guardá todo lo que tengas relacionado con tu caso: mensajes, documentos, fotos, recibos y notificaciones.</p>
         <p style="font-size: 13px; line-height: 1.6; color: #9CA3AF; margin-bottom: 35px;">Esta confirmación no implica que aceptemos el caso ni genera una relación profesional hasta que lo conversemos.</p>
         <div style="border-top: 1px solid #1F2937; padding-top: 25px; font-size: 13px; color: #9CA3AF; line-height: 1.6;">
