@@ -300,7 +300,7 @@ export function ServiceEvaluator() {
                       }
                       className="glass-btn glass-btn-primary w-full sm:w-auto"
                     >
-                      Enviar evaluación por WhatsApp
+                      Enviar consulta por WhatsApp
                     </a>
                     <button
                       type="button"
