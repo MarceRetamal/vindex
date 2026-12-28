@@ -188,9 +188,9 @@ export default async function AreaPage({ params }: Props) {
 
       <div className="mt-10 md:mt-14">
         <PageCta
-          eyebrow="Evaluación confidencial"
-          title="Contanos qué pasó y te decimos qué podés hacer."
-          description="Te respondemos en un plazo máximo de 24 horas hábiles. Tu consulta es confidencial."
+          eyebrow="Consulta inicial"
+          title="Contanos qué pasó y revisamos las posibles vías de actuación."
+          description="Compartí la información necesaria para una primera revisión. La posibilidad de intervenir depende de la materia y las circunstancias del caso."
           buttonHref="/evaluacion"
           buttonLabel="Contar mi caso"
         />
