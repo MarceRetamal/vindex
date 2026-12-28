@@ -2,6 +2,7 @@
 
 import Link from 'next/link'
 import { useEffect, useRef } from 'react'
+import { X } from 'lucide-react'
 import { navigation } from '@/data/navigation'
 import { siteConfig } from '@/data/site'
 import { Button } from '@/components/ui/Button'
@@ -47,7 +48,21 @@ export function MobileMenu({ isOpen, pathname, onClose }: MobileMenuProps) {
         isOpen ? 'pointer-events-auto opacity-100' : 'pointer-events-none opacity-0'
       )}
     >
-      <div className="mx-auto flex h-full max-w-[1200px] flex-col px-5 pb-10 pt-[96px]">
+      <div className="mx-auto flex h-full max-w-[1200px] flex-col px-5 pb-10 pt-5">
+        <div className="mb-6 flex h-11 shrink-0 items-center justify-between">
+          <span className="text-sm font-extrabold uppercase tracking-[0.3em] text-white">
+            VINDEX <span className="text-[0.55em] font-semibold tracking-[0.2em] text-[var(--vindex-silver)]">LEGAL</span>
+          </span>
+          <button
+            type="button"
+            onClick={() => onClose({ devolverFoco: true })}
+            aria-label="Cerrar menú"
+            className="glass inline-flex h-11 w-11 items-center justify-center rounded-full text-white transition-colors hover:bg-white/10"
+          >
+            <X aria-hidden className="h-5 w-5" />
+          </button>
+        </div>
+
         <nav ref={navRef} className="flex flex-col gap-2" aria-label="Móvil">
           {navigation.map((item, i) => {
             const isActive = pathname === item.href
