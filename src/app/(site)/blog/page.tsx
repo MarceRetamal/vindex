@@ -70,6 +70,7 @@ export default function BlogPage() {
                     {nota.imagen ? (
                       <Cover
                         src={nota.imagen}
+                        prioritaria={index === 0}
                         className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.045]"
                       />
                     ) : (
@@ -126,7 +127,7 @@ export default function BlogPage() {
             <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_78%_50%,rgba(176,141,87,0.18),transparent_42%),linear-gradient(105deg,#0B1016_0%,#151D25_60%,#080B10_100%)]" />
             <div className="absolute bottom-0 right-0 top-0 hidden w-[48%] opacity-90 md:block">
               {/* Ilustración decorativa vectorial; el mensaje y el CTA permanecen en HTML accesible. */}
-              <svg viewBox="0 0 680 340" role="img" aria-label="" className="h-full w-full" preserveAspectRatio="xMidYMid slice">
+              <svg viewBox="0 0 680 340" className="h-full w-full" preserveAspectRatio="xMidYMid slice">
                 <defs>
                   <linearGradient id="desk-metal" x1="0" y1="0" x2="1" y2="1">
                     <stop offset="0" stopColor="#D8C397" />
