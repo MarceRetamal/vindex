@@ -111,9 +111,9 @@ Los alimentos se deben **desde el día de la demanda — o desde la interpelaci�
 
 Contra el incumplimiento hay un arsenal concreto, escalable según la gravedad:
 
-- **Ejecución de lo adeudado**, con intereses: si la cuota está fijada por sentencia o por acuerdo homologado, es un título que permite embargar sueldo, cuentas y bienes. De ahí la regla de oro: los arreglos "de palabra" no protegen a nadie — el acuerdo se homologa judicialmente, siempre.
+- **Ejecución de lo adeudado**, con intereses: si la cuota fue fijada judicialmente o existe un acuerdo homologado, puede reclamarse su cumplimiento y solicitarse embargo de sueldo, cuentas o bienes, según corresponda. Los arreglos de palabra son más difíciles de probar y no tienen por sí solos la misma fuerza ejecutoria; conviene documentar el acuerdo y evaluar su homologación.
 
-- **Registro de Deudores Alimentarios Morosos.** En la Provincia de Buenos Aires (Ley 13.074), la inscripción del deudor le bloquea en la práctica trámites cotidianos: licencia de conducir, habilitaciones, contrataciones con el Estado, entre otros. Es una presión silenciosa y muy efectiva.
+- **Registro de Deudores Alimentarios Morosos.** En la Provincia de Buenos Aires, la Ley 13.074 —modificada por la Ley 15.520— dispone la inscripción por orden judicial cuando la persona obligada incumple una cuota provisoria o definitiva, luego de ser intimada y si no acredita el pago. La inscripción afecta distintos trámites: operaciones bancarias y financieras, habilitaciones comerciales, concesiones y licitaciones, y la obtención o renovación de la licencia de conducir. La ley prevé permisos provisionales por 120 días para determinadas habilitaciones comerciales y por 60 días para la licencia, con obligación de regularizar la situación. [Consultar el texto actualizado de la Ley 13.074](https://normas.gba.gob.ar/documentos/B1758s40.html).
 
 - **Medidas conminatorias.** Los juzgados de familia han convalidado medidas creativas para forzar el cumplimiento, desde intereses agravados hasta restricciones específicas adaptadas al caso.
 
