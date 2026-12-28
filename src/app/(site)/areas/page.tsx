@@ -82,7 +82,7 @@ export default function AreasPage() {
 
       <div className="mt-14 md:mt-16">
         <PageCta
-          eyebrow="Evaluación confidencial"
+          eyebrow="Consulta inicial"
           title="¿No sabés en qué área entra tu caso?"
           description="Contanos qué pasó y compartí la información necesaria para una primera revisión de tu situación."
           buttonHref="/evaluacion"
