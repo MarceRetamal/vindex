@@ -73,7 +73,7 @@ export default function DireccionPage() {
                 <span className="t-index mt-1 block uppercase">Director</span>
               </p>
             </div>
-            {/* Credenciales del manual de marca 2026 (§7). */}
+            {/* Formación y ámbito de actuación publicados por el estudio. */}
             <dl className="border-b border-[var(--line)]">
               {[
                 ['Formación', `Abogado, ${credentials.university}`],
