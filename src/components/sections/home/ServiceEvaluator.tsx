@@ -295,7 +295,7 @@ export function ServiceEvaluator() {
                       onClick={() =>
                         track('contact_whatsapp', {
                           event_category: 'WhatsApp',
-                          event_label: `Evaluador: ${area.titulo} (${enHorario ? 'general' : 'profesional'})`,
+                          event_label: `Evaluador: ${area.titulo} (${enHorario ? 'profesional' : 'general'})`,
                         })
                       }
                       className="glass-btn glass-btn-primary w-full sm:w-auto"
@@ -331,7 +331,7 @@ export function ServiceEvaluator() {
                       onClick={() =>
                         track('contact_whatsapp', {
                           event_category: 'WhatsApp',
-                          event_label: `Evaluador: ${area.titulo} (${enHorario ? 'profesional' : 'general'})`,
+                          event_label: `Evaluador: ${area.titulo} (${enHorario ? 'general' : 'profesional'})`,
                         })
                       }
                       className="font-semibold text-[var(--accent-bright)] underline-offset-4 hover:underline"
