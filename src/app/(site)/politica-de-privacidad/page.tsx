@@ -18,7 +18,7 @@ const sections = [
     num: '01',
     title: 'Responsable y alcance',
     content: [
-      'Esta política describe el tratamiento de datos personales realizado a través del sitio vindexlegal.com.ar y de los canales de contacto que allí se ofrecen. VINDEX LEGAL es un estudio jurídico con actividad en La Plata, Provincia de Buenos Aires, Argentina.',
+      'Esta política describe el tratamiento de datos personales realizado a través del sitio vindexlegal.com.ar y de los canales de contacto que allí se ofrecen. El responsable del tratamiento de los datos recibidos por este sitio es el Dr. Marcelo F. Retamal, abogado y director de VINDEX LEGAL, estudio jurídico con actividad en La Plata, Provincia de Buenos Aires, Argentina.',
       'La información se trata conforme a la Ley 25.326 de Protección de los Datos Personales y las normas que resulten aplicables. Para consultas sobre privacidad o para ejercer derechos, el canal de contacto es info@vindexlegal.com.ar.',
     ],
   },
