@@ -15,7 +15,7 @@ import { SectionTitle } from '@/components/ui/SectionTitle'
 
 const metaTitulo = 'Abogado Penal Urgente en La Plata'
 const metaDescripcion =
-  'Defensa penal ante denuncias, medidas cautelares y citaciones urgentes en la Provincia de Buenos Aires. Evaluación confidencial en menos de 24 hs hábiles.'
+  'Defensa penal ante denuncias, medidas cautelares y citaciones en La Plata y la Provincia de Buenos Aires. Revisión inicial de la situación y su documentación.'
 
 export const metadata: Metadata = buildMetadata({
   title: metaTitulo,
@@ -97,7 +97,7 @@ export default function PenalUrgentePage() {
 
       <PageIntro
         title="Abogado penal urgente en La Plata"
-        description="Lo urgente no es explicar lo que pasó: es ordenar lo que sigue. VINDEX LEGAL interviene en causas penales en toda la Provincia de Buenos Aires, con base en La Plata. Evaluación confidencial del expediente, sin costo, en menos de 24 hs hábiles."
+        description="Ante una denuncia, citación o medida judicial, es importante conocer el estado de la causa, la autoridad interviniente y los plazos. VINDEX LEGAL recibe consultas de La Plata y de la Provincia de Buenos Aires. La posibilidad de intervención se evalúa según la competencia y las circunstancias del caso."
       />
 
       <div className="mt-10 md:mt-14">
@@ -155,7 +155,7 @@ export default function PenalUrgentePage() {
         <PageCta
           eyebrow="Evaluación confidencial"
           title="Cada hora que pasa sin encuadre técnico es una hora que juega para la otra parte."
-          description="La consulta inicial es confidencial y no lo compromete a nada hasta contar con un dictamen de viabilidad."
+          description="Compartí los datos iniciales y la documentación disponible para revisar la situación y sus posibles próximos pasos."
           buttonHref="/evaluacion"
           buttonLabel="Solicitar Evaluación del Caso"
         />
