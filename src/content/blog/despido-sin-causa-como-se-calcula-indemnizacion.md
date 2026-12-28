@@ -8,12 +8,12 @@ fecha: "2026-07-31"
 actualizado: "2026-12-27"
 borrador: "no"
 resumen:
-  - La Ley 27.802 modificó en 2026 el artículo 245 de la LCT: definió qué conceptos integran la base salarial y estableció un tope legal vinculado al convenio colectivo.
+  - La Ley 27.802 modificó en 2026 el artículo 245 de la LCT: precisó la base salarial, el tope convencional y un límite mínimo del 67 % de la base calculada.
   - El preaviso a cargo del empleador es de un mes hasta cinco años de antigüedad y de dos meses cuando la supera; durante el período de prueba no es exigible.
   - La liquidación depende de la fecha de extinción, la modalidad contractual, el convenio aplicable y los conceptos adeudados.
 ---
 
-Un despido sin causa no se calcula aplicando una fórmula aislada. Hay que revisar la fecha de ingreso y de extinción, la remuneración, el convenio colectivo, el período de prueba y todos los conceptos pendientes. Además, la normativa cambió: la Ley 27.742 modificó distintos aspectos del régimen en 2024 y la Ley 27.802 volvió a modificar, entre otros, los artículos 231 y 245 de la Ley de Contrato de Trabajo en marzo de 2026.
+Un despido sin causa no se calcula aplicando una fórmula aislada. Hay que revisar la fecha de ingreso y de extinción, la remuneración, el convenio colectivo, el período de prueba y todos los conceptos pendientes. Además, la normativa cambió: la Ley 27.742 modificó distintos aspectos del régimen en 2024 y la Ley 27.802 volvió a modificar, entre otros, los artículos 231 y 245 de la Ley de Contrato de Trabajo en marzo de 2026. Podés consultar el [texto actualizado de la LCT](https://www.argentina.gob.ar/normativa/nacional/25552/actualizacion) y la [Ley 27.802](https://www.argentina.gob.ar/normativa/nacional/norma-423680/texto).
 
 !! No uses una calculadora o una liquidación anterior sin comprobar qué texto legal corresponde a la fecha en que terminó la relación laboral.
 
@@ -26,9 +26,9 @@ La Ley 27.802, publicada el 6 de marzo de 2026, precisó la base de cálculo. Se
 - Se consideran los conceptos remuneratorios devengados y pagados en cada mes calendario. El texto excluye conceptos no mensuales, como el sueldo anual complementario, las vacaciones y los premios que no se pagan mensualmente.
 - Se considera habitual el concepto que se devengó al menos seis meses durante el último año calendario.
 - Para conceptos variables —por ejemplo, comisiones u horas extras— se utiliza el promedio de los últimos seis meses o el del último año, si resulta más favorable al trabajador.
-- La base no puede exceder el equivalente a tres veces el salario mensual promedio del convenio colectivo aplicable, calculado para la jornada legal o convencional y sin incluir antigüedad.
+- La base no puede exceder el equivalente a tres veces el salario mensual promedio del convenio colectivo aplicable, calculado para la jornada legal o convencional y sin incluir antigüedad. La propia norma dispone que, en ningún caso, la aplicación del tope puede dejar la base por debajo del 67 % de la remuneración mensual, normal y habitual calculada conforme al artículo.
 
-La aplicación del tope y la discusión sobre su constitucionalidad pueden depender de las circunstancias del caso. No corresponde presentar la doctrina judicial anterior como una garantía automática de que el tope nunca puede reducir la base en más de un tercio: ese análisis requiere revisar la norma vigente, el convenio aplicable y los hechos.
+El límite mínimo del 67 % surge ahora expresamente del texto legal; no debe confundirse con la discusión jurisprudencial anterior sobre el tope. Para calcularlo hay que identificar el convenio colectivo aplicable, la jornada, la base salarial y el tope vigente al momento del despido.
 
 ## Preaviso: artículo 231
 
@@ -63,6 +63,14 @@ Según las circunstancias pueden corresponder, además de la indemnización por 
 - Diferencias salariales, horas extras u otros rubros pendientes.
 
 No todos los conceptos se aplican en todos los casos. La liquidación debe distinguir la indemnización por extinción de los créditos que ya se habían devengado durante la relación laboral.
+
+## Alcance de la indemnización y otros créditos
+
+El texto vigente del artículo 245 establece que la indemnización allí prevista constituye la única reparación procedente frente a la extinción sin causa. También dispone que su percepción extingue los reclamos judiciales o extrajudiciales vinculados al despido, incluidos los de naturaleza civil, contractual o extracontractual, y contempla una excepción para acciones basadas en ilícitos penales.
+
+Esto debe leerse junto con los créditos salariales que se hubieran devengado durante la relación —por ejemplo, remuneraciones ya trabajadas y no pagadas— y con los regímenes especiales que puedan corresponder. No es correcto asumir que cualquier concepto pendiente queda absorbido automáticamente, ni que cualquier daño adicional pueda reclamarse por fuera del régimen. La calificación del rubro, el momento de su devengamiento y la prueba son determinantes.
+
+Cuando se alega un despido discriminatorio, el artículo 245 bis prevé una indemnización agravada del 50 %, que puede incrementarse hasta el 100 % según la gravedad y la prueba del caso. La norma establece que no es acumulable con otros regímenes especiales de agravamiento. La aplicación de estas disposiciones debe analizarse según los hechos y el texto legal vigente.
 
 ## Trabajo no registrado o mal registrado
 
