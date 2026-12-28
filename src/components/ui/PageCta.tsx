@@ -7,6 +7,8 @@ type PageCtaProps = {
   description: string
   buttonLabel?: string
   buttonHref?: string
+  /** Desactiva el revelado por IntersectionObserver en cierres críticos. */
+  reveal?: boolean
 }
 
 export function PageCta({
@@ -15,9 +17,9 @@ export function PageCta({
   description,
   buttonLabel = 'Solicitar evaluación',
   buttonHref = '/evaluacion',
+  reveal = true,
 }: PageCtaProps) {
-  return (
-    <FadeIn>
+  const content = (
       <div data-glass className="glass glass-strong relative mt-14 overflow-hidden rounded-[28px] px-6 py-12 md:mt-16 md:rounded-[40px] md:px-14 md:py-16">
         <div aria-hidden className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-[radial-gradient(circle,rgba(199,204,211,0.07),transparent_65%)]" />
         <p className="t-label">{eyebrow}</p>
@@ -27,6 +29,7 @@ export function PageCta({
           <Button href={buttonHref}>{buttonLabel}</Button>
         </div>
       </div>
-    </FadeIn>
   )
+
+  return reveal ? <FadeIn>{content}</FadeIn> : content
 }
