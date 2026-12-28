@@ -1,16 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Despido sin causa">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Despido sin causa: oficina vacía y documento laboral">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101622"/><stop offset="1" stop-color="#07090C"/></linearGradient>
-<radialGradient id="glow" cx="75%" cy="25%" r="60%"><stop offset="0" stop-color="#C7CCD3" stop-opacity="0.25"/><stop offset="1" stop-color="#C7CCD3" stop-opacity="0"/></radialGradient>
-<pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#C9CED6" stroke-opacity="0.06"/></pattern>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#202A33"/><stop offset=".48" stop-color="#111820"/><stop offset="1" stop-color="#080B10"/></linearGradient>
+<linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#303A43"/><stop offset="1" stop-color="#090D12"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#72552E"/><stop offset=".3" stop-color="#D5B779"/><stop offset=".52" stop-color="#F1DDAA"/><stop offset=".78" stop-color="#9A7440"/><stop offset="1" stop-color="#E1C58A"/></linearGradient>
+<linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#52616E"/><stop offset=".5" stop-color="#D6D9D6"/><stop offset="1" stop-color="#67747F"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0ECE2"/><stop offset="1" stop-color="#BFC0BA"/></linearGradient>
+<radialGradient id="light" cx="72%" cy="28%" r="70%"><stop offset="0" stop-color="#B08D57" stop-opacity=".32"/><stop offset=".5" stop-color="#74828D" stop-opacity=".11"/><stop offset="1" stop-color="#080B10" stop-opacity="0"/></radialGradient>
+<radialGradient id="vignette" cx="50%" cy="45%" r="78%"><stop offset=".55" stop-color="#020508" stop-opacity="0"/><stop offset="1" stop-color="#020508" stop-opacity=".62"/></radialGradient>
+<pattern id="grain" width="70" height="70" patternUnits="userSpaceOnUse"><circle cx="8" cy="13" r="1" fill="#FFF" opacity=".11"/><circle cx="55" cy="42" r="1" fill="#FFF" opacity=".08"/><circle cx="27" cy="61" r="1" fill="#FFF" opacity=".07"/></pattern>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="12"/><feOffset dy="13" dx="2" result="o"/><feComponentTransfer><feFuncA type="linear" slope=".45"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <rect width="1200" height="630" fill="url(#bg)"/>
-<rect width="1200" height="630" fill="url(#grid)"/>
-<rect width="1200" height="630" fill="url(#glow)"/>
-<g fill="none" stroke="#C9CED6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-<rect x="420" y="150" width="200" height="340" rx="12"/>
-<circle cx="580" cy="325" r="9" fill="#C9CED6"/>
-<path d="M690 320h210M860 278l42 42-42 42" stroke="#C7CCD3"/>
-</g>
-<text x="64" y="574" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="8" fill="#C9CED6" fill-opacity="0.55">VINDEX LEGAL</text>
+<rect width="1200" height="630" fill="url(#light)"/>
+<g opacity=".28"><ellipse cx="865" cy="210" rx="250" ry="120" fill="#B08D57"/><ellipse cx="220" cy="190" rx="180" ry="105" fill="#8293A0"/></g>
+
+<path d="M0 500H1200V630H0Z" fill="url(#desk)"/>
+<g opacity=".75"><path d="M720 75H1080V470H720Z" fill="#202A33" stroke="#828B91" stroke-width="5"/><path d="M760 100H1040V450H760Z" fill="url(#light)"/><path d="M900 100V450M760 270H1040" stroke="#AAB0B1" stroke-opacity=".28" stroke-width="4"/></g>
+<g filter="url(#shadow)"><path d="M360 255Q360 220 405 220H555Q600 220 600 265V390H360Z" fill="#313B45" stroke="#A3A9A9" stroke-width="4"/><path d="M375 390H585L620 430H340Z" fill="#1A222A" stroke="#778087" stroke-width="3"/><path d="M470 430V520M405 520H535M425 520L390 580M515 520L550 580" stroke="url(#gold)" stroke-width="10" stroke-linecap="round"/></g>
+<g transform="translate(650 440)rotate(-7)" filter="url(#shadow)"><path d="M0 0H300V125H0Z" fill="url(#paper)"/><path d="M28 30H260M28 52H235M28 74H190" stroke="#858B8B" stroke-width="5" stroke-linecap="round"/><path d="M195 95Q220 70 247 94" fill="none" stroke="#B08D57" stroke-width="5"/></g>
+<rect width="1200" height="630" fill="url(#grain)" opacity=".38"/>
+<rect width="1200" height="630" fill="url(#vignette)"/>
+<path d="M64 570H190" stroke="url(#gold)" stroke-width="3" opacity=".85"/>
+<text x="64" y="602" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="6" fill="#D5C7A7" fill-opacity=".78">VINDEX LEGAL</text>
 </svg>
