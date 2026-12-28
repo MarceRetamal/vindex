@@ -9,10 +9,10 @@ borrador: "no"
 resumen:
   - Pedí la negativa por escrito o dejá constancia de tu reclamo.
   - Conseguí un certificado médico con diagnóstico, tratamiento indicado y urgencia.
-  - El amparo es un juicio rápido y puede incluir una medida urgente para que la cobertura empiece ya.
+  - El amparo puede ser una vía judicial cuando se cumplen sus requisitos. Según la urgencia y la documentación, puede solicitarse una medida cautelar; el juez decide si corresponde y el trámite no tiene un plazo de resultado garantizado.
 ---
 
-Te indicaron un tratamiento, un medicamento o una cirugía y la cobertura te dice que no, o te hace esperar. Esa respuesta no es necesariamente la última palabra.
+Te indicaron un tratamiento, un medicamento o una cirugía y la cobertura te dice que no, o demora la respuesta. Esa decisión puede revisarse según la indicación médica, el alcance del plan y la normativa aplicable.
 
 ## Qué hacer primero
 
