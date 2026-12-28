@@ -5,7 +5,8 @@ descripcion: "La Municipalidad de La Plata secuestra autos de choferes de apps s
 copete: "La Municipalidad le saca el auto a choferes de Uber, Didi y Cabify invocando una ordenanza pensada para remises. El problema es que, en La Plata, esa actividad no tiene todavía una norma propia que la prohíba. Esa debilidad cambia todo el análisis."
 materia: "Responsabilidad del Estado"
 fecha: "2026-10-13"
-actualizado: "2026-12-25"
+actualizado: "2026-12-27"
+borrador: "si"
 borrador: "no"
 resumen:
   - La Municipalidad de La Plata no tiene una ordenanza propia que regule o prohíba el transporte por aplicaciones: aplica por analogía la normativa de remises.
