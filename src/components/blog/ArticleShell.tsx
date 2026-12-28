@@ -98,20 +98,21 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
       </FadeIn>
 
       <div className="mt-10 grid grid-cols-1 gap-12 md:mt-14 lg:grid-cols-[1fr_220px] lg:gap-16">
-        <FadeIn delay={0.1}>
-          <div
-            className="vindex-article-body max-w-3xl
-              [&>p:first-child]:text-[18px] [&>p:first-child]:leading-[1.7] [&>p:first-child]:text-[var(--text-primary)] md:[&>p:first-child]:text-[20px]
-              [&_h2]:mt-14 [&_h2]:mb-5 [&_h2]:flex [&_h2]:items-center [&_h2]:text-[1.4rem] [&_h2]:tracking-tight [&_h2]:text-[var(--text-pure)] md:[&_h2]:mt-16 md:[&_h2]:text-[1.65rem]
-              [&_p]:mt-4 [&_p]:text-[15.5px] [&_p]:leading-relaxed [&_p]:text-[var(--text-secondary)] md:[&_p]:text-[17px]
-              [&_ul]:mt-4 [&_ul]:list-disc [&_ul]:space-y-2 [&_ul]:pl-6
-              [&_ol]:mt-4 [&_ol]:list-decimal [&_ol]:space-y-2 [&_ol]:pl-6
-              [&_li]:text-[15.5px] [&_li]:leading-relaxed [&_li]:text-[var(--text-secondary)] md:[&_li]:text-[17px]
-              [&_strong]:font-semibold [&_strong]:text-[var(--text-pure)]
-              [&_a]:font-medium [&_a]:text-[var(--accent)] [&_a]:underline-offset-4 hover:[&_a]:underline"
-            dangerouslySetInnerHTML={{ __html: nota.html }}
-          />
-        </FadeIn>
+        {/* El cuerpo completo puede superar varias pantallas: no envolverlo en FadeIn.
+            IntersectionObserver mide el porcentaje del contenedor entero y, al ser tan alto,
+            puede no alcanzar el umbral; eso deja el artículo invisible pero reserva su altura. */}
+        <div
+          className="vindex-article-body max-w-3xl
+            [&>p:first-child]:text-[18px] [&>p:first-child]:leading-[1.7] [&>p:first-child]:text-[var(--text-primary)] md:[&>p:first-child]:text-[20px]
+            [&_h2]:mt-14 [&_h2]:mb-5 [&_h2]:flex [&_h2]:items-center [&_h2]:text-[1.4rem] [&_h2]:tracking-tight [&_h2]:text-[var(--text-pure)] md:[&_h2]:mt-16 md:[&_h2]:text-[1.65rem]
+            [&_p]:mt-4 [&_p]:text-[15.5px] [&_p]:leading-relaxed [&_p]:text-[var(--text-secondary)] md:[&_p]:text-[17px]
+            [&_ul]:mt-4 [&_ul]:list-disc [&_ul]:space-y-2 [&_ul]:pl-6
+            [&_ol]:mt-4 [&_ol]:list-decimal [&_ol]:space-y-2 [&_ol]:pl-6
+            [&_li]:text-[15.5px] [&_li]:leading-relaxed [&_li]:text-[var(--text-secondary)] md:[&_li]:text-[17px]
+            [&_strong]:font-semibold [&_strong]:text-[var(--text-pure)]
+            [&_a]:font-medium [&_a]:text-[var(--accent)] [&_a]:underline-offset-4 hover:[&_a]:underline"
+          dangerouslySetInnerHTML={{ __html: nota.html }}
+        />
 
         <TableOfContentsDesktop headings={nota.headings} />
       </div>
@@ -182,9 +183,9 @@ export function ArticleShell({ nota }: { nota: NotaCompleta }) {
 
       <div className="mt-10 md:mt-14">
         <PageCta
-          eyebrow="Evaluación confidencial"
+          eyebrow="Evaluación jurídica"
           title="¿Tu situación se parece a lo que acabás de leer?"
-          description="Contanos qué pasó y te decimos qué podés hacer. Te respondemos en un plazo máximo de 24 horas hábiles."
+          description="Contanos qué pasó y te indicamos qué alternativas podés considerar para tu situación."
           buttonHref="/evaluacion"
           buttonLabel="Contar mi caso"
         />
