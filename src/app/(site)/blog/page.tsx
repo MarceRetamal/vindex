@@ -20,7 +20,7 @@ export default function BlogPage() {
 
   return (
     <div className="tema-claro min-h-screen bg-[#F6F3ED]">
-      <div className="mx-auto w-full max-w-[1360px] px-5 pb-14 pt-7 sm:px-7 md:px-9 md:pt-10 lg:px-10">
+      <div className="mx-auto w-full max-w-[1480px] px-5 pb-14 pt-7 sm:px-7 md:px-9 md:pt-10 lg:px-10">
         <Breadcrumbs items={[{ name: 'Blog' }]} />
 
         <header className="relative isolate mb-9 min-h-[300px] overflow-hidden rounded-[3px] border-b border-[#171B20]/10 pb-8 md:mb-12 md:min-h-[365px] md:pb-12">
@@ -38,7 +38,7 @@ export default function BlogPage() {
               <span className="h-px w-8 bg-[#B08D57]" />
               Archivo jurídico VINDEX
             </p>
-            <h1 className="max-w-[12ch] font-[Georgia] text-[clamp(2.8rem,5.3vw,5.1rem)] font-medium leading-[0.99] tracking-[-0.048em] text-[#111418]">
+            <h1 className="max-w-[16ch] font-[Georgia] text-[clamp(2.8rem,5.3vw,5.1rem)] font-medium leading-[0.99] tracking-[-0.048em] text-[#111418]">
               Respuestas claras a problemas legales <span className="italic text-[#A17A42]">reales.</span>
             </h1>
             <p className="mt-6 max-w-[53ch] text-[15px] leading-7 text-[#4F555B] md:text-[17px] md:leading-8">
@@ -64,17 +64,19 @@ export default function BlogPage() {
             aria-label="Guías y artículos jurídicos"
             className="grid grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 lg:gap-6"
           >
-            {notas.map((nota) => (
+            {notas.map((nota, index) => {
+              const isFeatured = notas.length % 3 === 1 && index === notas.length - 1
+              return (
               <article
                 key={nota.slug}
-                className="group flex min-w-0 flex-col overflow-hidden rounded-[18px] border border-[#171B20]/[0.11] bg-[#FFFEFC] shadow-[0_12px_30px_-25px_rgba(16,20,25,0.45)] transition duration-500 hover:-translate-y-1 hover:border-[#B08D57]/55 hover:shadow-[0_22px_42px_-25px_rgba(16,20,25,0.32)]"
+                className={"group flex min-w-0 flex-col overflow-hidden rounded-[18px] border border-[#171B20]/[0.11] bg-[#FFFEFC] shadow-[0_12px_30px_-25px_rgba(16,20,25,0.45)] transition duration-500 hover:-translate-y-1 hover:border-[#B08D57]/55 hover:shadow-[0_22px_42px_-25px_rgba(16,20,25,0.32)] " + (isFeatured ? "lg:col-span-3 lg:grid lg:grid-cols-[0.92fr_1.08fr]" : "")}
               >
                 <Link
                   href={`/blog/${nota.slug}`}
                   aria-label={`Leer: ${nota.titulo}`}
-                  className="relative block overflow-hidden bg-[#111820] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-[#B08D57]"
+                  className={"relative block overflow-hidden bg-[#111820] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-[#B08D57] " + (isFeatured ? "lg:h-full" : "")}
                 >
-                  <div className="relative aspect-[2.28/1] overflow-hidden">
+                  <div className={"relative aspect-[2.08/1] overflow-hidden " + (isFeatured ? "lg:aspect-auto lg:h-full lg:min-h-[255px]" : "")}>
                     {nota.imagen ? (
                       <Cover
                         src={nota.imagen}
@@ -90,7 +92,7 @@ export default function BlogPage() {
                   </div>
                 </Link>
 
-                <div className="flex flex-1 flex-col px-5 pb-5 pt-4 md:px-6 md:pb-6">
+                <div className={"flex flex-1 flex-col px-5 pb-5 pt-4 md:px-6 md:pb-6 " + (isFeatured ? "lg:justify-center lg:px-9 lg:py-8" : "")}>
                   <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[9px] font-semibold uppercase tracking-[0.15em] text-[#737980]">
                     <time dateTime={nota.fecha}>{formatearFecha(nota.fecha)}</time>
                     {nota.actualizado !== nota.fecha ? (
@@ -101,7 +103,7 @@ export default function BlogPage() {
                     ) : null}
                   </div>
 
-                  <h2 className="mt-3 font-[Georgia] text-[1.28rem] font-medium leading-[1.15] tracking-[-0.026em] text-[#161A1E] md:text-[1.4rem]">
+                  <h2 className="mt-3 font-[Georgia] text-[1.38rem] font-medium leading-[1.14] tracking-[-0.026em] text-[#161A1E] md:text-[1.52rem]">
                     <Link
                       href={`/blog/${nota.slug}`}
                       className="decoration-[#B08D57] decoration-1 underline-offset-4 transition-colors group-hover:underline"
@@ -110,14 +112,14 @@ export default function BlogPage() {
                     </Link>
                   </h2>
 
-                  <p className="mt-3 line-clamp-3 text-[13px] leading-[1.62] text-[#555D64] md:text-[13.5px]">
+                  <p className="mt-3 line-clamp-3 text-[14px] leading-[1.62] text-[#555D64] md:text-[14.5px]">
                     {nota.copete}
                   </p>
 
                   <div className="mt-auto pt-5">
                     <Link
                       href={`/blog/${nota.slug}`}
-                      className="inline-flex min-h-8 items-center gap-2 text-[11px] font-bold text-[#805B2B] transition-all group-hover:gap-3 hover:text-[#49351E] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B08D57]"
+                      className="inline-flex min-h-8 items-center gap-2 text-[12px] font-bold text-[#805B2B] transition-all group-hover:gap-3 hover:text-[#49351E] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B08D57]"
                     >
                       Leer la guía completa
                       <span aria-hidden className="text-base leading-none">→</span>
@@ -125,7 +127,8 @@ export default function BlogPage() {
                   </div>
                 </div>
               </article>
-            ))}
+              )
+            })}
           </section>
         )}
 
