@@ -140,7 +140,7 @@ export default function SucesionesPage() {
         <PageCta
           eyebrow="Evaluación confidencial"
           title="Cada mes que pasa sin resolver, el desacuerdo se vuelve más difícil de destrabar."
-          description="La consulta inicial es confidencial y no lo compromete a nada hasta contar con un dictamen de viabilidad."
+          description="Compartí la información inicial y la documentación disponible para revisar el trámite, los bienes y los posibles próximos pasos."
           buttonHref="/evaluacion"
           buttonLabel="Solicitar Evaluación del Caso"
         />
