@@ -1,18 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Amparo por mora por una pensión no contributiva demorada">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Amparo por mora: expediente administrativo demorado">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101622"/><stop offset="1" stop-color="#07090C"/></linearGradient>
-<radialGradient id="glow" cx="75%" cy="25%" r="60%"><stop offset="0" stop-color="#C7CCD3" stop-opacity="0.25"/><stop offset="1" stop-color="#C7CCD3" stop-opacity="0"/></radialGradient>
-<pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#C9CED6" stroke-opacity="0.06"/></pattern>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#202A33"/><stop offset=".48" stop-color="#111820"/><stop offset="1" stop-color="#080B10"/></linearGradient>
+<linearGradient id="desk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#303A43"/><stop offset="1" stop-color="#090D12"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#72552E"/><stop offset=".3" stop-color="#D5B779"/><stop offset=".52" stop-color="#F1DDAA"/><stop offset=".78" stop-color="#9A7440"/><stop offset="1" stop-color="#E1C58A"/></linearGradient>
+<linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#52616E"/><stop offset=".5" stop-color="#D6D9D6"/><stop offset="1" stop-color="#67747F"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0ECE2"/><stop offset="1" stop-color="#BFC0BA"/></linearGradient>
+<radialGradient id="light" cx="72%" cy="28%" r="70%"><stop offset="0" stop-color="#B08D57" stop-opacity=".32"/><stop offset=".5" stop-color="#74828D" stop-opacity=".11"/><stop offset="1" stop-color="#080B10" stop-opacity="0"/></radialGradient>
+<radialGradient id="vignette" cx="50%" cy="45%" r="78%"><stop offset=".55" stop-color="#020508" stop-opacity="0"/><stop offset="1" stop-color="#020508" stop-opacity=".62"/></radialGradient>
+<pattern id="grain" width="70" height="70" patternUnits="userSpaceOnUse"><circle cx="8" cy="13" r="1" fill="#FFF" opacity=".11"/><circle cx="55" cy="42" r="1" fill="#FFF" opacity=".08"/><circle cx="27" cy="61" r="1" fill="#FFF" opacity=".07"/></pattern>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="12"/><feOffset dy="13" dx="2" result="o"/><feComponentTransfer><feFuncA type="linear" slope=".45"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <rect width="1200" height="630" fill="url(#bg)"/>
-<rect width="1200" height="630" fill="url(#grid)"/>
-<rect width="1200" height="630" fill="url(#glow)"/>
-<g fill="none" stroke="#C9CED6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-<circle cx="560" cy="300" r="150" stroke="#C7CCD3"/>
-<path d="M560 210v90l62 40" stroke="#C7CCD3"/>
-<path d="M560 160v-14M560 454v-14M420 300h14M700 300h-14" stroke="#C7CCD3"/>
-<rect x="780" y="230" width="150" height="200" rx="14"/>
-<path d="M810 280h90M810 320h90M810 360h60"/>
+<rect width="1200" height="630" fill="url(#light)"/>
+<g opacity=".28"><ellipse cx="865" cy="210" rx="250" ry="120" fill="#B08D57"/><ellipse cx="220" cy="190" rx="180" ry="105" fill="#8293A0"/></g>
+
+<path d="M110 500L1090 500L1200 630H0Z" fill="url(#desk)"/>
+<g filter="url(#shadow)">
+<path d="M220 365L650 315L855 420L420 480Z" fill="#202932" stroke="#7E8991" stroke-width="3"/>
+<path d="M255 330L670 285L818 375L405 424Z" fill="url(#paper)"/>
+<path d="M290 345L640 308M290 370L600 333M290 393L550 360" stroke="#858B8C" stroke-width="5" stroke-linecap="round" opacity=".68"/>
+<path d="M315 430L735 380L860 455L440 505Z" fill="#303A43" stroke="#899198" stroke-width="3"/>
+<path d="M350 438L730 392L820 448L440 490Z" fill="url(#paper)"/>
+<path d="M395 455L690 420M395 474L655 442" stroke="#858B8C" stroke-width="4" stroke-linecap="round" opacity=".65"/>
+<circle cx="830" cy="220" r="126" fill="#141B22" stroke="url(#gold)" stroke-width="10"/>
+<circle cx="830" cy="220" r="102" fill="none" stroke="#E3D4B4" stroke-opacity=".45" stroke-width="2"/>
+<path d="M830 145V220L888 255" fill="none" stroke="#F0D9A8" stroke-width="7" stroke-linecap="round"/>
+<circle cx="830" cy="220" r="8" fill="#B08D57"/>
+<path d="M830 126V139M830 301V314M736 220H749M911 220H924" stroke="#E2D0AC" stroke-width="4" opacity=".7"/>
 </g>
-<text x="64" y="574" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="8" fill="#C9CED6" fill-opacity="0.55">VINDEX LEGAL</text>
+<rect width="1200" height="630" fill="url(#grain)" opacity=".38"/>
+<rect width="1200" height="630" fill="url(#vignette)"/>
+<path d="M64 570H190" stroke="url(#gold)" stroke-width="3" opacity=".85"/>
+<text x="64" y="602" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="6" fill="#D5C7A7" fill-opacity=".78">VINDEX LEGAL</text>
 </svg>
